@@ -104,7 +104,7 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
             }}
             className={`h-9 px-3.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors ${
               levelFilter === lvl
-                ? 'bg-stone-900 text-stone-50 dark:bg-amber-500 dark:text-stone-950'
+                ? 'bg-stone-900 text-stone-50 dark:bg-amber-500 dark:text-amber-950'
                 : 'bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-stone-600 dark:text-stone-300 hover:border-stone-400'
             }`}
           >
