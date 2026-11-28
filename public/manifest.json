@@ -1,0 +1,18 @@
+{
+  "name": "Personal English — A1–C2 Learning System",
+  "short_name": "Personal English",
+  "description": "Self-directed offline-first English learning system from A1 to C2.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

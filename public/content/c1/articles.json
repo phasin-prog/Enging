@@ -1,0 +1,186 @@
+[
+  {
+    "id": "c1-art-01",
+    "level": "C1",
+    "title": "Art, Experience, and the Knowledge of Causes (Aristotle)",
+    "titleTh": "ศิลปะ ประสบการณ์ และความรู้ถึงเหตุ (จาก Metaphysics)",
+    "topic": "Philosophy",
+    "readingTimeMin": 7,
+    "isDailyFeatured": true,
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In the opening book of his Metaphysics, Aristotle draws a crucial distinction between mere empirical experience and genuine art or theoretical knowledge.",
+            "textTh": "ในบทแรกของอภิปรัชญา อริสโตเติลได้จำแนกความแตกต่างสำคัญระหว่างประสบการณ์เชิงประจักษ์ล้วนๆ กับศิลปะหรือความรู้เชิงทฤษฎีอันแท้จริง"
+          },
+          {
+            "id": "s2",
+            "text": "Men of experience know that a given thing is so, yet they remain unaware of the underlying cause; conversely, master-workers grasp the 'why' behind the phenomenon.",
+            "textTh": "ผู้มีประสบการณ์ย่อมรู้ว่าสิ่งหนึ่งเป็นเช่นไร ทว่ายังไม่ตระหนักถึงสาเหตุเบื้องลึก ในทางกลับกัน นายช่างผู้เชี่ยวชาญย่อมเข้าใจ 'เหตุผล' เบื้องหลังปรากฏการณ์นั้น"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Furthermore, Aristotle notes that the ability to teach is the hallmark of true understanding, insofar as one who grasps first principles can articulate them to others.",
+            "textTh": "ยิ่งไปกว่านั้น อริสโตเติลชี้ว่าความสามารถในการถ่ายทอดสอนผู้อื่นคือเครื่องหมายของความเข้าใจอย่างถ่องแท้ ด้วยเหตุที่ผู้เข้าถึงหลักการเบื้องต้นย่อมสามารถอธิบายแก่ผู้อื่นได้"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-c1-01",
+        "word": "empirical",
+        "level": "C1",
+        "meaningTh": "เชิงประจักษ์ ที่อาศัยการสังเกตและประสบการณ์ตรง",
+        "exampleEn": "Mere empirical experience differs from theoretical knowledge.",
+        "exampleTh": "ประสบการณ์เชิงประจักษ์ล้วนๆ แตกต่างจากความรู้เชิงทฤษฎี",
+        "articleId": "c1-art-01"
+      },
+      {
+        "id": "v-c1-02",
+        "word": "hallmark",
+        "level": "C1",
+        "meaningTh": "เครื่องหมายรับรอง ลักษณะเด่นที่บ่งบอกคุณภาพ",
+        "exampleEn": "The ability to teach is the hallmark of true understanding.",
+        "exampleTh": "ความสามารถในการสอนคือเครื่องหมายของความเข้าใจอย่างแท้จริง",
+        "articleId": "c1-art-01"
+      }
+    ]
+  },
+  {
+    "id": "c1-art-02",
+    "level": "C1",
+    "title": "Abstraction as Differentiation (C.G. Jung)",
+    "titleTh": "นามธรรมในฐานะการแยกแยะทางจิต (จาก Psychological Types)",
+    "topic": "Psychology",
+    "readingTimeMin": 7,
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In Psychological Types, Carl Jung defines abstraction as the mental activity of singling out an essential meaning from a complex web of surrounding elements.",
+            "textTh": "ในหนังสือ Psychological Types คาร์ล ยุง นิยามภาวะนามธรรมว่าเป็นกิจกรรมทางจิตในการคัดแยกความหมายสำคัญออกมาจากเครือข่ายอันซับซ้อนขององค์ประกอบรอบข้าง"
+          },
+          {
+            "id": "s2",
+            "text": "Were every object experienced solely in its unique totality, cognition would be overwhelmed by singularity and incomparability.",
+            "textTh": "หากทุกวัตถุถูกสัมผัสรับรู้เพียงในความสมบูรณ์เฉพาะตัวของมันเท่านั้น กระบวนการรู้คิดย่อมถูกท่วมท้นด้วยความแปลกแยกและไม่อาจเปรียบเทียบกันได้"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "By adopting an abstract attitude, the mind intentionally excludes irrelevant particulars so that universal qualities may come into sharp focus.",
+            "textTh": "การเลือกใช้ท่าทีเชิงนามธรรมทำให้จิตจงใจตัดรายละเอียดที่ไม่เกี่ยวข้องออกไป เพื่อเปิดทางให้คุณสมบัติสากลปรากฏเด่นชัดขึ้น"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-c1-03",
+        "word": "singularity",
+        "level": "C1",
+        "meaningTh": "ความเป็นเอกเทศเฉพาะตัวที่ไม่ซ้ำใคร",
+        "exampleEn": "Cognition can be overwhelmed by singularity.",
+        "exampleTh": "การรับรู้อาจถูกท่วมท้นด้วยความจำเพาะเจาะจงที่ไม่ซ้ำกัน",
+        "articleId": "c1-art-02"
+      },
+      {
+        "id": "v-c1-04",
+        "word": "cognition",
+        "level": "C1",
+        "meaningTh": "กระบวนการรู้คิด การรับรู้และทำความเข้าใจ",
+        "exampleEn": "Abstraction supports human cognition.",
+        "exampleTh": "การคิดเชิงนามธรรมช่วยสนับสนุนกระบวนการรู้คิดของมนุษย์",
+        "articleId": "c1-art-02"
+      }
+    ]
+  },
+  {
+    "id": "c1-art-03",
+    "level": "C1",
+    "title": "Political vs. Forensic Oratory (Aristotle)",
+    "titleTh": "วาทศิลป์ทางการเมืองกับวาทศิลป์ในศาล (จาก Rhetoric)",
+    "topic": "Critical Thinking",
+    "readingTimeMin": 7,
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Aristotle observes that laws are formulated after long deliberation, whereas courtroom verdicts are often delivered at short notice under emotional pressure.",
+            "textTh": "อริสโตเติลตั้งข้อสังเกตว่ากฎหมายถูกบัญญัติขึ้นหลังการไตร่ตรองอันยาวนาน ในขณะที่คำตัดสินในศาลมักเกิดขึ้นในเวลาอันสั้นภายใต้แรงกดดันทางอารมณ์"
+          },
+          {
+            "id": "s2",
+            "text": "Consequently, judges who yield to feelings of friendship, hatred, or self-interest risk having their judgment obscured by personal pleasure or pain.",
+            "textTh": "ด้วยเหตุนี้ ผู้พิพากษาที่ยอมจำนนต่อความรัก ความชัง หรือผลประโยชน์ส่วนตน ย่อมเสี่ยงที่วิจารณญาณจะถูกบดบังด้วยความพอใจหรือความเจ็บปวดส่วนตัว"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Political oratory, by contrast, concerns wider communal interests, leaving citizens less inclined to tolerate rhetorical manipulation.",
+            "textTh": "ในทางตรงกันข้าม วาทศิลป์ทางการเมืองเกี่ยวข้องกับผลประโยชน์ส่วนรวมที่กว้างขวางกว่า ทำให้พลเมืองไม่ใคร่ยอมรับการชักจูงทางวาทศิลป์ที่ฉาบฉวย"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-c1-05",
+        "word": "deliberation",
+        "level": "C1",
+        "meaningTh": "การไตร่ตรองอย่างรอบคอบ การอภิปรายพินิจพิเคราะห์",
+        "exampleEn": "Laws are formulated after long deliberation.",
+        "exampleTh": "กฎหมายถูกสร้างขึ้นหลังการไตร่ตรองอย่างยาวนาน",
+        "articleId": "c1-art-03"
+      },
+      {
+        "id": "v-c1-06",
+        "word": "obscure",
+        "level": "C1",
+        "meaningTh": "บดบัง ทำให้คลุมเครือไม่ชัดเจน",
+        "exampleEn": "Judgment can be obscured by personal bias.",
+        "exampleTh": "วิจารณญาณอาจถูกบดบังด้วยอคติส่วนตัว",
+        "articleId": "c1-art-03"
+      }
+    ]
+  }
+]

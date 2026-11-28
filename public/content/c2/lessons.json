@@ -1,0 +1,128 @@
+[
+  {
+    "id": "c2-001",
+    "level": "C2",
+    "number": 1,
+    "title": "Axiomatic Prose & Negative Inversion (Spinoza)",
+    "titleTh": "สำนวนนิยามเชิงสัจพจน์และ Negative Inversion (จาก Ethics)",
+    "subtitle": "Decode dense philosophical definitions and master 'nor can...' negative inversion.",
+    "durationMin": 25,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "Negative Inversion หลัง Nor และโครงสร้าง That which",
+      "explanationTh": "ในงานปรัชญาระดับ C2 มักใช้ 'that which' (สิ่งที่...) แทน 'what' เพื่อความหนักแน่น และเมื่อเชื่อมประโยคปฏิเสธที่สองด้วย 'nor' จะต้องสลับกริยาช่วยมาหน้าประธาน (nor can one serve...)",
+      "keyPoints": [
+        "that which is free vs. that which is constrained",
+        "..., nor can + Subject + Verb: และไม่อาจ...ได้ด้วย"
+      ],
+      "patterns": [
+        { "pattern": "[Clause 1 (negative)], nor can [S] [V].", "meaningTh": "...ไม่ได้ และ [S] ก็ไม่อาจ [V] ได้เช่นกัน" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Things possessing nothing in common cannot be mutually apprehended, nor can one cause the other.",
+        "th": "สรรพสิ่งอันไม่มีสิ่งใดร่วมกันไม่อาจเข้าใจผ่านกันได้ ทั้งไม่อาจเป็นเหตุของอีกสิ่งได้ด้วย",
+        "context": "nor + can + one (Inversion)"
+      }
+    ],
+    "articleId": "c2-art-01",
+    "comprehension": [
+      {
+        "id": "c2-001-c1",
+        "type": "comprehension",
+        "prompt": "How does Spinoza define 'eternity'?",
+        "promptTh": "สปิโนซานิยามคำว่า 'นิรันดรภาพ' ไว้อย่างไร?",
+        "options": [
+          "As an infinitely long timeline",
+          "As existence itself following necessarily from an eternal definition",
+          "As a temporary human illusion",
+          "As the absence of all substance"
+        ],
+        "answer": "As existence itself following necessarily from an eternal definition",
+        "explanationTh": "บทความระบุว่า 'not indefinite temporal duration, but existence itself insofar as it is conceived necessarily to follow from an eternal definition.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-001-p1",
+        "type": "fill_blank",
+        "prompt": "The premise does not hold, ___ can its conclusion be sustained.",
+        "promptTh": "เลือกคำเชื่อมปฏิเสธที่ทำให้เกิด Inversion (can its conclusion...)",
+        "options": ["nor", "or", "and", "but"],
+        "answer": "nor",
+        "explanationTh": "nor เชื่อมประโยคปฏิเสธและบังคับให้กลับกริยาช่วย (can) มาหน้าประธาน"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ถอดรหัสภาษาปรัชญาเชิงเรขาคณิตของ Spinoza และฝึกใช้ Negative Inversion"
+  },
+  {
+    "id": "c2-002",
+    "level": "C2",
+    "number": 2,
+    "title": "Stylistic Subtlety & Participle Clauses (Deleuze)",
+    "titleTh": "ความละเอียดอ่อนทางสำนวนและ Thereby + V-ing (จาก Deleuze)",
+    "subtitle": "Interpret dense literary-philosophical prose and 'thereby + V-ing' result clauses.",
+    "durationMin": 25,
+    "category": "Literature",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "การใช้ Thereby + V-ing เพื่อสรุปผลทางตรรกะ",
+      "explanationTh": "ในการเขียนระดับ C2 คำว่า 'thereby + V-ing' (อันเป็นการ... / จึงส่งผลให้...) ช่วยเชื่อมการกระทำหนึ่งเข้ากับผลลัพธ์เชิงวิพากษ์ได้อย่างกระชับและสง่างาม",
+      "keyPoints": [
+        "thereby overlooking X: จึงเป็นการมองข้าม X ไปโดยปริยาย",
+        "stylistic audacity: ความกล้าหาญทางสำนวนโวหาร"
+      ],
+      "patterns": [
+        { "pattern": "[Action], thereby + V-ing [Consequence].", "meaningTh": "ทำสิ่งนี้ อันเป็นการนำไปสู่ผลลัพธ์..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Detractors dismissed his aphorisms, thereby overlooking the systematic critique beneath.",
+        "th": "ผู้วิจารณ์ปัดตกคำคมของเขา อันเป็นการมองข้ามการวิพากษ์อย่างเป็นระบบที่ซ่อนอยู่เบื้องล่าง",
+        "context": "thereby + overlooking"
+      }
+    ],
+    "articleId": "c2-art-02",
+    "comprehension": [
+      {
+        "id": "c2-002-c1",
+        "type": "comprehension",
+        "prompt": "What do detractors overlook when they dismiss Nietzsche's aphorisms as mere poetry?",
+        "promptTh": "ผู้วิจารณ์มองข้ามสิ่งใดเมื่อปัดตกคำคมของนีตเชอว่าเป็นเพียงบทกวี?",
+        "options": [
+          "His love for English empiricism",
+          "The systematic critique beneath his stylistic audacity",
+          "His lack of vocabulary",
+          "His agreement with all dogmatists"
+        ],
+        "answer": "The systematic critique beneath his stylistic audacity",
+        "explanationTh": "บทความระบุว่า 'overlooking the systematic critique beneath his stylistic audacity.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-002-p1",
+        "type": "fill_blank",
+        "prompt": "He reduced the argument to a slogan, ___ obscuring its nuance.",
+        "promptTh": "เลือกคำเชื่อมที่ตามด้วย V-ing เพื่อบอกผลลัพธ์",
+        "options": ["thereby", "therefore", "however", "albeit"],
+        "answer": "thereby",
+        "explanationTh": "thereby + V-ing ใช้เชื่อมผลลัพธ์โดยตรงจากการกระทำก่อนหน้า"
+      }
+    ],
+    "reviewSummaryTh": "จบหลักสูตร A1–C2 แล้ว! คุณได้เดินทางจากประโยคพื้นฐาน A1 สู่การอ่านงานปรัชญาและวรรณกรรมระดับสูงของ Spinoza, Aristotle, Jung และ Deleuze"
+  }
+]

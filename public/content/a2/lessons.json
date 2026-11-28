@@ -1,0 +1,201 @@
+[
+  {
+    "id": "a2-001",
+    "level": "A2",
+    "number": 1,
+    "title": "Time, Choices & Conditions",
+    "titleTh": "การใช้ประโยคเงื่อนไขและเปรียบเทียบ (จาก Seneca)",
+    "subtitle": "Use 'if' clauses and comparisons to express practical wisdom.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "First Conditional (If + Present, ...) และ Just like",
+      "explanationTh": "ในระดับ A2 เราใช้ 'If + Present Simple' เพื่อบอกเงื่อนไขที่เป็นจริงได้เสมอ และใช้ 'Just like...' (เช่นเดียวกับ...) เพื่อเปรียบเทียบเรื่องนามธรรมให้เห็นภาพชัดขึ้น",
+      "keyPoints": [
+        "If we invest our time wisely, life is long enough.",
+        "Just like money, time grows when managed well."
+      ],
+      "patterns": [
+        { "pattern": "Life is [adj] enough if + S + V", "meaningTh": "ชีวิต...เพียงพอ ถ้า..." },
+        { "pattern": "Just like [noun], ...", "meaningTh": "เช่นเดียวกับ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Life is long enough if we invest our time wisely.",
+        "th": "ชีวิตยาวนานเพียงพอหากเราลงทุนใช้เวลาอย่างชาญฉลาด",
+        "context": "adjective + enough แปลว่า '...เพียงพอ'"
+      }
+    ],
+    "articleId": "a2-art-01",
+    "comprehension": [
+      {
+        "id": "a2-001-c1",
+        "type": "comprehension",
+        "prompt": "According to Seneca, why does life feel short?",
+        "promptTh": "ตามแนวคิดของเซเนกา ทำไมชีวิตจึงดูเหมือนสั้น?",
+        "options": [
+          "Because nature is unfair",
+          "Because we waste it and make it short",
+          "Because we sleep too little",
+          "Because money is hard to find"
+        ],
+        "answer": "Because we waste it and make it short",
+        "explanationTh": "เซเนกากล่าวว่า 'we do not receive a short life; we make it short.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-001-p1",
+        "type": "fill_blank",
+        "prompt": "We have ___ time if we stop wasting it.",
+        "promptTh": "เลือกตำแหน่งของ enough หน้าคำนาม",
+        "options": ["enough", "many", "too", "very"],
+        "answer": "enough",
+        "explanationTh": "enough วางหน้าคำนาม (enough time) และวางหลังคำคุณศัพท์ (long enough)"
+      },
+      {
+        "id": "a2-001-p2",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษ: 'เราทำให้มันสั้นเอง'",
+        "promptTh": "ใช้คำว่า we, make, it, short",
+        "answer": "We make it short.",
+        "acceptedAnswers": ["We make it short", "we make it short.", "we make it short"],
+        "explanationTh": "make + object + adjective: We make it short."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้โครงสร้าง adjective + enough และประโยคเงื่อนไขพื้นฐานจากข้อเขียนของ Seneca"
+  },
+  {
+    "id": "a2-002",
+    "level": "A2",
+    "number": 2,
+    "title": "Curiosity & Openness",
+    "titleTh": "การสื่อสารเรื่องความเป็นไปได้ (จาก Beginner's Mind)",
+    "subtitle": "Contrast expectations and possibilities using 'but' and 'when'.",
+    "durationMin": 15,
+    "category": "Reading",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "การใช้ There are many vs. There are few",
+      "explanationTh": "การเปรียบเทียบปริมาณของนามพหูพจน์ใช้ 'many' (มาก) กับ 'few' (น้อย) ร่วมกับ 'there are' เพื่อสร้างความคมชัดในการเปรียบเทียบ",
+      "keyPoints": [
+        "many possibilities (ความเป็นไปได้มากมาย)",
+        "few possibilities (ความเป็นไปได้น้อย — ให้ความรู้สึกว่าเหลือน้อย)"
+      ],
+      "patterns": [
+        { "pattern": "In X there are many..., but in Y there are few.", "meaningTh": "ใน X มี...มากมาย แต่ใน Y กลับมีน้อย" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "In the beginner's mind there are many possibilities.",
+        "th": "ในจิตของผู้เริ่มต้นมีความเป็นไปได้มากมาย",
+        "context": "possibilities เป็นพหูพจน์จึงใช้ there are many"
+      }
+    ],
+    "articleId": "a2-art-02",
+    "comprehension": [
+      {
+        "id": "a2-002-c1",
+        "type": "comprehension",
+        "prompt": "What happens when we think we already know everything?",
+        "promptTh": "เกิดอะไรขึ้นเมื่อเราคิดว่าเรารู้ทุกอย่างแล้ว?",
+        "options": [
+          "We learn much faster",
+          "We stop noticing simple truths in front of us",
+          "We become Zen masters immediately",
+          "We gain more possibilities"
+        ],
+        "answer": "We stop noticing simple truths in front of us",
+        "explanationTh": "บทความระบุว่า 'When we think we already know everything, we stop noticing simple truths right in front of us.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-002-p1",
+        "type": "fill_blank",
+        "prompt": "When we stay open, we never stop ___.",
+        "promptTh": "stop + V-ing แปลว่า หยุดทำสิ่งนั้น",
+        "options": ["learn", "learning", "learned", "to learned"],
+        "answer": "learning",
+        "explanationTh": "stop + V-ing หมายถึง หยุดการกระทำนั้น (หยุดเรียนรู้)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกเปรียบเทียบ many กับ few และการใช้ stop + V-ing จาก Zen Mind, Beginner's Mind"
+  },
+  {
+    "id": "a2-003",
+    "level": "A2",
+    "number": 3,
+    "title": "Explaining How Things Work",
+    "titleTh": "การอธิบายกระบวนการด้วย By + V-ing (จาก Psychology)",
+    "subtitle": "Explain methods and results clearly using 'By + V-ing, we can...'.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "การใช้ By + V-ing เพื่อบอกวิธีการ",
+      "explanationTh": "เมื่อต้องการบอกว่า 'โดยการทำสิ่งนี้ เราจะสามารถทำสิ่งนั้นได้' ให้ใช้ 'By + V-ing, S + can + V.inf' ซึ่งเป็นโครงสร้างที่ใช้บ่อยมากในบทความอธิบายความรู้",
+      "keyPoints": [
+        "By understanding..., we can improve...",
+        "instead, + ประโยค: ในทางกลับกัน / แต่กลับทำสิ่งนี้แทน"
+      ],
+      "patterns": [
+        { "pattern": "By + V-ing, we can + V.inf", "meaningTh": "ด้วยการทำ..., เราสามารถ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "By understanding how memory works, we can improve learning.",
+        "th": "ด้วยการเข้าใจว่าความจำทำงานอย่างไร เราสามารถพัฒนาการเรียนรู้ได้",
+        "context": "By + understanding บอกวิธีการ"
+      }
+    ],
+    "articleId": "a2-art-03",
+    "comprehension": [
+      {
+        "id": "a2-003-c1",
+        "type": "comprehension",
+        "prompt": "What do psychologists actually do instead of reading minds?",
+        "promptTh": "นักจิตวิทยาทำอะไรจริงๆ แทนการอ่านใจ?",
+        "options": [
+          "They guess randomly",
+          "They observe patterns and test ideas carefully",
+          "They only study dreams",
+          "They avoid science"
+        ],
+        "answer": "They observe patterns and test ideas carefully",
+        "explanationTh": "บทความระบุว่า 'they observe patterns and test ideas carefully.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-003-p1",
+        "type": "fill_blank",
+        "prompt": "By ___ every day, you will read faster.",
+        "promptTh": "เติมคำกริยาหลัง By เพื่อบอกวิธีการ",
+        "options": ["practice", "practicing", "practiced", "to practice"],
+        "answer": "practicing",
+        "explanationTh": "By เป็นคำบุพบท เมื่อตามด้วยกริยาต้องเป็น V-ing (practicing)"
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ A2 แล้ว! คุณสามารถอธิบายเหตุผล วิธีการ และเปรียบเทียบแนวคิดในชีวิตประจำวันได้อย่างเป็นระบบ"
+  }
+]

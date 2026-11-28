@@ -1,0 +1,128 @@
+[
+  {
+    "id": "c1-001",
+    "level": "C1",
+    "number": 1,
+    "title": "Academic Distinctions & Causality",
+    "titleTh": "การจำแนกมโนทัศน์และเหตุผลเชิงวิชาการ (จาก Metaphysics)",
+    "subtitle": "Use 'insofar as' and 'conversely' to structure rigorous philosophical distinctions.",
+    "durationMin": 25,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "การใช้ Insofar as และ Conversely ในงานวิชาการ",
+      "explanationTh": "ในระดับ C1 การเชื่อมเหตุผลที่แม่นยำนิยมใช้ 'insofar as' (ในแง่ที่ว่า / ด้วยเหตุที่ว่า) เพื่อจำกัดขอบเขตของข้ออ้าง และใช้ 'conversely' (ในทางกลับกัน) เพื่อเทียบขั้วตรงข้ามอย่างเป็นระบบ",
+      "keyPoints": [
+        "insofar as + clause: ในขอบเขตที่ว่า / เนื่องจาก",
+        "draw a distinction between A and B: จำแนกความแตกต่างระหว่าง A และ B"
+      ],
+      "patterns": [
+        { "pattern": "X is the hallmark of Y, insofar as...", "meaningTh": "X คือเครื่องหมายของ Y ในแง่ที่ว่า..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The ability to teach is the hallmark of understanding, insofar as one can articulate first principles.",
+        "th": "ความสามารถในการสอนคือเครื่องหมายของความเข้าใจ ในแง่ที่ผู้รู้สามารถอธิบายหลักการเบื้องต้นได้",
+        "context": "insofar as อธิบายเงื่อนไขที่ทำให้ข้อความหน้าเป็นจริง"
+      }
+    ],
+    "articleId": "c1-art-01",
+    "comprehension": [
+      {
+        "id": "c1-001-c1",
+        "type": "comprehension",
+        "prompt": "Why does Aristotle rank 'art' (theoretical knowledge) above mere experience?",
+        "promptTh": "ทำไมอริสโตเติลจึงจัดให้ความรู้เชิงทฤษฎีสูงกว่าประสบการณ์ล้วนๆ?",
+        "options": [
+          "Because artists are wealthier",
+          "Because theoretical knowledge grasps the underlying causes and can be taught",
+          "Because experience never works in practice",
+          "Because senses are always wrong"
+        ],
+        "answer": "Because theoretical knowledge grasps the underlying causes and can be taught",
+        "explanationTh": "บทความระบุว่าผู้มีความรู้เชิงทฤษฎีเข้าใจ 'why' (สาเหตุ) และสามารถถ่ายทอดสอนผู้อื่นได้"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-001-p1",
+        "type": "fill_blank",
+        "prompt": "The theory is valid ___ it accounts for empirical evidence.",
+        "promptTh": "เลือกคำเชื่อมที่สื่อว่า 'ในแง่ที่ว่า / ตราบเท่าที่'",
+        "options": ["insofar as", "conversely", "albeit", "lest"],
+        "answer": "insofar as",
+        "explanationTh": "insofar as ใช้ระบุขอบเขตหรือเงื่อนไขที่ทฤษฎีนั้นเป็นจริง"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกโครงสร้าง academic discourse จากอภิปรัชญาของ Aristotle"
+  },
+  {
+    "id": "c1-002",
+    "level": "C1",
+    "number": 2,
+    "title": "Inverted Conditionals (Were X to happen...)",
+    "titleTh": "ประโยคเงื่อนไขแบบ Inversion (จาก Jung's Psychological Types)",
+    "subtitle": "Master formal conditional inversion without 'if' for hypothetical analysis.",
+    "durationMin": 25,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "Inversion of Second Conditional: Were + S + ...",
+      "explanationTh": "ในภาษาวิชาการระดับ C1 เรามักละ 'If' ใน Second Conditional แล้วนำ 'Were' ขึ้นต้นประโยคแทน เช่น 'Were every object experienced solely...' แทน 'If every object were experienced solely...'",
+      "keyPoints": [
+        "Were + Subject + Past Participle / to V.inf, Subject + would + V.inf",
+        "adopting an abstract attitude: การเลือกใช้ท่าทีเชิงนามธรรม"
+      ],
+      "patterns": [
+        { "pattern": "Were [S] [V3 / to V], [S] would [V].", "meaningTh": "หากสิ่งนี้เกิดขึ้นจริง, ผลลัพธ์ก็คงจะ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Were every object experienced in its totality, cognition would be overwhelmed.",
+        "th": "หากทุกวัตถุถูกรับรู้ในความสมบูรณ์ทั้งหมดของมัน การรู้คิดย่อมถูกท่วมท้น",
+        "context": "Were... ขึ้นต้นประโยคแทน If every object were..."
+      }
+    ],
+    "articleId": "c1-art-02",
+    "comprehension": [
+      {
+        "id": "c1-002-c1",
+        "type": "comprehension",
+        "prompt": "What is the purpose of adopting an abstract attitude, according to Jung?",
+        "promptTh": "ตามแนวคิดของยุง จุดประสงค์ของการมีท่าทีเชิงนามธรรมคืออะไร?",
+        "options": [
+          "To ignore all universal qualities",
+          "To exclude irrelevant particulars so universal qualities stand out",
+          "To confuse cognition",
+          "To avoid thinking altogether"
+        ],
+        "answer": "To exclude irrelevant particulars so universal qualities stand out",
+        "explanationTh": "บทความระบุว่า 'intentionally excludes irrelevant particulars so that universal qualities may come into sharp focus.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-002-p1",
+        "type": "fill_blank",
+        "prompt": "___ the mind to retain every irrelevant detail, focus would be impossible.",
+        "promptTh": "เลือกกริยาช่วยเพื่อสร้าง Conditional Inversion",
+        "options": ["Were", "Had", "Should", "Was"],
+        "answer": "Were",
+        "explanationTh": "Were + Subject + to V.inf เป็นรูป Inversion ของ Second Conditional"
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ C1 แล้ว! คุณสามารถอ่านงานเชิงทฤษฎีของ Aristotle และ C.G. Jung พร้อมใช้ Conditional Inversion ได้อย่างคล่องแคล่ว"
+  }
+]

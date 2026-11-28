@@ -1,0 +1,191 @@
+[
+  {
+    "id": "b2-001",
+    "level": "B2",
+    "number": 1,
+    "title": "Critical Reading & Philosophical Inquiry",
+    "titleTh": "การอ่านเชิงวิพากษ์ด้วย Whereas & Not X, but Y (จาก Camus)",
+    "subtitle": "Contrast common assumptions against an author's thesis using formal transitions.",
+    "durationMin": 20,
+    "category": "Critical Thinking",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "การใช้ Whereas และ Not X, but Y ในระดับ B2",
+      "explanationTh": "ในบทความเชิงปรัชญาและวิจารณ์ เรามักใช้ 'Whereas' (ในขณะที่) วางหน้าประโยคเพื่อเทียบความเห็นของคนหมู่มากกับข้อเสนอของผู้เขียน และใช้ 'begins not with X, but with Y' เพื่อเน้นจุดยืน",
+      "keyPoints": [
+        "Whereas + [General View], [Author's Proposal]",
+        "worth + V-ing: มีค่าพอที่จะ... (worth living)"
+      ],
+      "patterns": [
+        { "pattern": "Whereas many treat X as A, he treats it as B.", "meaningTh": "ในขณะที่หลายคนมอง X เป็น A, เขากลับมองเป็น B" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Whereas many thinkers treat the absurd as a conclusion, Camus treats it as a starting point.",
+        "th": "ในขณะที่นักคิดจำนวนมากมองความไร้สาระเป็นบทสรุป กามูส์กลับมองเป็นจุดเริ่มต้น",
+        "context": "การใช้ Whereas เพื่อหักล้างมุมมองเดิม"
+      }
+    ],
+    "articleId": "b2-art-01",
+    "comprehension": [
+      {
+        "id": "b2-001-c1",
+        "type": "comprehension",
+        "prompt": "How does Camus's approach to 'the absurd' differ from that of many other thinkers?",
+        "promptTh": "วิธีมอง 'ความไร้สาระ' ของกามูส์ต่างจากนักคิดคนอื่นอย่างไร?",
+        "options": [
+          "He sees it as a final gloomy ending",
+          "He treats it as a starting point for inquiry",
+          "He ignores it completely",
+          "He proves it with mathematics"
+        ],
+        "answer": "He treats it as a starting point for inquiry",
+        "explanationTh": "บทความระบุว่า 'Camus proposes treating it as a starting point for honest inquiry.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-001-p1",
+        "type": "fill_blank",
+        "prompt": "Philosophy asks whether life is truly worth ___.",
+        "promptTh": "โครงสร้าง worth + V-ing",
+        "options": ["live", "living", "lived", "to live"],
+        "answer": "living",
+        "explanationTh": "สำนวนที่ถูกต้องคือ be worth + V-ing (worth living)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกอ่านงานปรัชญาของ Albert Camus พร้อมเข้าใจโครงสร้าง Whereas และ worth + V-ing"
+  },
+  {
+    "id": "b2-002",
+    "level": "B2",
+    "number": 2,
+    "title": "Deconstructing Arguments (Nietzsche)",
+    "titleTh": "การวิเคราะห์ข้อโต้แย้งและคำนามกริยา (จาก Beyond Good and Evil)",
+    "subtitle": "Use Gerund subjects and 'rest on' to analyze underlying assumptions.",
+    "durationMin": 20,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "Gerund Subject และกริยา rest on (ตั้งอยู่บนรากฐานของ)",
+      "explanationTh": "ในระดับ B2 ประธานของประโยคมักเป็นกลุ่มคำกริยา (Gerund Phrase) เช่น 'claiming to possess an absolute truth' เพื่อวิพากษ์พฤติกรรมทางความคิด และใช้ 'rest on' เพื่อชี้รากฐานของทฤษฎี",
+      "keyPoints": [
+        "rest on X: ตั้งอยู่บนพื้นฐานของ X",
+        "claiming to + V.inf: การอ้างว่า..."
+      ],
+      "patterns": [
+        { "pattern": "Claiming to [V] often denies [Y].", "meaningTh": "การอ้างว่า... มักเป็นการปฏิเสธ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Traditional philosophy rested on grammatical habits and personal prejudices.",
+        "th": "ปรัชญาแบบดั้งเดิมตั้งอยู่บนความเคยชินทางไวยากรณ์และอคติส่วนบุคคล",
+        "context": "rest on = อาศัย/ตั้งอยู่บน"
+      }
+    ],
+    "articleId": "b2-art-02",
+    "comprehension": [
+      {
+        "id": "b2-002-c1",
+        "type": "comprehension",
+        "prompt": "What positive outcome did the struggle against dogma produce, according to Nietzsche?",
+        "promptTh": "ตามความเห็นของนีตเชอ การต่อสู้กับความเชื่อตายตัวก่อให้เกิดผลดีใด?",
+        "options": [
+          "Intellectual tension and wakefulness",
+          "Absolute obedience",
+          "Total silence",
+          "Simple comfort"
+        ],
+        "answer": "Intellectual tension and wakefulness",
+        "explanationTh": "บทความระบุว่า 'forged a remarkable intellectual tension and wakefulness.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-002-p1",
+        "type": "fill_blank",
+        "prompt": "His argument rests ___ shaky assumptions.",
+        "promptTh": "เลือกคำบุพบทที่คู่กับ rest (ตั้งอยู่บน)",
+        "options": ["in", "on", "to", "for"],
+        "answer": "on",
+        "explanationTh": "สำนวนที่ถูกต้องคือ rest on (ตั้งอยู่บน)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกวิเคราะห์ข้อโต้แย้งเชิงปรัชญาจาก Beyond Good and Evil"
+  },
+  {
+    "id": "b2-003",
+    "level": "B2",
+    "number": 3,
+    "title": "Concession with Despite & Abstract Nouns",
+    "titleTh": "การใช้ Despite และการตีความวรรณกรรม (จาก Crime and Punishment)",
+    "subtitle": "Express contrast smoothly with 'Despite' and analyze moral conflict.",
+    "durationMin": 20,
+    "category": "Literature",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "การใช้ Despite + Noun Phrase (แม้จะมี...)",
+      "explanationTh": "Despite ใช้แสดงความขัดแย้งโดยตามด้วยคำนามหรือ V-ing เสมอ (ห้ามตามด้วย of และห้ามตามด้วยประโยคที่มีกริยาแท้โดยตรง)",
+      "keyPoints": [
+        "Despite his cold intellectual theory, ... (ตามด้วยนามวลี)",
+        "cannot be silenced by X alone: ไม่อาจถูกปิดปากด้วย X เพียงอย่างเดียว"
+      ],
+      "patterns": [
+        { "pattern": "Despite [Noun Phrase], Subject + Verb...", "meaningTh": "แม้จะมี..., ประธานก็..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Despite his cold theory, Raskolnikov could not silence his conscience.",
+        "th": "แม้จะมีทฤษฎีที่เย็นชา ราสโคลนิคอฟก็ไม่อาจปิดปากมโนธรรมของตนได้",
+        "context": "Despite + his cold theory (นามวลี)"
+      }
+    ],
+    "articleId": "b2-art-03",
+    "comprehension": [
+      {
+        "id": "b2-003-c1",
+        "type": "comprehension",
+        "prompt": "What does Raskolnikov discover about human conscience?",
+        "promptTh": "ราสโคลนิคอฟค้นพบอะไรเกี่ยวกับมโนธรรมของมนุษย์?",
+        "options": [
+          "It can be silenced by logic alone",
+          "It cannot be silenced by abstract logic alone",
+          "It only exists in leaders",
+          "It disappears after a week"
+        ],
+        "answer": "It cannot be silenced by abstract logic alone",
+        "explanationTh": "บทความระบุว่า 'human conscience cannot be silenced by abstract logic alone.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-003-p1",
+        "type": "fill_blank",
+        "prompt": "___ his careful plan, he felt overwhelming guilt.",
+        "promptTh": "เลือกคำที่ตามด้วยนามวลี his careful plan ได้ถูกต้อง",
+        "options": ["Although", "Despite", "Even though", "Whereas"],
+        "answer": "Despite",
+        "explanationTh": "Despite ตามด้วยนามวลี ส่วน Although / Even though / Whereas ต้องตามด้วยประโยค (S+V)"
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ B2 แล้ว! คุณสามารถอ่านและวิเคราะห์งานปรัชญาและวรรณกรรมคลาสสิกได้อย่างมีวิจารณญาณ"
+  }
+]

@@ -1,0 +1,199 @@
+export type CEFRLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+
+export type LessonStatus = 'not_started' | 'in_progress' | 'completed' | 'mastered';
+
+export type TopicCategory =
+  | 'Everyday Life'
+  | 'Philosophy'
+  | 'Psychology'
+  | 'History'
+  | 'Science'
+  | 'Literature'
+  | 'Society & Culture'
+  | 'Critical Thinking';
+
+export interface DifficultyMetrics {
+  sentenceLength: 'Short' | 'Medium' | 'Long' | 'Complex';
+  structureComplexity: number; // 1-5
+  vocabDiversity: number; // 1-5
+  inferenceLevel: number; // 1-5
+}
+
+export type ExerciseType =
+  | 'multiple_choice'
+  | 'fill_blank'
+  | 'sentence_order'
+  | 'translation'
+  | 'comprehension'
+  | 'writing';
+
+export interface Exercise {
+  id: string;
+  type: ExerciseType;
+  prompt: string;
+  promptTh?: string;
+  options?: string[];
+  answer: string;
+  acceptedAnswers?: string[];
+  hint?: string;
+  explanationTh: string;
+}
+
+export interface VocabItem {
+  id: string;
+  word: string;
+  level: CEFRLevel;
+  meaningTh: string;
+  exampleEn: string;
+  exampleTh: string;
+  articleId?: string;
+}
+
+export interface ArticleSentence {
+  id: string;
+  text: string;
+  textTh: string;
+  audioUrl?: string; // Optional pre-generated MP3 path for future upgrade
+}
+
+export interface ArticleParagraph {
+  id: string;
+  sentences: ArticleSentence[];
+}
+
+export interface Article {
+  id: string;
+  level: CEFRLevel;
+  title: string;
+  titleTh: string;
+  topic: TopicCategory;
+  readingTimeMin: number;
+  isDailyFeatured?: boolean;
+  audioUrl?: string; // Optional full-article pre-generated MP3
+  difficulty: DifficultyMetrics;
+  paragraphs: ArticleParagraph[];
+  vocabulary: VocabItem[];
+}
+
+export interface LessonLearnSection {
+  titleTh: string;
+  explanationTh: string;
+  keyPoints: string[];
+  patterns: { pattern: string; meaningTh: string }[];
+}
+
+export interface LessonExample {
+  en: string;
+  th: string;
+  context: string;
+}
+
+export interface Lesson {
+  id: string;
+  level: CEFRLevel;
+  number: number;
+  title: string;
+  titleTh: string;
+  subtitle: string;
+  durationMin: number;
+  category: string;
+  difficulty: DifficultyMetrics;
+  learn: LessonLearnSection;
+  examples: LessonExample[];
+  articleId: string;
+  comprehension: Exercise[];
+  practice: Exercise[];
+  reviewSummaryTh: string;
+}
+
+export interface LevelInfo {
+  level: CEFRLevel;
+  name: string;
+  thaiDesc: string;
+  pillars: string[];
+}
+
+export interface LessonProgress {
+  lessonId: string;
+  status: LessonStatus;
+  currentStep: number; // 0 to 5
+  quizScore: number;
+  quizTotal: number;
+  attempts: number;
+  lastStudiedAt: string;
+  masteredAt?: string;
+}
+
+export interface SavedVocab extends VocabItem {
+  savedAt: string;
+  favorite: boolean;
+  srsInterval: number; // days
+  srsEase: number;
+  srsReps: number;
+  nextReviewAt: string;
+  lastReviewedAt?: string;
+}
+
+export interface MistakeEntry {
+  id: string;
+  lessonId: string;
+  lessonTitle: string;
+  exerciseId: string;
+  prompt: string;
+  userAnswer: string;
+  correctAnswer: string;
+  explanationTh: string;
+  createdAt: string;
+  resolved: boolean;
+}
+
+export interface NotebookEntry {
+  id: string;
+  title: string;
+  sentenceEn: string;
+  translationTh: string;
+  note: string;
+  level: CEFRLevel;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface ReadingBookmark {
+  articleId: string;
+  paragraphIndex: number;
+  sentenceIndex: number;
+  updatedAt: string;
+}
+
+export interface ActivityStats {
+  readingSeconds: number;
+  listeningSeconds: number;
+  lessonsCompleted: number;
+  streakDays: number;
+  lastActiveDate: string; // YYYY-MM-DD
+  totalQuizzesTaken: number;
+  totalQuizCorrect: number;
+  dailyHistory: Record<string, { seconds: number; lessons: number }>;
+}
+
+export interface AppSettings {
+  theme: 'light' | 'dark';
+  ttsRate: number;
+  ttsVoiceURI: string;
+  fontSize: 'sm' | 'md' | 'lg' | 'xl';
+  currentLevel: CEFRLevel;
+  showThaiTranslationDefault: boolean;
+  estimatedLevel?: CEFRLevel;
+}
+
+export interface BackupPayload {
+  version: number;
+  exportedAt: string;
+  settings: AppSettings;
+  lessonProgress: LessonProgress[];
+  savedVocab: SavedVocab[];
+  mistakes: MistakeEntry[];
+  notebook: NotebookEntry[];
+  bookmarks: ReadingBookmark[];
+  stats: ActivityStats;
+}

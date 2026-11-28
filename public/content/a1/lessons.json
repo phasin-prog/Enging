@@ -1,0 +1,353 @@
+[
+  {
+    "id": "a1-001",
+    "level": "A1",
+    "number": 1,
+    "title": "Building Simple Sentences",
+    "titleTh": "การสร้างประโยคพื้นฐาน (จาก Zen & Happiness)",
+    "subtitle": "Learn how English puts words in order: Subject + Verb + Object.",
+    "durationMin": 15,
+    "category": "Foundation",
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 1,
+      "vocabDiversity": 1,
+      "inferenceLevel": 1
+    },
+    "learn": {
+      "titleTh": "โครงสร้างประโยคบอกเล่าพื้นฐาน (S + V + O)",
+      "explanationTh": "หัวใจของประโยคภาษาอังกฤษคือการเรียงลำดับคำให้ชัดเจน โดยทั่วไปจะเริ่มจาก 'ใคร (Subject)' ตามด้วย 'ทำอะไร (Verb)' และ 'กับอะไร (Object)' ต่างจากภาษาไทยที่บางครั้งเราละประธานได้ แต่ในภาษาอังกฤษต้องมีประธานเสมอ",
+      "keyPoints": [
+        "Subject (ประธาน) เช่น We, I, Small problems",
+        "Verb (กริยา) เช่น notice, see, happen, is",
+        "Object (กรรม) เช่น our thoughts, new choices"
+      ],
+      "patterns": [
+        { "pattern": "Subject + Verb + Object", "meaningTh": "ประธาน + กริยา + กรรม (เช่น We notice our thoughts.)" },
+        { "pattern": "There is + Noun", "meaningTh": "มี... (เช่น There is a simple way.)" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "We notice our thoughts every day.",
+        "th": "เราสังเกตความคิดของเราทุกวัน",
+        "context": "S (We) + V (notice) + O (our thoughts)"
+      },
+      {
+        "en": "There is a simple way to find happiness.",
+        "th": "มีวิธีง่ายๆ ที่จะค้นพบความสุข",
+        "context": "การใช้ There is เพื่อบอกว่า 'มี'"
+      }
+    ],
+    "articleId": "a1-art-01",
+    "comprehension": [
+      {
+        "id": "a1-001-c1",
+        "type": "comprehension",
+        "prompt": "What happens when we stay calm?",
+        "promptTh": "เกิดอะไรขึ้นเมื่อเราใจเย็นลง?",
+        "options": ["We lose control", "We see new choices", "We forget everything", "We sleep all day"],
+        "answer": "We see new choices",
+        "explanationTh": "ในบทความระบุว่า 'When we stay calm, we see new choices.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-001-p1",
+        "type": "fill_blank",
+        "prompt": "Happiness ___ a daily practice.",
+        "promptTh": "เลือก Verb to be ที่สอดคล้องกับ Happiness (เอกพจน์)",
+        "options": ["is", "are", "am", "be"],
+        "answer": "is",
+        "explanationTh": "Happiness เป็นคำนามนับไม่ได้ ถือเป็นเอกพจน์ ใช้ is"
+      },
+      {
+        "id": "a1-001-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคที่ถูกต้อง",
+        "options": ["new", "see", "We", "choices"],
+        "answer": "We see new choices",
+        "explanationTh": "Subject (We) + Verb (see) + Object (new choices)"
+      },
+      {
+        "id": "a1-001-p3",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษ: 'เราสังเกตความคิดของเรา'",
+        "promptTh": "ใช้คำว่า We, notice, our thoughts",
+        "answer": "We notice our thoughts.",
+        "acceptedAnswers": ["We notice our thoughts", "we notice our thoughts.", "we notice our thoughts"],
+        "explanationTh": "S (We) + V (notice) + O (our thoughts)"
+      },
+      {
+        "id": "a1-001-p4",
+        "type": "writing",
+        "prompt": "Write the sentence: 'That is normal.'",
+        "promptTh": "ฝึกเขียนประโยคสั้นๆ ด้วยตัวเอง: นั่นเป็นเรื่องปกติ",
+        "answer": "That is normal.",
+        "acceptedAnswers": ["That is normal", "that is normal.", "that is normal"],
+        "explanationTh": "That + is + normal."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้เรียนรู้โครงสร้าง S + V + O และการใช้ There is ผ่านบทความพื้นฐานจาก Zen and the Art of Happiness"
+  },
+  {
+    "id": "a1-002",
+    "level": "A1",
+    "number": 2,
+    "title": "Habits & Self-Control",
+    "titleTh": "นิสัยและการควบคุมตนเอง (จาก The Willpower Instinct)",
+    "subtitle": "Talk about daily abilities, feelings, and simple cause and effect.",
+    "durationMin": 15,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 1,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "learn": {
+      "titleTh": "Present Simple กับความจริงของร่างกายและจิตใจ",
+      "explanationTh": "เมื่อพูดถึงสิ่งที่เกิดขึ้นเป็นประจำหรือเป็นความจริงทางจิตวิทยา เราใช้ Present Simple และคำว่า 'help + someone + verb' (ช่วยให้ใครทำอะไร)",
+      "keyPoints": [
+        "It helps us make healthy choices. (ไม่ต้องใส่ to หลัง help ก็ได้)",
+        "Good rest and lower stress make... (ประธาน 2 อย่างเชื่อมด้วย and ใช้กริยาพหูพจน์ make)"
+      ],
+      "patterns": [
+        { "pattern": "Subject + helps us + V.inf", "meaningTh": "สิ่งนี้ช่วยให้เรา..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "It helps us make healthy choices every day.",
+        "th": "มันช่วยให้เราเลือกสิ่งที่ดีต่อสุขภาพทุกวัน",
+        "context": "helps + us + make"
+      },
+      {
+        "en": "Good rest makes our willpower stronger.",
+        "th": "การพักผ่อนที่ดีทำให้พลังใจของเราแข็งแกร่งขึ้น",
+        "context": "Good rest (เอกพจน์) -> makes"
+      }
+    ],
+    "articleId": "a1-art-02",
+    "comprehension": [
+      {
+        "id": "a1-002-c1",
+        "type": "comprehension",
+        "prompt": "What makes our willpower stronger?",
+        "promptTh": "อะไรที่ทำให้พลังใจของเราแข็งแกร่งขึ้น?",
+        "options": ["More stress", "Good rest and lower stress", "Buying more things", "Working without sleep"],
+        "answer": "Good rest and lower stress",
+        "explanationTh": "บทความระบุว่า 'Good rest and lower stress make our willpower stronger.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-002-p1",
+        "type": "fill_blank",
+        "prompt": "Willpower ___ us control our attention.",
+        "promptTh": "เติมคำกริยาให้สอดคล้องกับ Willpower (เอกพจน์)",
+        "options": ["help", "helps", "helping", "helped"],
+        "answer": "helps",
+        "explanationTh": "Willpower เป็นเอกพจน์ กริยาเติม -s เป็น helps"
+      },
+      {
+        "id": "a1-002-p2",
+        "type": "multiple_choice",
+        "prompt": "Sometimes people ___ tired and lose control.",
+        "promptTh": "เลือกคำกริยาสำหรับประธานพหูพจน์ (people)",
+        "options": ["feels", "feel", "feeling", "is feel"],
+        "answer": "feel",
+        "explanationTh": "people เป็นพหูพจน์เสมอ ใช้กริยาไม่เติม s (feel)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Present Simple และโครงสร้าง helps us + V.inf ผ่านแนวคิดเรื่องพลังใจจาก Kelly McGonigal"
+  },
+  {
+    "id": "a1-003",
+    "level": "A1",
+    "number": 3,
+    "title": "Past Simple & Curiosity",
+    "titleTh": "การเล่าเรื่องในอดีต (จากการทดลองใน Drive)",
+    "subtitle": "Tell a real scientific story using Past Simple verbs.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "learn": {
+      "titleTh": "Past Simple Tense ในการเล่าเหตุการณ์ทดลอง",
+      "explanationTh": "เหตุการณ์ที่เกิดขึ้นในปี 1949 จบลงไปแล้วในอดีต จึงใช้กริยาช่อง 2 ทั้งแบบเติม -ed (studied, played, solved) และแบบเปลี่ยนรูป (put -> put, gave -> give)",
+      "keyPoints": [
+        "study -> studied (เปลี่ยน y เป็น i แล้วเติม -ed)",
+        "give -> gave, feel -> felt (กริยาเปลี่ยนรูป)",
+        "put -> put (รูปคงเดิมทั้งปัจจุบันและอดีต)"
+      ],
+      "patterns": [
+        { "pattern": "In [year], Subject + V2", "meaningTh": "ในปี ..., ประธานได้ทำ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Nobody gave the monkeys food.",
+        "th": "ไม่มีใครให้อาหารแก่ลิง",
+        "context": "gave เป็นช่อง 2 ของ give"
+      },
+      {
+        "en": "The monkeys solved the puzzles quickly.",
+        "th": "ลิงแก้ปริศนาได้อย่างรวดเร็ว",
+        "context": "solved เติม -d เพื่อบอกอดีต"
+      }
+    ],
+    "articleId": "a1-art-03",
+    "comprehension": [
+      {
+        "id": "a1-003-c1",
+        "type": "comprehension",
+        "prompt": "Why did the monkeys play with the puzzles?",
+        "promptTh": "ทำไมลิงจึงเล่นกับปริศนา?",
+        "options": ["For food prizes", "Because it felt fun", "Because they were afraid", "Nobody knows"],
+        "answer": "Because it felt fun",
+        "explanationTh": "บทความระบุว่า 'They enjoyed learning simply because it felt fun.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-003-p1",
+        "type": "fill_blank",
+        "prompt": "In 1949, a scientist ___ eight monkeys.",
+        "promptTh": "เลือกรูปอดีตของ study",
+        "options": ["study", "studies", "studied", "studying"],
+        "answer": "studied",
+        "explanationTh": "study ลงท้ายด้วยพยัญชนะ+y เปลี่ยน y เป็น i แล้วเติม -ed -> studied"
+      },
+      {
+        "id": "a1-003-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคให้ถูกต้อง",
+        "options": ["quickly", "solved", "They", "the puzzles"],
+        "answer": "They solved the puzzles quickly",
+        "explanationTh": "They + solved + the puzzles + quickly"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Past Simple ผ่านการทดลองเรื่องแรงจูงใจภายในของ Harry Harlow จากหนังสือ Drive"
+  },
+  {
+    "id": "a1-004",
+    "level": "A1",
+    "number": 4,
+    "title": "Writing Quiet Reminders",
+    "titleTh": "การเตือนตัวเองด้วยประโยคคำคุณศัพท์ (จาก Meditations)",
+    "subtitle": "Describe personal qualities using adjectives like kind, patient, and humble.",
+    "durationMin": 15,
+    "category": "Reading",
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "การใช้ to be + Adjective เพื่อบอกคุณสมบัติ",
+      "explanationTh": "เมื่อเราพูดถึงนิสัยหรือคุณธรรม เช่น ใจดี อดทน ถ่อมตน ในภาษาอังกฤษต้องมีกริยา 'be' นำหน้าคำคุณศัพท์เสมอ เช่น 'to be kind, patient, and humble'",
+      "keyPoints": [
+        "remind oneself to be + adj: เตือนตัวเองให้เป็น...",
+        "full of + noun: เต็มไปด้วย..."
+      ],
+      "patterns": [
+        { "pattern": "remind + someone + to be + adj", "meaningTh": "เตือนให้ใครสักคนเป็นคน..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "He reminded himself to be kind and patient.",
+        "th": "เขาเตือนตัวเองให้มีเมตตาและอดทน",
+        "context": "to be + adjective"
+      }
+    ],
+    "articleId": "a1-art-04",
+    "comprehension": [
+      {
+        "id": "a1-004-c1",
+        "type": "comprehension",
+        "prompt": "When did Marcus Aurelius write his quiet notes?",
+        "promptTh": "มาร์คัส ออเรลิอัส เขียนบันทึกเงียบๆ ในเวลาใด?",
+        "options": ["At noon", "At night", "In the market", "Only on Sundays"],
+        "answer": "At night",
+        "explanationTh": "บทความบอกว่า 'At night, he wrote quiet notes to himself.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-004-p1",
+        "type": "fill_blank",
+        "prompt": "I remind myself ___ patient every day.",
+        "promptTh": "เติมคำที่เชื่อมกับคำคุณศัพท์ patient",
+        "options": ["be", "to be", "is", "being"],
+        "answer": "to be",
+        "explanationTh": "remind oneself + to be + adjective"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้คำคุณศัพท์บอกคุณสมบัติและโครงสร้าง remind oneself to be จาก Meditations"
+  },
+  {
+    "id": "a1-005",
+    "level": "A1",
+    "number": 5,
+    "title": "Hidden Habits & Daily Life",
+    "titleTh": "เบื้องหลังนิสัยประจำวัน (จาก Inner Work)",
+    "subtitle": "Use prepositions (at, without, behind) to describe everyday actions.",
+    "durationMin": 15,
+    "category": "Foundation",
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "การใช้ without + V-ing (โดยปราศจากการ...)",
+      "explanationTh": "คำบุพบท 'without' แปลว่า 'โดยไม่...' เมื่อตามด้วยคำกริยา จะต้องเติม -ing เสมอ เช่น without thinking (โดยไม่ได้คิด)",
+      "keyPoints": [
+        "without + V-ing: โดยไม่ต้อง...",
+        "stop at / go at: หยุดที่ / ไปที่"
+      ],
+      "patterns": [
+        { "pattern": "Subject + Verb + without + V-ing", "meaningTh": "ทำบางอย่างโดยไม่ได้..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "We stop at red lights without thinking.",
+        "th": "เราหยุดที่ไฟแดงโดยไม่ได้ตั้งใจคิด",
+        "context": "without + thinking"
+      }
+    ],
+    "articleId": "a1-art-05",
+    "comprehension": [
+      {
+        "id": "a1-005-c1",
+        "type": "comprehension",
+        "prompt": "What does the unconscious mind work behind?",
+        "promptTh": "จิตไร้สำนึกทำงานอยู่เบื้องหลังสิ่งใด?",
+        "options": ["Our daily habits", "Traffic lights only", "Expensive cars", "Nothing"],
+        "answer": "Our daily habits",
+        "explanationTh": "ประโยคสุดท้ายระบุว่า 'It works quietly behind our daily habits.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-005-p1",
+        "type": "fill_blank",
+        "prompt": "Sometimes we act without ___.",
+        "promptTh": "เติมคำกริยาหลัง without",
+        "options": ["think", "thinking", "thought", "to think"],
+        "answer": "thinking",
+        "explanationTh": "หลัง without ต้องใช้ V-ing (thinking)"
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ A1 แล้ว! คุณสามารถอ่านและเข้าใจแนวคิดจิตวิทยาและปรัชญาง่ายๆ พร้อมใช้โครงสร้างประโยคพื้นฐานได้ครบถ้วน"
+  }
+]

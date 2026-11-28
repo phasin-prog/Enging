@@ -1,0 +1,186 @@
+[
+  {
+    "id": "b1-art-01",
+    "level": "B1",
+    "title": "Adler's Individual Psychology",
+    "titleTh": "จิตวิทยาเอกัตบุคคลของอัลเฟรด แอดเลอร์ (จาก Individual Psychology)",
+    "topic": "Psychology",
+    "readingTimeMin": 5,
+    "isDailyFeatured": true,
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "After an initial close association with Sigmund Freud, Alfred Adler separated from him and developed a very different view of human nature.",
+            "textTh": "หลังจากความสัมพันธ์ใกล้ชิดในช่วงแรกกับซิกมันด์ ฟรอยด์ อัลเฟรด แอดเลอร์ ได้แยกตัวออกมาและพัฒนามุมมองต่อธรรมชาติมนุษย์ที่แตกต่างออกไปอย่างมาก"
+          },
+          {
+            "id": "s2",
+            "text": "While Freud focused on unconscious drives from the past, Adler emphasized how people actively shape their lives around future goals and social belonging.",
+            "textTh": "ในขณะที่ฟรอยด์มุ่งเน้นไปที่แรงขับไร้สำนึกจากอดีต แอดเลอร์กลับเน้นว่าผู้คนสร้างชีวิตของตนอย่างกระตือรือร้นรอบเป้าหมายในอนาคตและความเป็นส่วนหนึ่งของสังคม"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "According to Adler, every person forms a unique lifestyle early in life, yet this pattern can always be reconsidered when we gain new courage.",
+            "textTh": "ตามแนวคิดของแอดเลอร์ ทุกคนต่างก่อร่างรูปแบบชีวิตเฉพาะตัวตั้งแต่เยาว์วัย ทว่ารูปแบบนี้อาจถูกทบทวนใหม่ได้เสมอเมื่อเราเกิดความกล้าหาญครั้งใหม่"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-b1-01",
+        "word": "association",
+        "level": "B1",
+        "meaningTh": "ความสัมพันธ์ การร่วมงาน การเชื่อมโยง",
+        "exampleEn": "After an initial close association with Freud, Adler separated.",
+        "exampleTh": "หลังจากร่วมงานอย่างใกล้ชิดในระยะแรกกับฟรอยด์ แอดเลอร์ก็แยกตัวออกมา",
+        "articleId": "b1-art-01"
+      },
+      {
+        "id": "v-b1-02",
+        "word": "emphasize",
+        "level": "B1",
+        "meaningTh": "เน้นย้ำ ให้ความสำคัญเป็นพิเศษ",
+        "exampleEn": "Adler emphasized future goals and social belonging.",
+        "exampleTh": "แอดเลอร์เน้นย้ำเป้าหมายในอนาคตและความเป็นส่วนหนึ่งของสังคม",
+        "articleId": "b1-art-01"
+      }
+    ]
+  },
+  {
+    "id": "b1-art-02",
+    "level": "B1",
+    "title": "From Cold War Defense to the Burnout Society",
+    "titleTh": "จากยุคภูมิคุ้มกันสู่สังคมแห่งความเหนื่อยล้า (จาก The Burnout Society)",
+    "topic": "Society & Culture",
+    "readingTimeMin": 5,
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In the past century, societies were organized around defending themselves against external threats and foreign enemies.",
+            "textTh": "ในศตวรรษที่ผ่านมา สังคมถูกจัดระเบียบขึ้นรอบการป้องกันตนเองจากภัยคุกคามภายนอกและศัตรูต่างถิ่น"
+          },
+          {
+            "id": "s2",
+            "text": "Today, philosopher Byung-Chul Han argues that our greatest illnesses no longer come from external attacks, but from an excess of positivity and self-pressure.",
+            "textTh": "ปัจจุบัน นักปรัชญา บยอง-ชอล ฮัน โต้แย้งว่าความเจ็บป่วยที่ยิ่งใหญ่ที่สุดของเราไม่ได้มาจากการโจมตีภายนอกอีกต่อไป แต่เกิดจากความล้นเกินของการคิดบวกและแรงกดดันตัวเอง"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "People push themselves to achieve more every hour until exhaustion becomes a quiet epidemic.",
+            "textTh": "ผู้คนผลักดันตัวเองให้ประสบความสำเร็จมากขึ้นทุกชั่วโมง จนกระทั่งความอ่อนล้ากลายเป็นโรคระบาดอันเงียบงัน"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-b1-03",
+        "word": "excess",
+        "level": "B1",
+        "meaningTh": "ความมากเกินไป ส่วนเกิน",
+        "exampleEn": "Our illnesses come from an excess of positivity.",
+        "exampleTh": "ความเจ็บป่วยของเราเกิดจากความล้นเกินของการเร่งเร้าตัวเอง",
+        "articleId": "b1-art-02"
+      },
+      {
+        "id": "v-b1-04",
+        "word": "exhaustion",
+        "level": "B1",
+        "meaningTh": "ความเหนื่อยล้าหมดแรง",
+        "exampleEn": "Exhaustion becomes a quiet epidemic.",
+        "exampleTh": "ความเหนื่อยล้ากลายเป็นโรคระบาดอันเงียบงัน",
+        "articleId": "b1-art-02"
+      }
+    ]
+  },
+  {
+    "id": "b1-art-03",
+    "level": "B1",
+    "title": "Viktor Frankl and the Search for Meaning",
+    "titleTh": "วิกเตอร์ แฟรงเคิล กับการค้นหาความหมาย (จาก Viktor Frankl's Search for Meaning)",
+    "topic": "History",
+    "readingTimeMin": 5,
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Viktor Frankl was an Austrian psychiatrist who survived the horrors of the Holocaust during the Second World War.",
+            "textTh": "วิกเตอร์ แฟรงเคิล เป็นจิตแพทย์ชาวออสเตรียผู้รอดชีวิตจากความโหดร้ายของการฆ่าล้างเผ่าพันธุ์ในสงครามโลกครั้งที่สอง"
+          },
+          {
+            "id": "s2",
+            "text": "Even under unimaginable suffering, he observed that prisoners who held onto a sense of purpose had a stronger will to survive.",
+            "textTh": "แม้ภายใต้ความทุกข์ทรมานที่ไม่อาจจินตนาการได้ เขาสังเกตเห็นว่านักโทษที่ยึดมั่นในความหมายของชีวิตมีเจตจำนงในการมีชีวิตอยู่รอดที่แข็งแกร่งกว่า"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "He later founded logotherapy, a school of psychotherapy built on the idea that our primary human drive is the search for meaning.",
+            "textTh": "ต่อมาเขาได้ก่อตั้งโลโกเทอราพี ซึ่งเป็นสำนักจิตบำบัดที่สร้างขึ้นบนแนวคิดที่ว่าแรงขับหลักของมนุษย์คือการค้นหาความหมาย"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-b1-05",
+        "word": "survive",
+        "level": "B1",
+        "meaningTh": "รอดชีวิต อยู่รอด",
+        "exampleEn": "They had a stronger will to survive.",
+        "exampleTh": "พวกเขามีเจตจำนงในการอยู่รอดที่แข็งแกร่งกว่า",
+        "articleId": "b1-art-03"
+      },
+      {
+        "id": "v-b1-06",
+        "word": "purpose",
+        "level": "B1",
+        "meaningTh": "จุดมุ่งหมาย ความหมายของชีวิต",
+        "exampleEn": "Prisoners who held onto a sense of purpose endured.",
+        "exampleTh": "นักโทษที่ยึดมั่นในจุดมุ่งหมายสามารถอดทนฝ่าฟันได้",
+        "articleId": "b1-art-03"
+      }
+    ]
+  }
+]

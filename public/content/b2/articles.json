@@ -1,0 +1,186 @@
+[
+  {
+    "id": "b2-art-01",
+    "level": "B2",
+    "title": "The Fundamental Question of Philosophy (Albert Camus)",
+    "titleTh": "คำถามพื้นฐานของปรัชญาและความหมายของชีวิต (จาก The Myth of Sisyphus)",
+    "topic": "Philosophy",
+    "readingTimeMin": 6,
+    "isDailyFeatured": true,
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In The Myth of Sisyphus, Albert Camus begins not with abstract metaphysics, but with an urgent question: whether life is worth living.",
+            "textTh": "ในหนังสือ The Myth of Sisyphus อัลแบร์ กามูส์ ไม่ได้เริ่มต้นด้วยอภิปรัชญาอันเลื่อนลอย แต่เริ่มด้วยคำถามเร่งด่วนที่ว่า ชีวิตมีคุณค่าพอที่จะมีอยู่หรือไม่"
+          },
+          {
+            "id": "s2",
+            "text": "Whereas many thinkers treat the absurd as a final gloomy conclusion, Camus proposes treating it as a starting point for honest inquiry.",
+            "textTh": "ในขณะที่นักคิดจำนวนมากมองความไร้สาระของชีวิตเป็นบทสรุปสุดท้ายอันมืดมน กามูส์กลับเสนอให้มองมันเป็นจุดเริ่มต้นของการตั้งคำถามอย่างซื่อตรง"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "He observes that nobody dies for abstract ontological proofs, yet countless people live—or risk everything—for the ideas and illusions that give them a reason to exist.",
+            "textTh": "เขาสังเกตว่าไม่มีใครยอมตายเพื่อบทพิสูจน์ทางภววิทยาอันเป็นนามธรรม ทว่าผู้คนนับไม่ถ้วนกลับใช้ชีวิต—หรือยอมเสี่ยงทุกสิ่ง—เพื่ออุดมการณ์และภาพลวงตาที่มอบเหตุผลในการดำรงอยู่ให้แก่พวกเขา"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-b2-01",
+        "word": "absurd",
+        "level": "B2",
+        "meaningTh": "ความไร้เหตุผล ความย้อนแย้งระหว่างการแสวงหาความหมายกับโลกที่เงียบงัน",
+        "exampleEn": "Camus treats the absurd as a starting point.",
+        "exampleTh": "กามูส์มองความไร้สาระเป็นจุดเริ่มต้นของการสำรวจ",
+        "articleId": "b2-art-01"
+      },
+      {
+        "id": "v-b2-02",
+        "word": "inquiry",
+        "level": "B2",
+        "meaningTh": "การสืบค้น การตั้งคำถามและไต่สวนหาความจริง",
+        "exampleEn": "A starting point for honest inquiry.",
+        "exampleTh": "จุดเริ่มต้นของการไต่สวนหาความจริงอย่างซื่อตรง",
+        "articleId": "b2-art-01"
+      }
+    ]
+  },
+  {
+    "id": "b2-art-02",
+    "level": "B2",
+    "title": "Nietzsche Against Dogmatism",
+    "titleTh": "นีตเชอกับการวิพากษ์ลัทธิความเชื่อตายตัว (จาก Beyond Good and Evil)",
+    "topic": "Critical Thinking",
+    "readingTimeMin": 6,
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Friedrich Nietzsche suggests that much of traditional dogmatic philosophy rested not on pure objective truth, but on grammatical habits and personal prejudices.",
+            "textTh": "ฟรีดริช นีตเชอ เสนอว่าปรัชญาแบบยึดมั่นถือมั่นในอดีตจำนวนมากไม่ได้ตั้งอยู่บนความจริงเชิงวัตถุวิสัยอันบริสุทธิ์ แต่อาศัยความเคยชินทางไวยากรณ์และอคติส่วนบุคคล"
+          },
+          {
+            "id": "s2",
+            "text": "He argues that claiming to possess an absolute, unchanging truth often denies 'perspective'—which he considers the fundamental condition of life.",
+            "textTh": "เขาโต้แย้งว่าการอ้างว่าครอบครองความจริงสัมบูรณ์ที่ไม่แปรเปลี่ยนมักเป็นการปฏิเสธ 'มุมมอง' ซึ่งเป็นเงื่อนไขพื้นฐานของชีวิต"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Yet Nietzsche does not merely reject the past; he recognizes that the long struggle against rigid dogma forged a remarkable intellectual tension and wakefulness.",
+            "textTh": "ทว่านีตเชอไม่ได้เพียงปฏิเสธอดีตเท่านั้น เขายอมรับว่าการต่อสู้อันยาวนานกับความเชื่อตายตัวได้หล่อหลอมความตึงเครียดทางปัญญาและความตื่นรู้ที่ยอดเยี่ยมขึ้นมา"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-b2-03",
+        "word": "dogma",
+        "level": "B2",
+        "meaningTh": "หลักความเชื่อที่ยึดถือตายตัวโดยไม่ตั้งคำถาม",
+        "exampleEn": "The struggle against rigid dogma forged intellectual wakefulness.",
+        "exampleTh": "การต่อสู้กับหลักความเชื่อตายตัวหล่อหลอมความตื่นรู้ทางปัญญา",
+        "articleId": "b2-art-02"
+      },
+      {
+        "id": "v-b2-04",
+        "word": "prejudice",
+        "level": "B2",
+        "meaningTh": "อคติ ความลำเอียงที่ตั้งไว้ล่วงหน้า",
+        "exampleEn": "Philosophy often rested on personal prejudices.",
+        "exampleTh": "ปรัชญามักตั้งอยู่บนอคติส่วนบุคคล",
+        "articleId": "b2-art-02"
+      }
+    ]
+  },
+  {
+    "id": "b2-art-03",
+    "level": "B2",
+    "title": "Extraordinary Men & Moral Transgression (Dostoevsky)",
+    "titleTh": "ทฤษฎีคนเหนือคนและการละเมิดศีลธรรม (จาก Crime and Punishment)",
+    "topic": "Literature",
+    "readingTimeMin": 6,
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In Fyodor Dostoevsky's Crime and Punishment, the protagonist Raskolnikov rationalizes murder by dividing humanity into ordinary and extraordinary individuals.",
+            "textTh": "ในนวนิยาย อาชญากรรมและการลงทัณฑ์ ของดอสโตเยฟสกี ตัวเอกราสโคลนิคอฟหาเหตุผลมาชอบธรรมให้การฆาตกรรม โดยแบ่งมนุษย์ออกเป็นคนธรรมดากับบุคคลผู้เหนือธรรมดา"
+          },
+          {
+            "id": "s2",
+            "text": "He claims that great leaders and legislators inevitably transgressed ancient laws in order to establish a new order.",
+            "textTh": "เขาอ้างว่าผู้นำและผู้บัญญัติกฎหมายผู้ยิ่งใหญ่มักละเมิดกฎหมายเก่าแก่เสมอเพื่อสถาปนาระเบียบใหม่ขึ้นมา"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Despite his cold intellectual theory, Raskolnikov soon discovers that human conscience cannot be silenced by abstract logic alone.",
+            "textTh": "แม้จะมีทฤษฎีทางปัญญาที่เย็นชา แต่ไม่นานราสโคลนิคอฟก็ค้นพบว่ามโนธรรมของมนุษย์ไม่อาจถูกปิดปากด้วยตรรกะเชิงนามธรรมเพียงอย่างเดียวได้"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-b2-05",
+        "word": "transgress",
+        "level": "B2",
+        "meaningTh": "ละเมิด ก้าวล่วงกฎเกณฑ์หรือศีลธรรม",
+        "exampleEn": "Leaders transgressed ancient laws to make new ones.",
+        "exampleTh": "ผู้นำละเมิดกฎหมายเก่าเพื่อสร้างกฎหมายใหม่",
+        "articleId": "b2-art-03"
+      },
+      {
+        "id": "v-b2-06",
+        "word": "conscience",
+        "level": "B2",
+        "meaningTh": "มโนธรรม สำนึกผิดชอบชั่วดี",
+        "exampleEn": "Human conscience cannot be silenced by abstract logic.",
+        "exampleTh": "มโนธรรมของมนุษย์ไม่อาจถูกปิดปากด้วยตรรกะเพียงอย่างเดียว",
+        "articleId": "b2-art-03"
+      }
+    ]
+  }
+]

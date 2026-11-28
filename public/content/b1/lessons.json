@@ -1,0 +1,200 @@
+[
+  {
+    "id": "b1-001",
+    "level": "B1",
+    "number": 1,
+    "title": "Contrasting Perspectives (Adler vs. Freud)",
+    "titleTh": "การเปรียบเทียบแนวคิดด้วย While & Yet (จาก Adler)",
+    "subtitle": "Compare competing theories clearly using 'while' and 'yet'.",
+    "durationMin": 20,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ While (ในขณะที่) และ Yet (ทว่า) เพื่อเปรียบเทียบมุมมอง",
+      "explanationTh": "ในการอ่านบทความเชิงจิตวิทยาและประวัติศาสตร์ความคิด เรามักพบการเทียบสองแนวคิดในประโยคเดียวด้วย 'While A..., B...' และการใช้ 'yet' เพื่อเปิดทางเลือกใหม่ที่ไม่ยึดติดกับอดีต",
+      "keyPoints": [
+        "While [Theory A], [Theory B]: ในขณะที่ทฤษฎี A เน้นสิ่งนี้ ทฤษฎี B กลับเน้นอีกสิ่ง",
+        "Passive Modal: can always be reconsidered (สามารถถูกทบทวนใหม่ได้เสมอ)"
+      ],
+      "patterns": [
+        { "pattern": "While X focused on A, Y emphasized B.", "meaningTh": "ในขณะที่ X มุ่งเน้น A, Y กลับเน้น B" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "While Freud focused on past drives, Adler emphasized future goals.",
+        "th": "ในขณะที่ฟรอยด์มุ่งเน้นแรงขับในอดีต แอดเลอร์กลับเน้นเป้าหมายในอนาคต",
+        "context": "เปรียบเทียบแนวคิดของนักจิตวิทยาสองท่าน"
+      }
+    ],
+    "articleId": "b1-art-01",
+    "comprehension": [
+      {
+        "id": "b1-001-c1",
+        "type": "comprehension",
+        "prompt": "How did Adler's focus differ from Freud's?",
+        "promptTh": "จุดเน้นของแอดเลอร์ต่างจากฟรอยด์อย่างไร?",
+        "options": [
+          "Adler focused only on dreams",
+          "Adler emphasized future goals and social belonging",
+          "Adler rejected all human psychology",
+          "They had identical theories"
+        ],
+        "answer": "Adler emphasized future goals and social belonging",
+        "explanationTh": "บทความระบุว่า 'Adler emphasized how people actively shape their lives around future goals and social belonging.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-001-p1",
+        "type": "fill_blank",
+        "prompt": "Early habits can always be ___ when we gain new courage.",
+        "promptTh": "เลือกกริยาช่อง 3 ในโครงสร้าง Passive Voice (can be + V3)",
+        "options": ["reconsider", "reconsidering", "reconsidered", "to reconsider"],
+        "answer": "reconsidered",
+        "explanationTh": "Modal + be + V3 (Past Participle): can always be reconsidered"
+      },
+      {
+        "id": "b1-001-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคให้ถูกต้อง",
+        "options": ["separated", "Adler", "from", "Freud"],
+        "answer": "Adler separated from Freud",
+        "explanationTh": "Adler + separated + from + Freud"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกโครงสร้างเปรียบเทียบแนวคิดด้วย While และ Passive Modal จากงานของ Alfred Adler"
+  },
+  {
+    "id": "b1-002",
+    "level": "B1",
+    "number": 2,
+    "title": "Cause, Contrast & Modern Society",
+    "titleTh": "การวิเคราะห์เหตุและผลในสังคมสมัยใหม่ (จาก The Burnout Society)",
+    "subtitle": "Use 'no longer... but from...' to explain historical shifts.",
+    "durationMin": 20,
+    "category": "Reading",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "โครงสร้าง No longer A, but B (ไม่ได้เกิดจาก A อีกต่อไป แต่เกิดจาก B)",
+      "explanationTh": "โครงสร้าง 'no longer A, but B' ทรงพลังมากในการอธิบายความเปลี่ยนแปลงของยุคสมัย เช่น จากภัยคุกคามภายนอก มาสู่แรงกดดันภายในใจของคนยุคใหม่",
+      "keyPoints": [
+        "no longer come from A, but from B",
+        "until + ประโยคผลลัพธ์: จนกระทั่ง..."
+      ],
+      "patterns": [
+        { "pattern": "X no longer comes from A, but from B.", "meaningTh": "X ไม่ได้มาจาก A อีกต่อไป แต่มาจาก B" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Our illnesses no longer come from external attacks, but from self-pressure.",
+        "th": "ความเจ็บป่วยของเราไม่ได้มาจากการโจมตีภายนอกอีกต่อไป แต่มาจากแรงกดดันตัวเอง",
+        "context": "ชี้ให้เห็นการเปลี่ยนผ่านของปัญหาสังคม"
+      }
+    ],
+    "articleId": "b1-art-02",
+    "comprehension": [
+      {
+        "id": "b1-002-c1",
+        "type": "comprehension",
+        "prompt": "According to Byung-Chul Han, what causes modern burnout?",
+        "promptTh": "ตามแนวคิดของ บยอง-ชอล ฮัน อะไรเป็นสาเหตุของภาวะหมดไฟในยุคนี้?",
+        "options": [
+          "Foreign armies",
+          "An excess of positivity and self-pressure",
+          "Too much rest",
+          "Lack of technology"
+        ],
+        "answer": "An excess of positivity and self-pressure",
+        "explanationTh": "บทความระบุว่า 'from an excess of positivity and self-pressure.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-002-p1",
+        "type": "fill_blank",
+        "prompt": "The problem no ___ comes from outside, but from within.",
+        "promptTh": "เติมคำในสำนวน 'ไม่...อีกต่อไป'",
+        "options": ["long", "longer", "longest", "more"],
+        "answer": "longer",
+        "explanationTh": "no longer แปลว่า ไม่...อีกต่อไป"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้โครงสร้าง no longer... but... จากหนังสือ The Burnout Society"
+  },
+  {
+    "id": "b1-003",
+    "level": "B1",
+    "number": 3,
+    "title": "Relative Clauses & Purpose",
+    "titleTh": "การใช้ Relative Clauses ขยายบุคคลและแนวคิด (จาก Viktor Frankl)",
+    "subtitle": "Connect detailed descriptions using 'who' and 'built on the idea that'.",
+    "durationMin": 20,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ who และ that เพื่อขยายคำนามให้ลึกซึ้งขึ้น",
+      "explanationTh": "เมื่อต้องการอธิบายว่าบุคคลหรือแนวคิดหนึ่งมีลักษณะอย่างไรโดยไม่ตัดประโยคสั้นๆ เราใช้ Relative Pronouns เช่น 'who' (ผู้ซึ่ง) และ 'built on the idea that...' (ที่สร้างขึ้นบนแนวคิดที่ว่า...)",
+      "keyPoints": [
+        "prisoners who held onto a sense of purpose",
+        "a school of psychotherapy built on the idea that..."
+      ],
+      "patterns": [
+        { "pattern": "[Person] who + Verb...", "meaningTh": "บุคคลผู้ซึ่ง..." },
+        { "pattern": "built on the idea that + [Clause]", "meaningTh": "สร้างขึ้นบนแนวคิดที่ว่า..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Viktor Frankl was an Austrian psychiatrist who survived the Holocaust.",
+        "th": "วิกเตอร์ แฟรงเคิล เป็นจิตแพทย์ชาวออสเตรียผู้รอดชีวิตจากการฆ่าล้างเผ่าพันธุ์",
+        "context": "who ขยาย psychiatrist"
+      }
+    ],
+    "articleId": "b1-art-03",
+    "comprehension": [
+      {
+        "id": "b1-003-c1",
+        "type": "comprehension",
+        "prompt": "What is logotherapy based on?",
+        "promptTh": "โลโกเทอราพีสร้างขึ้นบนแนวคิดใด?",
+        "options": [
+          "The desire for wealth",
+          "The search for meaning as our primary human drive",
+          "Avoiding all suffering",
+          "Forgetting the past completely"
+        ],
+        "answer": "The search for meaning as our primary human drive",
+        "explanationTh": "บทความระบุว่า 'built on the idea that our primary human drive is the search for meaning.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-003-p1",
+        "type": "fill_blank",
+        "prompt": "People ___ have a clear purpose often show greater resilience.",
+        "promptTh": "เลือก Relative Pronoun สำหรับขยาย People",
+        "options": ["which", "who", "whose", "where"],
+        "answer": "who",
+        "explanationTh": "ใช้ who ขยายคำนามที่เป็นบุคคล (People)"
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ B1 แล้ว! คุณสามารถอ่านบทความจิตวิทยาและปรัชญาร่วมสมัยพร้อมเข้าใจโครงสร้าง Relative Clauses ได้อย่างแม่นยำ"
+  }
+]

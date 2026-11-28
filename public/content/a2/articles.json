@@ -1,0 +1,191 @@
+[
+  {
+    "id": "a2-art-01",
+    "level": "A2",
+    "title": "On the Shortness of Life (Seneca)",
+    "titleTh": "ว่าด้วยความสั้นของชีวิต (จาก Seneca)",
+    "topic": "Philosophy",
+    "readingTimeMin": 4,
+    "isDailyFeatured": true,
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 2
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Many people complain that human life is too short.",
+            "textTh": "ผู้คนมากมายบ่นว่าชีวิตมนุษย์นั้นสั้นเกินไป"
+          },
+          {
+            "id": "s2",
+            "text": "However, the Roman philosopher Seneca argued that we do not receive a short life; we make it short.",
+            "textTh": "อย่างไรก็ตาม นักปรัชญาโรมัน เซเนกา โต้แย้งว่าเราไม่ได้รับชีวิตที่สั้น แต่เราทำให้มันสั้นเอง"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Life is long enough if we invest our time wisely.",
+            "textTh": "ชีวิตนั้นยาวนานเพียงพอหากเราลงทุนใช้เวลาอย่างชาญฉลาด"
+          },
+          {
+            "id": "s4",
+            "text": "Just like money, a small amount grows when a careful owner manages it well.",
+            "textTh": "เช่นเดียวกับเงินตรา แม้มีจำนวนไม่มากก็งอกเงยได้เมื่อเจ้าของที่รอบคอบบริหารจัดการมันอย่างดี"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a2-01",
+        "word": "complain",
+        "level": "A2",
+        "meaningTh": "บ่น ร้องเรียน",
+        "exampleEn": "Many people complain that life is too short.",
+        "exampleTh": "หลายคนบ่นว่าชีวิตสั้นเกินไป",
+        "articleId": "a2-art-01"
+      },
+      {
+        "id": "v-a2-02",
+        "word": "invest",
+        "level": "A2",
+        "meaningTh": "ลงทุน ใช้เวลาหรือทรัพยากรให้เกิดผล",
+        "exampleEn": "Life is long enough if we invest our time wisely.",
+        "exampleTh": "ชีวิตยาวพอหากเราลงทุนเวลาอย่างชาญฉลาด",
+        "articleId": "a2-art-01"
+      }
+    ]
+  },
+  {
+    "id": "a2-art-02",
+    "level": "A2",
+    "title": "Beginner's Mind (Shunryu Suzuki)",
+    "titleTh": "จิตของ ผู้เริ่มต้น (จาก Zen Mind, Beginner's Mind)",
+    "topic": "Philosophy",
+    "readingTimeMin": 4,
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In Zen practice, having a beginner's mind means staying open, curious, and free of rigid expectations.",
+            "textTh": "ในการฝึกเซน การมีจิตของผู้เริ่มต้นหมายถึงการเปิดใจ ใฝ่รู้ และปราศจากความคาดหวังที่ตายตัว"
+          },
+          {
+            "id": "s2",
+            "text": "In the beginner's mind there are many possibilities, but in the expert's mind there are few.",
+            "textTh": "ในจิตของผู้เริ่มต้นมีความเป็นไปได้มากมาย แต่ในจิตของผู้เชี่ยวชาญกลับมีอยู่น้อยนิด"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "When we think we already know everything, we stop noticing simple truths right in front of us.",
+            "textTh": "เมื่อเราคิดว่าเรารู้ทุกอย่างแล้ว เราก็จะหยุดสังเกตความจริงเรียบง่ายที่อยู่ตรงหน้าเรา"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a2-03",
+        "word": "possibility",
+        "level": "A2",
+        "meaningTh": "ความเป็นไปได้ โอกาส",
+        "exampleEn": "In the beginner's mind there are many possibilities.",
+        "exampleTh": "ในจิตของผู้เริ่มต้นมีความเป็นไปได้มากมาย",
+        "articleId": "a2-art-02"
+      },
+      {
+        "id": "v-a2-04",
+        "word": "rigid",
+        "level": "A2",
+        "meaningTh": "แข็งทื่อ ตายตัว ไม่ยืดหยุ่น",
+        "exampleEn": "Stay free of rigid expectations.",
+        "exampleTh": "อยู่ให้ห่างจากความคาดหวังที่ตายตัว",
+        "articleId": "a2-art-02"
+      }
+    ]
+  },
+  {
+    "id": "a2-art-03",
+    "level": "A2",
+    "title": "What Is Psychology? (Gillian Butler)",
+    "titleTh": "จิตวิทยาคืออะไร? (จาก Psychology: A Very Short Introduction)",
+    "topic": "Science",
+    "readingTimeMin": 4,
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Psychology is the scientific study of human behavior, emotion, and thought.",
+            "textTh": "จิตวิทยาคือการศึกษาเชิงวิทยาศาสตร์เกี่ยวกับพฤติกรรม อารมณ์ และความคิดของมนุษย์"
+          },
+          {
+            "id": "s2",
+            "text": "Psychologists do not read minds; instead, they observe patterns and test ideas carefully.",
+            "textTh": "นักจิตวิทยาไม่ได้อ่านใจคน แต่พวกเขาสังเกตรูปแบบพฤติกรรมและทดสอบสมมติฐานอย่างรอบคอบ"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "By understanding how memory, attention, and stress work, we can improve both learning and daily well-being.",
+            "textTh": "ด้วยการเข้าใจว่าความจำ สมาธิ และความเครียดทำงานอย่างไร เราสามารถพัฒนาทั้งการเรียนรู้และสุขภาวะในชีวิตประจำวันได้"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a2-05",
+        "word": "observe",
+        "level": "A2",
+        "meaningTh": "สังเกตการณ์ เฝ้าดู",
+        "exampleEn": "They observe patterns and test ideas.",
+        "exampleTh": "พวกเขาสังเกตรูปแบบและทดสอบแนวคิด",
+        "articleId": "a2-art-03"
+      },
+      {
+        "id": "v-a2-06",
+        "word": "behavior",
+        "level": "A2",
+        "meaningTh": "พฤติกรรม การกระทำ",
+        "exampleEn": "Psychology studies human behavior.",
+        "exampleTh": "จิตวิทยาศึกษาพฤติกรรมมนุษย์",
+        "articleId": "a2-art-03"
+      }
+    ]
+  }
+]

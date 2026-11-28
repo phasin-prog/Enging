@@ -1,0 +1,343 @@
+[
+  {
+    "id": "a1-art-01",
+    "level": "A1",
+    "title": "The Way to Happiness (Chris Prentiss)",
+    "titleTh": "หนทางสู่ความสุข (จาก Zen and the Art of Happiness)",
+    "topic": "Psychology",
+    "readingTimeMin": 3,
+    "isDailyFeatured": true,
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 1,
+      "vocabDiversity": 1,
+      "inferenceLevel": 1
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "There is a simple way to find lasting happiness.",
+            "textTh": "มีวิธีง่ายๆ ที่จะค้นพบความสุขที่ยั่งยืน"
+          },
+          {
+            "id": "s2",
+            "text": "First, we notice our thoughts every day.",
+            "textTh": "อย่างแรก เราสังเกตความคิดของตัวเองในทุกๆ วัน"
+          },
+          {
+            "id": "s3",
+            "text": "Small problems happen in everyday life, and that is normal.",
+            "textTh": "ปัญหาเล็กๆ น้อยๆ เกิดขึ้นได้ในชีวิตประจำวัน และนั่นเป็นเรื่องปกติ"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s4",
+            "text": "When we stay calm, we see new choices.",
+            "textTh": "เมื่อเราใจเย็นลง เราจะมองเห็นทางเลือกใหม่ๆ"
+          },
+          {
+            "id": "s5",
+            "text": "Happiness is not a distant place; it is a daily practice.",
+            "textTh": "ความสุขไม่ใช่สถานที่ที่อยู่ห่างไกล แต่มันคือการฝึกฝนในทุกวัน"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a1-01",
+        "word": "lasting",
+        "level": "A1",
+        "meaningTh": "ยั่งยืน ยาวนาน",
+        "exampleEn": "There is a simple way to find lasting happiness.",
+        "exampleTh": "มีวิธีง่ายๆ ที่จะค้นพบความสุขที่ยั่งยืน",
+        "articleId": "a1-art-01"
+      },
+      {
+        "id": "v-a1-02",
+        "word": "notice",
+        "level": "A1",
+        "meaningTh": "สังเกต รับรู้",
+        "exampleEn": "First, we notice our thoughts every day.",
+        "exampleTh": "อย่างแรก เราสังเกตความคิดของตัวเองทุกวัน",
+        "articleId": "a1-art-01"
+      },
+      {
+        "id": "v-a1-03",
+        "word": "practice",
+        "level": "A1",
+        "meaningTh": "การฝึกฝน การปฏิบัติ",
+        "exampleEn": "It is a daily practice.",
+        "exampleTh": "มันคือการฝึกฝนในทุกวัน",
+        "articleId": "a1-art-01"
+      }
+    ]
+  },
+  {
+    "id": "a1-art-02",
+    "level": "A1",
+    "title": "What Is Willpower? (Kelly McGonigal)",
+    "titleTh": "พลังใจคืออะไร? (จาก The Willpower Instinct)",
+    "topic": "Psychology",
+    "readingTimeMin": 3,
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 1,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Willpower is the ability to control our attention, emotions, and desires.",
+            "textTh": "พลังใจคือความสามารถในการควบคุมความสนใจ อารมณ์ และความต้องการของเรา"
+          },
+          {
+            "id": "s2",
+            "text": "It helps us make healthy choices every day.",
+            "textTh": "มันช่วยให้เราเลือกสิ่งที่ดีต่อสุขภาพในทุกวัน"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Sometimes people feel tired and lose control.",
+            "textTh": "บางครั้งผู้คนรู้สึกเหนื่อยล้าและสูญเสียการควบคุมตัวเอง"
+          },
+          {
+            "id": "s4",
+            "text": "Good rest and lower stress make our willpower stronger.",
+            "textTh": "การพักผ่อนที่ดีและความเครียดที่ลดลงทำให้พลังใจของเราแข็งแกร่งขึ้น"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a1-04",
+        "word": "willpower",
+        "level": "A1",
+        "meaningTh": "พลังใจ ความมุ่งมั่นควบคุมตนเอง",
+        "exampleEn": "Willpower is the ability to control our attention.",
+        "exampleTh": "พลังใจคือความสามารถในการควบคุมความสนใจ",
+        "articleId": "a1-art-02"
+      },
+      {
+        "id": "v-a1-05",
+        "word": "ability",
+        "level": "A1",
+        "meaningTh": "ความสามารถ",
+        "exampleEn": "We build the ability to stay calm.",
+        "exampleTh": "เราสร้างความสามารถในการรักษาความสงบ",
+        "articleId": "a1-art-02"
+      }
+    ]
+  },
+  {
+    "id": "a1-art-03",
+    "level": "A1",
+    "title": "The Curious Monkeys (Daniel H. Pink)",
+    "titleTh": "ลิงผู้ใฝ่รู้กับการแก้ปริศนา (จาก Drive)",
+    "topic": "Science",
+    "readingTimeMin": 3,
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In 1949, a scientist named Harry Harlow studied eight monkeys.",
+            "textTh": "ในปี 1949 นักวิทยาศาสตร์ชื่อ แฮร์รี ฮาร์โลว์ ได้ศึกษาลิงแปดตัว"
+          },
+          {
+            "id": "s2",
+            "text": "He put simple wooden puzzles inside their cages.",
+            "textTh": "เขาวางปริศนาไม้แบบง่ายไว้ในกรงของพวกมัน"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Nobody gave the monkeys food or prizes for solving the puzzles.",
+            "textTh": "ไม่มีใครให้อาหารหรือรางวัลแก่ลิงเมื่อพวกมันแก้ปริศนาได้"
+          },
+          {
+            "id": "s4",
+            "text": "Still, the monkeys played with the puzzles and solved them quickly.",
+            "textTh": "ถึงอย่างนั้น ลิงก็เล่นกับปริศนาและแก้มันได้อย่างรวดเร็ว"
+          },
+          {
+            "id": "s5",
+            "text": "They enjoyed learning simply because it felt fun.",
+            "textTh": "พวกมันสนุกกับการเรียนรู้เพียงเพราะมันให้ความรู้สึกเพลิดเพลิน"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a1-06",
+        "word": "puzzle",
+        "level": "A1",
+        "meaningTh": "ปริศนา เกมฝึกสมอง",
+        "exampleEn": "He put simple wooden puzzles inside their cages.",
+        "exampleTh": "เขาวางปริศนาไม้แบบง่ายไว้ในกรง",
+        "articleId": "a1-art-03"
+      },
+      {
+        "id": "v-a1-07",
+        "word": "solve",
+        "level": "A1",
+        "meaningTh": "แก้ปัญหา ไขปริศนา",
+        "exampleEn": "The monkeys solved the puzzles quickly.",
+        "exampleTh": "ลิงแก้ปริศนาได้อย่างรวดเร็ว",
+        "articleId": "a1-art-03"
+      }
+    ]
+  },
+  {
+    "id": "a1-art-04",
+    "level": "A1",
+    "title": "Marcus Aurelius: Morning Notes",
+    "titleTh": "บันทึกยามเช้าของจักรพรรดิมาร์คัส ออเรลิอัส (จาก Meditations)",
+    "topic": "Philosophy",
+    "readingTimeMin": 3,
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 2
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Marcus Aurelius was a Roman emperor almost two thousand years ago.",
+            "textTh": "มาร์คัส ออเรลิอัส เป็นจักรพรรดิโรมันเมื่อเกือบสองพันปีก่อน"
+          },
+          {
+            "id": "s2",
+            "text": "He lived a busy life full of wars and hard work.",
+            "textTh": "พระองค์ทรงใช้ชีวิตที่วุ่นวายเต็มไปด้วยสงครามและงานหนัก"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "At night, he wrote quiet notes to himself.",
+            "textTh": "ในยามค่ำคืน พระองค์ทรงเขียนบันทึกเงียบๆ ถึงตัวเอง"
+          },
+          {
+            "id": "s4",
+            "text": "He reminded himself to be kind, patient, and humble every day.",
+            "textTh": "พระองค์ทรงเตือนตัวเองให้มีเมตตา อดทน และถ่อมตนในทุกๆ วัน"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a1-08",
+        "word": "patient",
+        "level": "A1",
+        "meaningTh": "อดทน ใจเย็น",
+        "exampleEn": "He reminded himself to be kind and patient.",
+        "exampleTh": "เขาเตือนตัวเองให้มีเมตตาและอดทน",
+        "articleId": "a1-art-04"
+      },
+      {
+        "id": "v-a1-09",
+        "word": "humble",
+        "level": "A1",
+        "meaningTh": "ถ่อมตน อ่อนน้อม",
+        "exampleEn": "A wise leader stays humble.",
+        "exampleTh": "ผู้นำที่ชาญฉลาดยังคงความถ่อมตน",
+        "articleId": "a1-art-04"
+      }
+    ]
+  },
+  {
+    "id": "a1-art-05",
+    "level": "A1",
+    "title": "Automatic Pilot (Robert A. Johnson)",
+    "titleTh": "จิตใต้สำนึกในชีวิตประจำวัน (จาก Inner Work)",
+    "topic": "Everyday Life",
+    "readingTimeMin": 3,
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 2
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Sometimes we drive a car and think about something else.",
+            "textTh": "บางครั้งเราขับรถยนต์และคิดถึงเรื่องอื่นอยู่"
+          },
+          {
+            "id": "s2",
+            "text": "We stop at red lights and go at green lights without thinking.",
+            "textTh": "เราหยุดที่ไฟแดงและออกรถที่ไฟเขียวโดยไม่ได้ตั้งใจคิด"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Psychologists call this hidden helper the unconscious mind.",
+            "textTh": "นักจิตวิทยาเรียกผู้ช่วยที่ซ่อนอยู่นี้ว่า จิตไร้สำนึก"
+          },
+          {
+            "id": "s4",
+            "text": "It works quietly behind our daily habits.",
+            "textTh": "มันทำงานอย่างเงียบๆ อยู่เบื้องหลังนิสัยประจำวันของเรา"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-a1-10",
+        "word": "unconscious",
+        "level": "A1",
+        "meaningTh": "ไร้สำนึก ที่ไม่รู้ตัว",
+        "exampleEn": "Psychologists call this the unconscious mind.",
+        "exampleTh": "นักจิตวิทยาเรียกสิ่งนี้ว่าจิตไร้สำนึก",
+        "articleId": "a1-art-05"
+      }
+    ]
+  }
+]

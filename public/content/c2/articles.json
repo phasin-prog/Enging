@@ -1,0 +1,167 @@
+[
+  {
+    "id": "c2-art-01",
+    "level": "C2",
+    "title": "Substance, Eternity, and Necessity (Spinoza)",
+    "titleTh": "สารัตถะ นิรันดรภาพ และความจำเป็น (จาก Ethics)",
+    "topic": "Philosophy",
+    "readingTimeMin": 8,
+    "isDailyFeatured": true,
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "In the geometric method of his Ethics, Baruch Spinoza distinguishes between that which is free—existing solely from the necessity of its own nature—and that which is constrained by external determination.",
+            "textTh": "ด้วยวิธีคิดเชิงเรขาคณิตในหนังสือ Ethics บารุค สปิโนซา จำแนกระหว่างสิ่งที่เป็นอิสระ—ซึ่งดำรงอยู่จากความจำเป็นแห่งธรรมชาติของมันเองเท่านั้น—กับสิ่งที่ถูกจำกัดกำหนดโดยปัจจัยภายนอก"
+          },
+          {
+            "id": "s2",
+            "text": "Eternity, in his rigorous formulation, is not indefinite temporal duration, but existence itself insofar as it is conceived necessarily to follow from an eternal definition.",
+            "textTh": "นิรันดรภาพในนิยามอันเคร่งครัดของเขา ไม่ใช่ระยะเวลาที่ยืดยาวออกไปอย่างไม่มีที่สิ้นสุด หากแต่คือการดำรงอยู่นั่นเอง ในแง่ที่ถูกมโนภาพขึ้นว่าย่อมตามมาอย่างจำเป็นจากนิยามอันเป็นนิรันดร์"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Hence, things possessing nothing in common cannot be mutually apprehended, nor can one serve as the causal ground of the other.",
+            "textTh": "ฉะนั้น สรรพสิ่งอันไม่มีสิ่งใดร่วมกันเลยย่อมไม่อาจถูกรับรู้เข้าใจผ่านกันและกันได้ ทั้งไม่อาจทำหน้าที่เป็นเหตุต้นตอของอีกสิ่งหนึ่งได้ด้วย"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-c2-01",
+        "word": "apprehend",
+        "level": "C2",
+        "meaningTh": "รับรู้เข้าใจอย่างถ่องแท้ทางปัญญา (ในปรัชญา)",
+        "exampleEn": "Things having nothing in common cannot be mutually apprehended.",
+        "exampleTh": "สิ่งที่ไม่มีจุดร่วมกันย่อมไม่อาจเข้าใจผ่านกันและกันได้",
+        "articleId": "c2-art-01"
+      },
+      {
+        "id": "v-c2-02",
+        "word": "temporal",
+        "level": "C2",
+        "meaningTh": "เกี่ยวกับกาลเวลา ชั่วคราวทางโลก",
+        "exampleEn": "Eternity is not indefinite temporal duration.",
+        "exampleTh": "นิรันดรภาพไม่ใช่ความยาวนานทางกาลเวลาที่ไร้ขีดจำกัด",
+        "articleId": "c2-art-01"
+      }
+    ]
+  },
+  {
+    "id": "c2-art-02",
+    "level": "C2",
+    "title": "Nietzsche's Posthumous Ambiguities (Gilles Deleuze)",
+    "titleTh": "ความกำกวมทางปรัชญาของนีตเชอ (จาก Nietzsche and Philosophy)",
+    "topic": "Literature",
+    "readingTimeMin": 8,
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "As Gilles Deleuze remarks in his study of Nietzsche, a philosopher's posthumous reception is frequently burdened by reductive ambiguities.",
+            "textTh": "ดังที่ฌิลส์ เดอเลิซ ตั้งข้อสังเกตไว้ในการศึกษางานของนีตเชอ การรับรู้ที่มีต่อนักปรัชญาหลังมรณกรรมมักถูกถ่วงด้วยความกำกวมที่ลดทอนความหมาย"
+          },
+          {
+            "id": "s2",
+            "text": "Detractors have variously dismissed Nietzsche's aphorisms as over-violent poetry or pathological fragments, thereby overlooking the systematic critique beneath his stylistic audacity.",
+            "textTh": "ผู้วิพากษ์วิจารณ์ต่างพากันปัดตกคำคมของนีตเชอว่าเป็นเพียงบทกวีที่รุนแรงเกินไปหรือเศษเสี้ยวทางพยาธิสภาพ โดยมองข้ามการวิพากษ์อย่างเป็นระบบที่ซ่อนอยู่ใต้ความกล้าหาญทางสำนวนโวหารของเขา"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "sentences": [
+          {
+            "id": "s3",
+            "text": "Where English empiricism and pragmatism insulated readers from continental dialectics, Nietzsche's polemical intensity demanded a new image of thought altogether.",
+            "textTh": "ในบริบทที่ประจักษ์นิยมและปฏิบัตินิยมแบบอังกฤษแยกผู้อ่านออกจากวิภาษวิธีภาคพื้นทวีป ความเข้มข้นเชิงโต้แย้งของนีตเชอกลับเรียกร้องภาพลักษณ์ใหม่แห่งการคิดโดยสิ้นเชิง"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-c2-03",
+        "word": "posthumous",
+        "level": "C2",
+        "meaningTh": "หลังความตาย หลังจากผู้เขียนล่วงลับไปแล้ว",
+        "exampleEn": "A philosopher's posthumous reception is often burdened by ambiguity.",
+        "exampleTh": "การรับรู้งานของนักปรัชญาหลังมรณกรรมมักเผชิญความกำกวม",
+        "articleId": "c2-art-02"
+      },
+      {
+        "id": "v-c2-04",
+        "word": "polemical",
+        "level": "C2",
+        "meaningTh": "เชิงโต้แย้งหักล้างอย่างรุนแรงทางความคิด",
+        "exampleEn": "His polemical intensity challenged traditional philosophy.",
+        "exampleTh": "ความเข้มข้นเชิงโต้แย้งของเขาท้าทายปรัชญาดั้งเดิม",
+        "articleId": "c2-art-02"
+      }
+    ]
+  },
+  {
+    "id": "c2-art-03",
+    "level": "C2",
+    "title": "Leisure and the Birth of Theoretical Wisdom (Aristotle)",
+    "titleTh": "ยามว่างกับการถือกำเนิดของปัญญาเชิงทฤษฎี (จาก Metaphysics)",
+    "topic": "History",
+    "readingTimeMin": 8,
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "paragraphs": [
+      {
+        "id": "p1",
+        "sentences": [
+          {
+            "id": "s1",
+            "text": "Aristotle traces the emergence of pure sciences not to urgent material necessity, but to the historical attainment of leisure.",
+            "textTh": "อริสโตเติลสืบสาวการถือกำเนิดของวิทยาศาสตร์บริสุทธิ์ว่าไม่ได้เกิดจากความจำเป็นทางวัตถุอันเร่งด่วน หากแต่เกิดจากการบรรลุถึงยามว่างในประวัติศาสตร์"
+          },
+          {
+            "id": "s2",
+            "text": "Once arts devoted to utility and recreation had been secured, disciplines seeking knowledge for its own sake—such as the mathematical arts of ancient Egypt—flourished where contemplation was unhurried.",
+            "textTh": "ครั้นศิลปะเพื่อประโยชน์ใช้สอยและความบันเทิงมั่นคงแล้ว ศาสตร์ที่แสวงหาความรู้เพื่อตัวความรู้เอง—ดังเช่นคณิตศาสตร์ในอียิปต์โบราณ—จึงเบ่งบานขึ้นในพื้นที่ที่การใคร่ครวญไม่ต้องเร่งรีบ"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v-c2-05",
+        "word": "contemplation",
+        "level": "C2",
+        "meaningTh": "การพินิจพิเคราะห์ การใคร่ครวญอย่างลึกซึ้ง",
+        "exampleEn": "Pure science flourished where contemplation was unhurried.",
+        "exampleTh": "วิทยาศาสตร์บริสุทธิ์เบ่งบานในที่ที่การใคร่ครวญไม่เร่งรีบ",
+        "articleId": "c2-art-03"
+      }
+    ]
+  }
+]
