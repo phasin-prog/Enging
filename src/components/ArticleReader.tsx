@@ -354,7 +354,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
                 e.stopPropagation();
                 setRevealedCloze((prev) => ({ ...prev, [cKey]: true }));
               }}
-              className="inline-block min-w-[4.5ch] border-b-2 border-amber-600 dark:border-amber-400 bg-amber-100/70 dark:bg-amber-500/20 text-transparent rounded px-1 mx-0.5 select-none"
+              className="inline-block min-w-[4.5ch] border border-dashed border-amber-600/70 dark:border-amber-400/70 bg-amber-100/70 dark:bg-amber-500/20 text-transparent rounded-md px-1 mx-0.5 select-none"
               title="Tap to reveal word"
             >
               {tok}
