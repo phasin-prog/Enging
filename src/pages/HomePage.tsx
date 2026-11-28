@@ -92,95 +92,92 @@ export const HomePage: React.FC<HomePageProps> = ({
   const unresolvedMistakes = mistakes.filter((m) => !m.resolved).length;
 
   const [dayName] = useState(() =>
-    new Date().toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase()
+    new Date().toLocaleDateString('en-US', { weekday: 'long' })
   );
 
   return (
     <div className="space-y-6 pb-8">
       {/* Editorial Header */}
-      <div className="space-y-1 pt-1">
-        <div className="text-[11px] font-semibold tracking-widest text-slate-400 uppercase">
-          {dayName}, YOUR LEARNING JOURNEY
-        </div>
-        <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+      <div className="pt-1 space-y-1">
+        <h1 className="text-3xl font-bold tracking-tight text-stone-900 dark:text-stone-100 leading-tight">
           Keep learning.
         </h1>
-        <p className="text-sm text-slate-500 dark:text-slate-400">
-          A little progress every day.
+        <p className="text-sm text-stone-600 dark:text-stone-400">
+          {dayName} · A little progress every day.
         </p>
       </div>
 
       {/* Current Level Card */}
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-3">
+      <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-5 space-y-3 shadow-[0_1px_2px_rgba(24,24,27,0.04)]">
         <div className="flex items-center justify-between">
-          <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-            Your current level
+          <span className="text-xs font-medium text-stone-500 dark:text-stone-400">
+            Current Level
           </span>
           {settings.estimatedLevel && (
-            <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 font-medium">
+            <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-700/10 dark:bg-amber-500/20 text-amber-900 dark:text-amber-300 font-semibold">
               Est. {settings.estimatedLevel}
             </span>
           )}
         </div>
 
         <div className="flex items-baseline justify-between">
-          <div className="text-2xl font-bold text-slate-900 dark:text-white">
-            {currentLevelInfo.level} {currentLevelInfo.name}
+          <div className="text-2xl font-bold tracking-tight text-stone-900 dark:text-stone-100">
+            {currentLevelInfo.level} · {currentLevelInfo.name}
           </div>
-          <div className="text-lg font-bold text-amber-600 dark:text-amber-400">
+          <div className="text-lg font-bold text-amber-700 dark:text-amber-400 tabular-nums">
             {levelPct}%
           </div>
         </div>
 
-        <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+        <div className="w-full h-2 rounded-full bg-[#EFEAE0] dark:bg-[#222630] overflow-hidden">
           <div
-            className="h-full bg-slate-900 dark:bg-amber-500 rounded-full transition-all"
+            className="h-full bg-stone-900 dark:bg-amber-500 rounded-full transition-all"
             style={{ width: `${levelPct}%` }}
           />
         </div>
 
-        <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+        <div className="flex items-center justify-between text-xs text-stone-500 dark:text-stone-400 tabular-nums">
           <span>
             {completedInLevel} of {levelLessons.length} lessons completed
           </span>
           <button
             type="button"
             onClick={() => onNavigateTab('learn')}
-            className="font-semibold text-slate-800 dark:text-slate-200 hover:underline"
+            className="font-semibold text-stone-900 dark:text-stone-200 hover:underline"
           >
             View A1–C2 →
           </button>
         </div>
       </div>
 
-      {/* Continue Learning Card */}
+      {/* Continue Learning Hero Card */}
       {continueLesson && (
-        <div className="space-y-2">
-          <div className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+        <section className="space-y-2">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
             Continue Learning
-          </div>
+          </h2>
           <button
             type="button"
             onClick={() => onOpenLesson(continueLesson)}
-            className="w-full text-left bg-slate-900 dark:bg-slate-800 text-white rounded-2xl p-5 space-y-3 hover:opacity-95 transition-opacity"
+            className="w-full text-left bg-[#1C1E26] dark:bg-[#222632] border border-stone-800 dark:border-[#343A4A] text-stone-50 rounded-2xl p-5 space-y-3 hover:border-amber-500/70 transition-colors shadow-[0_6px_20px_rgba(24,24,27,0.12)]"
           >
-            <div className="flex items-center justify-between text-xs text-slate-300">
-              <span className="font-semibold">
+            <div className="flex items-center justify-between text-xs text-stone-300 tabular-nums">
+              <span className="font-semibold text-amber-400">
                 {continueLesson.level} · LESSON{' '}
                 {String(continueLesson.number).padStart(2, '0')}
               </span>
               <span>{continueLesson.durationMin} MIN</span>
             </div>
             <div>
-              <h2 className="text-lg font-bold leading-snug">
+              <div className="text-xl font-bold leading-snug reading-serif">
                 {continueLesson.title}
-              </h2>
-              <p className="text-xs text-slate-300 mt-1 line-clamp-2">
+              </div>
+              <p className="text-xs text-stone-300 mt-1 line-clamp-2">
                 {continueLesson.subtitle}
               </p>
             </div>
             <div className="flex items-center justify-between pt-1">
-              <span className="text-[11px] px-2.5 py-1 rounded-full bg-white/10 text-slate-200 capitalize">
+              <span className="text-[11px] px-2.5 py-1 rounded-full bg-white/10 text-stone-200 capitalize">
                 {(progressMap[continueLesson.id]?.status ?? 'not_started').replace(
                   '_',
                   ' '
@@ -192,149 +189,172 @@ export const HomePage: React.FC<HomePageProps> = ({
               </span>
             </div>
           </button>
-        </div>
+        </section>
       )}
 
       {/* Daily Reading */}
       {dailyArticle && (
-        <div className="space-y-2">
-          <div className="text-xs font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-            <span>Daily Reading</span>
-          </div>
+        <section className="space-y-2">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400 flex items-center gap-1.5">
+            <Sparkles className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+            <span>Daily Reading ({articles.length.toLocaleString()} in Library)</span>
+          </h2>
           <button
             type="button"
             onClick={() => onOpenArticle(dailyArticle)}
-            className="w-full text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex items-center justify-between gap-3 hover:border-slate-300 dark:hover:border-slate-700"
+            className="w-full text-left bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-4 flex items-center justify-between gap-3 hover:border-amber-600/60 transition-colors"
           >
             <div className="space-y-1">
-              <div className="text-[11px] font-semibold text-amber-600 dark:text-amber-400">
+              <div className="text-[11px] font-semibold text-amber-800 dark:text-amber-400">
                 {dailyArticle.level} · {dailyArticle.topic} ·{' '}
                 {dailyArticle.readingTimeMin} min
               </div>
-              <div className="text-base font-bold text-slate-900 dark:text-white reading-serif">
+              <div className="text-base font-bold text-stone-900 dark:text-stone-100 reading-serif">
                 {dailyArticle.title}
               </div>
-              <div className="text-xs text-slate-500 dark:text-slate-400">
+              <div className="text-xs text-stone-500 dark:text-stone-400">
                 {dailyArticle.titleTh}
               </div>
             </div>
-            <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center shrink-0 text-slate-700 dark:text-slate-200">
+            <div className="w-11 h-11 rounded-xl bg-[#EFEAE0] dark:bg-[#222630] flex items-center justify-center shrink-0 text-stone-700 dark:text-stone-200">
               <BookOpen className="w-5 h-5" />
             </div>
           </button>
-        </div>
+        </section>
       )}
 
-      {/* Your Activity */}
-      <div className="space-y-2">
-        <div className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+      {/* Activity Strip */}
+      <section className="space-y-2">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
           Your Activity
-        </div>
-        <div className="grid grid-cols-3 gap-2.5">
-          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-            <div className="text-xl font-bold text-slate-900 dark:text-white">
+        </h2>
+        <div className="grid grid-cols-3 bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl divide-x divide-[#E4DDD0] dark:divide-[#2B303C] tabular-nums">
+          <div className="p-3.5">
+            <div className="text-xl font-bold text-stone-900 dark:text-stone-100">
               {totalCompletedAll}
             </div>
-            <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+            <div className="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">
               Lessons done
             </div>
           </div>
-          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-            <div className="text-xl font-bold text-slate-900 dark:text-white">
+          <div className="p-3.5">
+            <div className="text-xl font-bold text-stone-900 dark:text-stone-100">
               {totalHours}h
             </div>
-            <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+            <div className="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">
               Learning time
             </div>
           </div>
-          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-            <div className="text-xl font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1">
+          <div className="p-3.5">
+            <div className="text-xl font-bold text-amber-700 dark:text-amber-400 flex items-center gap-1">
               <span>{stats.streakDays}</span>
               <Flame className="w-4 h-4" />
             </div>
-            <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+            <div className="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">
               Day streak
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* Quick Tools */}
-      <div className="grid grid-cols-2 gap-2.5">
-        <button
-          type="button"
-          onClick={onOpenLexicon}
-          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-amber-400"
-        >
-          <Layers className="w-4 h-4 text-amber-500" />
-          <div className="text-xs font-bold text-slate-900 dark:text-white">
-            3D Lexical Matrix
-          </div>
-          <div className="text-[11px] text-slate-500 dark:text-slate-400">
-            4,300+ words · A1→C2 Cline
-          </div>
-        </button>
-
-        <button
-          type="button"
-          onClick={onOpenIpaLab}
-          className="col-span-2 p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left flex items-center justify-between hover:border-amber-400"
-        >
-          <div className="space-y-0.5">
-            <div className="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
-              <Languages className="w-4 h-4 text-amber-500" />
-              <span>IPA & Pronunciation Lab (44 เสียง)</span>
+      {/* Study Labs & Notebooks */}
+      <section className="space-y-2">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
+          Study Labs & Tools
+        </h2>
+        <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl divide-y divide-[#E4DDD0] dark:divide-[#2B303C] overflow-hidden">
+          <button
+            type="button"
+            onClick={onOpenLexicon}
+            className="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+          >
+            <div className="flex items-center gap-3">
+              <Layers className="w-4 h-4 text-amber-700 dark:text-amber-400 shrink-0" />
+              <div>
+                <div className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+                  3D Lexical Matrix & PDF Corpus
+                </div>
+                <div className="text-xs text-stone-500 dark:text-stone-400">
+                  4,377 คำศัพท์ · A1→C2 Cline · การผันกริยา V1–V3 · รากศัพท์
+                </div>
+              </div>
             </div>
-            <div className="text-[11px] text-slate-500 dark:text-slate-400">
-              สระ 20 เสียง · พยัญชนะ 24 เสียง · Minimal Pairs & Ear Quiz
+            <ArrowRight className="w-4 h-4 text-stone-400 shrink-0" />
+          </button>
+
+          <button
+            type="button"
+            onClick={onOpenIpaLab}
+            className="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+          >
+            <div className="flex items-center gap-3">
+              <Languages className="w-4 h-4 text-amber-700 dark:text-amber-400 shrink-0" />
+              <div>
+                <div className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+                  IPA & Pronunciation Lab (44 เสียง)
+                </div>
+                <div className="text-xs text-stone-500 dark:text-stone-400">
+                  สระ 20 เสียง · พยัญชนะ 24 เสียง · Minimal Pairs & Ear Quiz
+                </div>
+              </div>
             </div>
-          </div>
-          <ArrowRight className="w-4 h-4 text-slate-400" />
-        </button>
+            <ArrowRight className="w-4 h-4 text-stone-400 shrink-0" />
+          </button>
 
-        <button
-          type="button"
-          onClick={onOpenPlacement}
-          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-slate-300"
-        >
-          <Compass className="w-4 h-4 text-sky-500" />
-          <div className="text-xs font-bold text-slate-900 dark:text-white">
-            Placement Test
-          </div>
-          <div className="text-[11px] text-slate-500 dark:text-slate-400">
-            Estimated CEFR Level
-          </div>
-        </button>
+          <button
+            type="button"
+            onClick={onOpenPlacement}
+            className="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+          >
+            <div className="flex items-center gap-3">
+              <Compass className="w-4 h-4 text-sky-700 dark:text-sky-400 shrink-0" />
+              <div>
+                <div className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+                  Placement Test
+                </div>
+                <div className="text-xs text-stone-500 dark:text-stone-400">
+                  ประเมินระดับเริ่มต้น (Estimated Level A1–C2)
+                </div>
+              </div>
+            </div>
+            <ArrowRight className="w-4 h-4 text-stone-400 shrink-0" />
+          </button>
 
-        <button
-          type="button"
-          onClick={() => onNavigateTab('progress', 'mistakes')}
-          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-slate-300"
-        >
-          <Target className="w-4 h-4 text-rose-500" />
-          <div className="text-xs font-bold text-slate-900 dark:text-white">
-            Mistakes ({unresolvedMistakes})
-          </div>
-          <div className="text-[11px] text-slate-500 dark:text-slate-400">
-            Review past errors
-          </div>
-        </button>
+          <div className="grid grid-cols-2 divide-x divide-[#E4DDD0] dark:divide-[#2B303C]">
+            <button
+              type="button"
+              onClick={() => onNavigateTab('progress', 'mistakes')}
+              className="px-4 py-3.5 flex items-center gap-2.5 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+            >
+              <Target className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0" />
+              <div>
+                <div className="text-xs font-semibold text-stone-900 dark:text-stone-100">
+                  Mistakes ({unresolvedMistakes})
+                </div>
+                <div className="text-[11px] text-stone-500 dark:text-stone-400">
+                  ทบทวนข้อผิดพลาด
+                </div>
+              </div>
+            </button>
 
-        <button
-          type="button"
-          onClick={() => onNavigateTab('progress', 'notebook')}
-          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-slate-300"
-        >
-          <NotebookPen className="w-4 h-4 text-emerald-500" />
-          <div className="text-xs font-bold text-slate-900 dark:text-white">
-            Notebook
+            <button
+              type="button"
+              onClick={() => onNavigateTab('progress', 'notebook')}
+              className="px-4 py-3.5 flex items-center gap-2.5 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+            >
+              <NotebookPen className="w-4 h-4 text-emerald-700 dark:text-emerald-400 shrink-0" />
+              <div>
+                <div className="text-xs font-semibold text-stone-900 dark:text-stone-100">
+                  Notebook
+                </div>
+                <div className="text-[11px] text-stone-500 dark:text-stone-400">
+                  สมุดบันทึกส่วนตัว
+                </div>
+              </div>
+            </button>
           </div>
-          <div className="text-[11px] text-slate-500 dark:text-slate-400">
-            Personal sentences
-          </div>
-        </button>
-      </div>
+        </div>
+      </section>
     </div>
   );
 };

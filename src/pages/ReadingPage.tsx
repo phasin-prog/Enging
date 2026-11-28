@@ -1,20 +1,29 @@
 import React, { useMemo, useState } from 'react';
-import { Bookmark, BookOpen, Languages, Sparkles } from 'lucide-react';
-import { useApp } from '../context/useApp';
+import {
+  BookOpen,
+  Bookmark,
+  Languages,
+  Search,
+  Sparkles,
+  Volume2,
+} from 'lucide-react';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
+import { useApp } from '../context/useApp';
 import type { Article, CEFRLevel, TopicCategory } from '../types';
 
 const TOPICS: ('All' | TopicCategory)[] = [
   'All',
-  'Everyday Life',
-  'Psychology',
   'Philosophy',
-  'History',
-  'Science',
+  'Psychology',
   'Literature',
+  'Everyday Life',
   'Society & Culture',
   'Critical Thinking',
+  'History',
+  'Science',
 ];
+
+const PAGE_SIZE = 24;
 
 interface ReadingPageProps {
   onOpenArticle: (article: Article) => void;
@@ -28,34 +37,59 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
   const { articles, bookmarks } = useApp();
   const [levelFilter, setLevelFilter] = useState<'All' | CEFRLevel>('All');
   const [topicFilter, setTopicFilter] = useState<'All' | TopicCategory>('All');
+  const [query, setQuery] = useState('');
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
     return articles.filter((a) => {
       if (levelFilter !== 'All' && a.level !== levelFilter) return false;
       if (topicFilter !== 'All' && a.topic !== topicFilter) return false;
-      return true;
+      if (!q) return true;
+      return (
+        a.title.toLowerCase().includes(q) ||
+        a.titleTh.toLowerCase().includes(q) ||
+        a.topic.toLowerCase().includes(q)
+      );
     });
-  }, [articles, levelFilter, topicFilter]);
+  }, [articles, levelFilter, topicFilter, query]);
+
+  const visibleArticles = filtered.slice(0, visibleCount);
 
   return (
-    <div className="space-y-5 pb-8">
-      <div className="flex items-start justify-between gap-2">
+    <div className="space-y-4 pb-8">
+      <div className="flex items-start justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
+          <h1 className="text-2xl font-bold tracking-tight text-stone-900 dark:text-stone-100">
             Reading Library
           </h1>
-          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-            คลังบทความพร้อมระบบอ่านออกเสียง Karaoke Highlight และฝึก Shadowing
+          <p className="text-xs text-stone-600 dark:text-stone-400 mt-0.5 tabular-nums">
+            คลังบทความ {articles.length.toLocaleString()} เรื่อง · แตะคำศัพท์ได้ทุกคำ · Karaoke Audio
           </p>
         </div>
         <button
           type="button"
           onClick={onOpenIpaLab}
-          className="px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-amber-600 dark:text-amber-400 flex items-center gap-1.5 shrink-0 hover:border-amber-400"
+          className="h-10 px-3.5 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-amber-800 dark:text-amber-400 flex items-center gap-1.5 shrink-0 hover:border-amber-500 transition-colors"
         >
-          <Languages className="w-3.5 h-3.5" />
+          <Languages className="w-4 h-4" />
           <span>IPA 44</span>
         </button>
+      </div>
+
+      {/* Search */}
+      <div className="relative">
+        <Search className="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5" />
+        <input
+          type="text"
+          value={query}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setVisibleCount(PAGE_SIZE);
+          }}
+          placeholder="ค้นหาชื่อหนังสือ, บทความ หรือหัวข้อ..."
+          className="w-full h-11 pl-10 pr-4 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-sm text-stone-900 dark:text-stone-100 placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-600"
+        />
       </div>
 
       {/* Level Filter */}
@@ -64,11 +98,14 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
           <button
             key={lvl}
             type="button"
-            onClick={() => setLevelFilter(lvl)}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap ${
+            onClick={() => {
+              setLevelFilter(lvl);
+              setVisibleCount(PAGE_SIZE);
+            }}
+            className={`h-9 px-3.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors ${
               levelFilter === lvl
-                ? 'bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950'
-                : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
+                ? 'bg-stone-900 text-stone-50 dark:bg-amber-500 dark:text-stone-950'
+                : 'bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-stone-600 dark:text-stone-300 hover:border-stone-400'
             }`}
           >
             {lvl}
@@ -82,11 +119,14 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
           <button
             key={topic}
             type="button"
-            onClick={() => setTopicFilter(topic)}
-            className={`px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap ${
+            onClick={() => {
+              setTopicFilter(topic);
+              setVisibleCount(PAGE_SIZE);
+            }}
+            className={`h-8 px-3 rounded-lg text-xs font-medium whitespace-nowrap transition-colors ${
               topicFilter === topic
-                ? 'bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300'
-                : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
+                ? 'bg-amber-700/12 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300 font-semibold'
+                : 'bg-[#EFEAE0] dark:bg-[#222630] text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
             }`}
           >
             {topic}
@@ -94,63 +134,80 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
         ))}
       </div>
 
+      <div className="text-xs text-stone-500 dark:text-stone-400 tabular-nums">
+        แสดง {visibleArticles.length} จาก {filtered.length.toLocaleString()} บทความ
+      </div>
+
       {/* Articles */}
-      <div className="space-y-3">
-        {filtered.length === 0 ? (
-          <div className="p-8 text-center rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-500">
-            ไม่พบบทความในหมวดหมู่นี้
+      <div className="space-y-2.5">
+        {visibleArticles.length === 0 ? (
+          <div className="p-8 text-center rounded-2xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-sm text-stone-500">
+            ไม่พบบทความที่ตรงกับเงื่อนไข
           </div>
         ) : (
-          filtered.map((article) => {
+          visibleArticles.map((article) => {
             const hasBookmark = Boolean(bookmarks[article.id]);
             return (
               <button
                 key={article.id}
                 type="button"
                 onClick={() => onOpenArticle(article)}
-                className="w-full text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-2 hover:border-slate-300 dark:hover:border-slate-700 transition-colors"
+                className="w-full text-left bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-4 space-y-2 hover:border-amber-600/60 dark:hover:border-amber-500/60 transition-colors"
               >
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 text-[11px] font-semibold">
-                    <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">
+                    <span className="px-2 py-0.5 rounded-md bg-[#EFEAE0] dark:bg-[#222630] text-stone-800 dark:text-stone-200">
                       {article.level}
                     </span>
-                    <span className="text-amber-600 dark:text-amber-400">
+                    <span className="text-amber-800 dark:text-amber-400">
                       {article.topic}
                     </span>
                     {article.isDailyFeatured && (
-                      <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
+                      <span className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400">
                         <Sparkles className="w-3 h-3" />
-                        Daily
+                        Featured
                       </span>
                     )}
                   </div>
                   {hasBookmark && (
-                    <Bookmark className="w-4 h-4 fill-amber-500 text-amber-500" />
+                    <Bookmark className="w-4 h-4 fill-amber-600 text-amber-600 dark:fill-amber-400 dark:text-amber-400" />
                   )}
                 </div>
 
                 <div>
-                  <h2 className="text-lg font-bold text-slate-900 dark:text-white reading-serif">
+                  <h2 className="text-base sm:text-lg font-bold text-stone-900 dark:text-stone-100 reading-serif leading-snug">
                     {article.title}
                   </h2>
-                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  <p className="text-xs text-stone-500 dark:text-stone-400 mt-0.5 line-clamp-1">
                     {article.titleTh}
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between text-[11px] text-slate-400 pt-1">
-                  <span className="flex items-center gap-1">
+                <div className="flex items-center justify-between text-[11px] text-stone-500 dark:text-stone-400 pt-0.5 tabular-nums">
+                  <span className="flex items-center gap-1.5">
                     <BookOpen className="w-3.5 h-3.5" />
-                    {article.readingTimeMin} min · {article.vocabulary.length} vocab
+                    {article.readingTimeMin} min · {article.vocabulary.length} tagged vocab
                   </span>
-                  <span>Sentences: {article.difficulty.sentenceLength}</span>
+                  <span className="flex items-center gap-1">
+                    <Volume2 className="w-3.5 h-3.5" />
+                    {article.difficulty.sentenceLength}
+                  </span>
                 </div>
               </button>
             );
           })
         )}
       </div>
+
+      {visibleCount < filtered.length && (
+        <button
+          type="button"
+          onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+          className="w-full h-11 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-stone-800 dark:text-stone-200 hover:border-amber-600 transition-colors"
+        >
+          โหลดบทความเพิ่มอีก ({filtered.length - visibleCount} เรื่องที่เหลือ)
+        </button>
+      )}
     </div>
   );
 };

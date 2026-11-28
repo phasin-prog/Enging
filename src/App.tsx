@@ -65,21 +65,22 @@ const AppShell: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#fafaf9] dark:bg-[#0b0f17] text-slate-900 dark:text-slate-100">
+    <div className="min-h-screen bg-[#F7F4EE] dark:bg-[#111318] text-stone-900 dark:text-stone-100">
       {/* Top Bar */}
-      <header className="sticky top-0 z-30 bg-[#fafaf9]/90 dark:bg-[#0b0f17]/90 backdrop-blur border-b border-slate-200/70 dark:border-slate-800/70">
+      <header className="sticky top-0 z-30 bg-[#F7F4EE]/92 dark:bg-[#111318]/92 backdrop-blur border-b border-[#E4DDD0] dark:border-[#2B303C]">
         <div className="max-w-2xl mx-auto px-4 h-14 flex items-center justify-between">
           <button
             type="button"
             onClick={() => handleNavigateTab('home')}
-            className="text-xs font-bold tracking-widest uppercase text-slate-900 dark:text-white"
+            className="text-xs font-bold tracking-[0.16em] uppercase text-stone-900 dark:text-stone-100 flex items-center gap-2"
           >
-            PERSONAL ENGLISH
+            <span className="w-2 h-2 rounded-full bg-amber-700 dark:bg-amber-400" />
+            <span>PERSONAL ENGLISH</span>
           </button>
           <button
             type="button"
             onClick={() => setShowSettings(true)}
-            className="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-200/60 dark:hover:bg-slate-800"
+            className="w-11 h-11 rounded-xl flex items-center justify-center text-stone-600 dark:text-stone-300 hover:bg-[#EFEAE0] dark:hover:bg-[#222630] transition-colors"
             aria-label="Settings"
           >
             <Settings className="w-5 h-5" />
@@ -133,8 +134,11 @@ const AppShell: React.FC = () => {
 
       {/* Bottom Navigation (4 Items as specified in PRD) */}
       {!activeLesson && !activeArticle && (
-        <nav className="fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-t border-slate-200 dark:border-slate-800 pb-safe">
-          <div className="max-w-2xl mx-auto grid grid-cols-4 h-16">
+        <nav
+          aria-label="Primary navigation"
+          className="fixed bottom-0 inset-x-0 z-30 bg-[#FFFFFF]/95 dark:bg-[#181B22]/95 backdrop-blur border-t border-[#E4DDD0] dark:border-[#2B303C] pb-safe"
+        >
+          <div className="max-w-2xl mx-auto grid grid-cols-4 h-16 px-2">
             {(
               [
                 { id: 'home', label: 'Home', Icon: Home },
@@ -148,11 +152,12 @@ const AppShell: React.FC = () => {
                 <button
                   key={id}
                   type="button"
+                  aria-current={active ? 'page' : undefined}
                   onClick={() => handleNavigateTab(id)}
-                  className={`flex flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors ${
+                  className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition-colors rounded-xl my-1 ${
                     active
-                      ? 'text-slate-900 dark:text-amber-400'
-                      : 'text-slate-400 hover:text-slate-600 dark:hover:text-slate-300'
+                      ? 'text-amber-800 dark:text-amber-400 bg-amber-700/8 dark:bg-amber-500/12'
+                      : 'text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200'
                   }`}
                 >
                   <Icon className="w-5 h-5" />

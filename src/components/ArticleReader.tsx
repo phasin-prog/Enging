@@ -536,10 +536,10 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
         </button>
       )}
 
-      {/* Article Body — Typography First */}
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-7 space-y-6">
+      {/* Article Body — Typography First (65-75ch editorial measure) */}
+      <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-5 sm:p-8 space-y-6">
         {article.paragraphs.map((p, pIndex) => (
-          <div key={p.id} className="space-y-3 group">
+          <div key={p.id} className="space-y-3 group max-w-[68ch] mx-auto">
             <div className="flex items-center justify-between">
               <span className="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">
                 Paragraph {pIndex + 1}
