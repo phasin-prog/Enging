@@ -138,9 +138,10 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
         id: `corpus-${clean}`,
         word: rawWord,
         level: corpusMatch.level,
-        meaningTh: `คำศัพท์จากหนังสือ: ${corpusMatch.sourceBook}`,
+        meaningTh:
+          corpusMatch.meaningTh || `คำศัพท์จากหนังสือ: ${corpusMatch.sourceBook}`,
         exampleEn: corpusMatch.contextSentence,
-        exampleTh: '',
+        exampleTh: corpusMatch.contextSentenceTh || '',
       });
       return;
     }

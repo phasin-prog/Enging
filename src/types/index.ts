@@ -249,6 +249,12 @@ export interface CorpusVocabEntry {
   level: CEFRLevel;
   sourceBook: string;
   contextSentence: string;
+  contextSentenceTh?: string;
+  meaningTh?: string;
+  pos?: string;
+  usagePattern?: string;
+  wordFamily?: WordFamily;
+  etymologyHint?: string;
   seedRef?: string;
 }
 

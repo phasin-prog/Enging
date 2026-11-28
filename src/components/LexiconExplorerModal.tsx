@@ -388,18 +388,30 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                     return (
                       <div
                         key={item.word}
-                        className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-1.5"
+                        className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-4 space-y-2.5"
                       >
-                        <div className="flex items-center justify-between gap-2">
-                          <div className="flex items-center gap-2">
-                            <span className="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 text-[10px] font-bold">
-                              {item.level}
-                            </span>
-                            <span className="text-base font-bold text-slate-900 dark:text-white">
-                              {item.word}
-                            </span>
+                        <div className="flex items-start justify-between gap-2">
+                          <div>
+                            <div className="flex items-center gap-2 flex-wrap">
+                              <span className="px-2 py-0.5 rounded bg-amber-700/12 dark:bg-amber-500/20 text-amber-900 dark:text-amber-300 text-[11px] font-bold">
+                                {item.level}
+                              </span>
+                              {item.pos && (
+                                <span className="px-2 py-0.5 rounded bg-[#EFEAE0] dark:bg-[#222630] text-stone-700 dark:text-stone-300 text-[11px] font-medium">
+                                  {item.pos}
+                                </span>
+                              )}
+                              <span className="text-lg font-bold text-stone-900 dark:text-stone-100">
+                                {item.word}
+                              </span>
+                            </div>
+                            {item.meaningTh && (
+                              <div className="text-sm font-medium text-stone-800 dark:text-stone-200 mt-1">
+                                {item.meaningTh}
+                              </div>
+                            )}
                           </div>
-                          <div className="flex items-center gap-1">
+                          <div className="flex items-center gap-1 shrink-0">
                             <button
                               type="button"
                               onClick={() =>
@@ -408,7 +420,8 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                                   text: item.word,
                                 })
                               }
-                              className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+                              className="p-2 rounded-lg text-stone-500 hover:bg-[#EFEAE0] dark:hover:bg-[#222630]"
+                              aria-label="Pronounce word"
                             >
                               <Volume2 className="w-4 h-4" />
                             </button>
@@ -419,15 +432,15 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                                   id: `corpus-${item.word}`,
                                   word: item.word,
                                   level: item.level,
-                                  meaningTh: `จากหนังสือ ${item.sourceBook}`,
+                                  meaningTh: item.meaningTh || `จากหนังสือ ${item.sourceBook}`,
                                   exampleEn: item.contextSentence,
-                                  exampleTh: '',
+                                  exampleTh: item.contextSentenceTh || '',
                                 })
                               }
-                              className={`px-2.5 py-1 rounded-lg text-[11px] font-medium flex items-center gap-1 ${
+                              className={`px-2.5 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1 ${
                                 isSaved
                                   ? 'bg-emerald-600 text-white'
-                                  : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200'
+                                  : 'bg-[#EFEAE0] dark:bg-[#222630] text-stone-800 dark:text-stone-200'
                               }`}
                             >
                               {isSaved && <Check className="w-3 h-3" />}
@@ -435,11 +448,79 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                             </button>
                           </div>
                         </div>
-                        <p className="text-xs text-slate-600 dark:text-slate-300 reading-serif">
-                          "{item.contextSentence}"
-                        </p>
-                        <div className="text-[10px] text-slate-400">
-                          Source: {item.sourceBook}
+
+                        {item.usagePattern && (
+                          <div className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F4] dark:bg-[#222630] text-xs font-mono text-amber-800 dark:text-amber-300">
+                            Pattern: {item.usagePattern}
+                          </div>
+                        )}
+
+                        <div className="p-3 rounded-xl bg-[#FAF8F4] dark:bg-[#222630]/70 space-y-1">
+                          <div className="flex items-start justify-between gap-2">
+                            <p className="text-sm text-stone-800 dark:text-stone-200 reading-serif leading-relaxed">
+                              "{item.contextSentence}"
+                            </p>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                speechService.playSingle({
+                                  id: `corp-s-${item.word}`,
+                                  text: item.contextSentence,
+                                })
+                              }
+                              className="p-1 text-stone-400 hover:text-stone-700 dark:hover:text-stone-200 shrink-0"
+                              aria-label="Listen to context sentence"
+                            >
+                              <Volume2 className="w-3.5 h-3.5" />
+                            </button>
+                          </div>
+                          {item.contextSentenceTh && (
+                            <p className="type-body-th text-xs text-stone-600 dark:text-stone-400">
+                              {item.contextSentenceTh}
+                            </p>
+                          )}
+                        </div>
+
+                        {item.wordFamily && (
+                          <div className="flex flex-wrap gap-1.5 text-[11px]">
+                            {item.wordFamily.noun?.length > 0 && (
+                              <span className="px-2 py-0.5 rounded bg-[#EFEAE0] dark:bg-[#222630] text-stone-700 dark:text-stone-300">
+                                <strong>N:</strong> {item.wordFamily.noun.join(', ')}
+                              </span>
+                            )}
+                            {item.wordFamily.verb?.length > 0 && (
+                              <span className="px-2 py-0.5 rounded bg-[#EFEAE0] dark:bg-[#222630] text-stone-700 dark:text-stone-300">
+                                <strong>V:</strong> {item.wordFamily.verb.join(', ')}
+                              </span>
+                            )}
+                            {item.wordFamily.adj?.length > 0 && (
+                              <span className="px-2 py-0.5 rounded bg-[#EFEAE0] dark:bg-[#222630] text-stone-700 dark:text-stone-300">
+                                <strong>Adj:</strong> {item.wordFamily.adj.join(', ')}
+                              </span>
+                            )}
+                            {item.wordFamily.adv?.length > 0 && (
+                              <span className="px-2 py-0.5 rounded bg-[#EFEAE0] dark:bg-[#222630] text-stone-700 dark:text-stone-300">
+                                <strong>Adv:</strong> {item.wordFamily.adv.join(', ')}
+                              </span>
+                            )}
+                          </div>
+                        )}
+
+                        {item.wordFamily?.verb_conjugations &&
+                          Object.values(item.wordFamily.verb_conjugations).map((conj) => (
+                            <div
+                              key={conj.base}
+                              className="text-[11px] px-2.5 py-1.5 rounded-lg border border-[#E4DDD0] dark:border-[#2B303C] text-stone-600 dark:text-stone-300 font-mono"
+                            >
+                              V1: {conj.base} · V1-s: {conj.thirdPerson} · V2: {conj.past} · V3: {conj.pastParticiple} · V-ing: {conj.presentParticiple}
+                            </div>
+                          ))}
+
+                        <div className="flex items-center justify-between gap-2 text-[11px] text-stone-500 dark:text-stone-400">
+                          {item.etymologyHint && (
+                            <span className="truncate">Root: {item.etymologyHint}</span>
+                          )}
+                          <span className="shrink-0">Book: {item.sourceBook}</span>
                         </div>
                       </div>
                     );
