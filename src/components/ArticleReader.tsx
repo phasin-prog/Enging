@@ -64,6 +64,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
     saveReadingBookmark,
     upsertNotebook,
     logStudyTime,
+    completeDailyQuestStep,
   } = useApp();
 
   const [isPlaying, setIsPlaying] = useState(false);
@@ -87,9 +88,23 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
   const [drilldownMatrix, setDrilldownMatrix] = useState<LexicalMatrix | null>(null);
   const [ttsError, setTtsError] = useState<string | null>(null);
   const [bookmarkSavedToast, setBookmarkSavedToast] = useState(false);
+  const [shadowingActive, setShadowingActive] = useState(false);
+  const [shadowPauseLeft, setShadowPauseLeft] = useState<number | null>(null);
+  const [shadowRate, setShadowRate] = useState<number>(settings.ttsRate || 1.0);
 
   const studyStartRef = useRef<number>(0);
   const listeningSecondsRef = useRef<number>(0);
+  const shadowTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    completeDailyQuestStep('readingDone');
+  }, [article.id, completeDailyQuestStep]);
+
+  useEffect(() => {
+    return () => {
+      if (shadowTimerRef.current) window.clearInterval(shadowTimerRef.current);
+    };
+  }, []);
 
   useEffect(() => {
     loadLexicalMatrices().then(setMatrices);
@@ -509,6 +524,96 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
         <p className="text-xs text-slate-500 dark:text-slate-400 mt-2 px-1">
           {PRONUNCIATION_MODES.find((m) => m.id === mode)?.descTh}
         </p>
+
+        {mode === 'shadowing' && (
+          <div className="mt-2.5 p-2.5 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-1.5 text-xs">
+              <span className="font-semibold text-amber-900 dark:text-amber-200">
+                Shadowing Speed:
+              </span>
+              {[0.8, 1.0, 1.25].map((r) => (
+                <button
+                  key={r}
+                  type="button"
+                  onClick={() => {
+                    setShadowRate(r);
+                    speechService.setConfig(r, settings.ttsVoiceURI);
+                  }}
+                  className={`px-2 py-0.5 rounded-md font-bold ${
+                    Math.abs(shadowRate - r) < 0.05
+                      ? 'bg-amber-600 text-white'
+                      : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300'
+                  }`}
+                >
+                  {r}x
+                </button>
+              ))}
+            </div>
+            {shadowPauseLeft !== null ? (
+              <span className="text-xs font-bold text-rose-600 dark:text-rose-400 animate-pulse">
+                🎙️ พูดตามเลย! ประโยคถัดไปใน {shadowPauseLeft}s...
+              </span>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  if (shadowingActive) {
+                    setShadowingActive(false);
+                    setShadowPauseLeft(null);
+                    if (shadowTimerRef.current)
+                      window.clearInterval(shadowTimerRef.current);
+                    speechService.stop();
+                    setIsPlaying(false);
+                    return;
+                  }
+                  setShadowingActive(true);
+                  speechService.setConfig(shadowRate, settings.ttsVoiceURI);
+                  const runIdx = (idx: number) => {
+                    const s = flatSentences[idx];
+                    if (!s) {
+                      setShadowingActive(false);
+                      setShadowPauseLeft(null);
+                      setActiveSentenceId(null);
+                      setIsPlaying(false);
+                      return;
+                    }
+                    setIsPlaying(true);
+                    setActiveSentenceId(s.id);
+                    speechService.playQueue(
+                      [{ id: s.id, text: s.text, audioUrl: s.audioUrl }],
+                      0,
+                      {
+                        onFinish: () => {
+                          let left = 4;
+                          setShadowPauseLeft(left);
+                          if (shadowTimerRef.current)
+                            window.clearInterval(shadowTimerRef.current);
+                          shadowTimerRef.current = window.setInterval(() => {
+                            left -= 1;
+                            if (left <= 0) {
+                              if (shadowTimerRef.current)
+                                window.clearInterval(shadowTimerRef.current);
+                              setShadowPauseLeft(null);
+                              runIdx(idx + 1);
+                            } else {
+                              setShadowPauseLeft(left);
+                            }
+                          }, 1000);
+                        },
+                      }
+                    );
+                  };
+                  runIdx(0);
+                }}
+                className="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 text-xs font-semibold"
+              >
+                {shadowingActive
+                  ? 'หยุด Shadowing'
+                  : 'เริ่มฝึก Shadowing (เว้น 4 วิ/ประโยค)'}
+              </button>
+            )}
+          </div>
+        )}
       </div>
 
       {/* Audio & Reading Controls */}

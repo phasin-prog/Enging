@@ -61,6 +61,22 @@ export const PLACEMENT_MODE_META: Record<
     description:
       'สุ่มข้อสอบหนักไปทาง B2–C2 (32 ข้อ) ผสม A1–B1 (16 ข้อ) เพื่อทดสอบเพดานระดับ Band 7.5–9.0 โดยเฉพาะ',
   },
+  adaptive: {
+    title: 'Adaptive Boss Mode 48',
+    subtitle: '48 ข้อ · ปรับระดับความยากตามฝีมือแบบเรียลไทม์',
+    badge: 'CAT อัจฉริยะ',
+    timeLimitSec: null,
+    description:
+      'เริ่มที่ B1 ตอบถูกติดกัน 2 ข้อระดับจะไต่ขึ้น (B1→B2→C1→C2) ตอบผิดจะลดระดับลงมาเช็กพื้นฐานอัตโนมัติ',
+  },
+  survival: {
+    title: 'Sudden Death Survival',
+    subtitle: 'สูงสุด 48 ข้อ · พลาดได้แค่ 3 หัวใจ (❤️❤️❤️)',
+    badge: 'เอาชีวิตรอด',
+    timeLimitSec: 25,
+    description:
+      'มีหัวใจ 3 ดวงและเวลา 25 วิ/ข้อ ตอบผิดหรือหมดเวลาเสีย 1 หัวใจ ครบ 3 ครั้งเกมจบทันที วัด High Score!',
+  },
 };
 
 export const IELTS_BY_CEFR: Record<CEFRLevel, string> = {
@@ -889,7 +905,45 @@ const MODE_QUOTAS: Record<PlacementMode, Record<CEFRLevel, number>> = {
   standard: { A1: 8, A2: 8, B1: 8, B2: 8, C1: 8, C2: 8 },
   timed: { A1: 8, A2: 8, B1: 8, B2: 8, C1: 8, C2: 8 },
   hardcore: { A1: 4, A2: 4, B1: 8, B2: 10, C1: 11, C2: 11 },
+  adaptive: { A1: 8, A2: 8, B1: 8, B2: 8, C1: 8, C2: 8 },
+  survival: { A1: 8, A2: 8, B1: 8, B2: 8, C1: 8, C2: 8 },
 };
+
+export function pickAdaptiveQuestion(
+  targetLevel: CEFRLevel,
+  usedIds: Set<string>
+): PlacementQuestion | null {
+  const exactPool = shuffleArray(
+    PLACEMENT_QUESTIONS.filter(
+      (q) => q.targetLevel === targetLevel && !usedIds.has(q.id)
+    )
+  );
+  if (exactPool.length > 0) {
+    const q = exactPool[0];
+    return { ...q, options: shuffleArray(q.options) };
+  }
+  const fallbackPool = shuffleArray(
+    PLACEMENT_QUESTIONS.filter((q) => !usedIds.has(q.id))
+  );
+  if (fallbackPool.length > 0) {
+    const q = fallbackPool[0];
+    return { ...q, options: shuffleArray(q.options) };
+  }
+  return null;
+}
+
+export function buildCategoryDrill(
+  category: PlacementCategory,
+  count = 10
+): PlacementQuestion[] {
+  const pool = shuffleArray(
+    PLACEMENT_QUESTIONS.filter((q) => q.category === category)
+  );
+  return pool.slice(0, count).map((q) => ({
+    ...q,
+    options: shuffleArray(q.options),
+  }));
+}
 
 export function buildPlacementExam(mode: PlacementMode): PlacementQuestion[] {
   const quotas = MODE_QUOTAS[mode];

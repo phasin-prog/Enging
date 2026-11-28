@@ -132,11 +132,53 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setSettings((prev) => {
         const prevHistory = prev.placementHistory ?? [];
         const nextHistory = [record, ...prevHistory].slice(0, 20);
+        const nextBestSurvival =
+          record.mode === 'survival'
+            ? Math.max(prev.bestSurvivalStreak ?? 0, record.correctCount)
+            : prev.bestSurvivalStreak;
         const next: AppSettings = {
           ...prev,
           estimatedLevel: record.estimatedLevel,
           currentLevel: record.estimatedLevel,
           placementHistory: nextHistory,
+          bestSurvivalStreak: nextBestSurvival,
+        };
+        saveSettings(next);
+        return next;
+      });
+    },
+    []
+  );
+
+  const completeDailyQuestStep = useCallback(
+    (step: 'warmupDone' | 'readingDone' | 'vocabOrLessonDone') => {
+      const today = new Date().toISOString().slice(0, 10);
+      setSettings((prev) => {
+        const current =
+          prev.dailyQuest && prev.dailyQuest.date === today
+            ? prev.dailyQuest
+            : {
+                date: today,
+                warmupDone: false,
+                readingDone: false,
+                vocabOrLessonDone: false,
+                rewardClaimed: false,
+              };
+        if (current[step]) return prev;
+        const updated = { ...current, [step]: true };
+        const allDone =
+          updated.warmupDone &&
+          updated.readingDone &&
+          updated.vocabOrLessonDone;
+        let shields = prev.streakShields ?? 0;
+        if (allDone && !updated.rewardClaimed) {
+          shields += 1;
+          updated.rewardClaimed = true;
+        }
+        const next: AppSettings = {
+          ...prev,
+          dailyQuest: updated,
+          streakShields: shields,
         };
         saveSettings(next);
         return next;
@@ -332,6 +374,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         refreshAllData,
         setEstimatedLevel,
         savePlacementAttempt,
+        completeDailyQuestStep,
         markLevelPassed,
       }}
     >

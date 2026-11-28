@@ -180,7 +180,12 @@ export interface ActivityStats {
   dailyHistory: Record<string, { seconds: number; lessons: number }>;
 }
 
-export type PlacementMode = 'standard' | 'timed' | 'hardcore';
+export type PlacementMode =
+  | 'standard'
+  | 'timed'
+  | 'hardcore'
+  | 'adaptive'
+  | 'survival';
 
 export type PlacementCategory =
   | 'grammar_trap'
@@ -206,6 +211,14 @@ export interface PlacementAttemptRecord {
   categoryBreakdown: Record<PlacementCategory, { correct: number; total: number }>;
 }
 
+export interface DailyQuestState {
+  date: string; // YYYY-MM-DD
+  warmupDone: boolean;
+  readingDone: boolean;
+  vocabOrLessonDone: boolean;
+  rewardClaimed: boolean;
+}
+
 export interface AppSettings {
   theme: 'light' | 'dark';
   ttsRate: number;
@@ -216,6 +229,10 @@ export interface AppSettings {
   estimatedLevel?: CEFRLevel;
   passedLevels?: CEFRLevel[];
   placementHistory?: PlacementAttemptRecord[];
+  bestSurvivalStreak?: number;
+  bestDuelScore?: number;
+  streakShields?: number;
+  dailyQuest?: DailyQuestState;
 }
 
 export interface BackupPayload {

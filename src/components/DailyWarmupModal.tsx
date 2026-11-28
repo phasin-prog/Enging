@@ -8,6 +8,7 @@ import type { LexicalMatrix } from '../types';
 interface WarmupQuestion {
   id: string;
   sourceLabel: string;
+  inputType?: 'choice' | 'typing';
   prompt: string;
   promptTh?: string;
   options: string[];
@@ -31,7 +32,7 @@ function shuffleArray<T>(arr: T[]): T[] {
 export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
   onClose,
 }) => {
-  const { lessons, mistakes, savedVocab } = useApp();
+  const { lessons, mistakes, savedVocab, completeDailyQuestStep } = useApp();
   const [matrices, setMatrices] = useState<LexicalMatrix[]>([]);
   const [deck, setDeck] = useState<WarmupQuestion[]>([]);
   const [index, setIndex] = useState(0);
@@ -128,7 +129,10 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
     );
 
     const mixedExtras = shuffleArray([
-      ...shuffleArray(matrixQuestions).slice(0, 6),
+      ...shuffleArray(matrixQuestions)
+        .slice(0, 3)
+        .map((q) => ({ ...q, inputType: 'typing' as const, sourceLabel: `${q.sourceLabel} · Active Typing` })),
+      ...shuffleArray(matrixQuestions).slice(3, 6),
       ...lessonPool.slice(0, 12),
     ]);
 
@@ -167,15 +171,16 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
   const current = deck[index];
 
   const handleCheck = () => {
-    if (!selected || !current) return;
+    if (!selected.trim() || !current) return;
     setChecked(true);
-    if (selected === current.answer) {
+    if (selected.trim().toLowerCase() === current.answer.trim().toLowerCase()) {
       setScore((s) => s + 1);
     }
   };
 
   const handleNext = () => {
     if (index + 1 >= deck.length) {
+      completeDailyQuestStep('warmupDone');
       setDone(true);
     } else {
       setIndex((i) => i + 1);
@@ -234,41 +239,65 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
               )}
             </div>
 
-            <div className="space-y-2">
-              {current.options.map((opt) => {
-                const isSel = selected === opt;
-                let cls =
-                  'border-[#E4DDD0] dark:border-[#2B303C] hover:bg-[#FAF8F4] dark:hover:bg-[#222630]';
-                if (checked) {
-                  if (opt === current.answer) {
-                    cls =
-                      'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200';
+            {current.inputType === 'typing' ? (
+              <div className="space-y-2">
+                <input
+                  type="text"
+                  disabled={checked}
+                  value={selected}
+                  onChange={(e) => setSelected(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' && selected.trim() && !checked) {
+                      handleCheck();
+                    }
+                  }}
+                  placeholder={`พิมพ์คำศัพท์ที่หายไป (ขึ้นต้นด้วย "${current.answer.slice(0, 2)}...")`}
+                  className="w-full px-4 py-3 rounded-xl border border-[#E4DDD0] dark:border-[#2B303C] bg-white dark:bg-[#101217] text-sm font-medium text-stone-900 dark:text-stone-100 focus:outline-none focus:border-amber-500"
+                />
+                {!checked && (
+                  <p className="text-[11px] text-stone-500 dark:text-stone-400">
+                    Active Recall Typing: พิมพ์คำศัพท์ที่ถูกต้องลงในช่อง (ขึ้นต้นด้วย {current.answer.slice(0, 2)}..., {current.answer.length} ตัวอักษร)
+                  </p>
+                )}
+              </div>
+            ) : (
+              <div className="space-y-2">
+                {current.options.map((opt) => {
+                  const isSel = selected === opt;
+                  let cls =
+                    'border-[#E4DDD0] dark:border-[#2B303C] hover:bg-[#FAF8F4] dark:hover:bg-[#222630]';
+                  if (checked) {
+                    if (opt === current.answer) {
+                      cls =
+                        'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200';
+                    } else if (isSel) {
+                      cls =
+                        'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200';
+                    }
                   } else if (isSel) {
                     cls =
-                      'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200';
+                      'border-stone-900 bg-stone-900 text-white dark:border-amber-500 dark:bg-amber-500/20 dark:text-amber-200';
                   }
-                } else if (isSel) {
-                  cls =
-                    'border-stone-900 bg-stone-900 text-white dark:border-amber-500 dark:bg-amber-500/20 dark:text-amber-200';
-                }
-                return (
-                  <button
-                    key={opt}
-                    type="button"
-                    disabled={checked}
-                    onClick={() => setSelected(opt)}
-                    className={`w-full text-left px-4 py-3 rounded-xl border text-sm font-medium transition-colors ${cls}`}
-                  >
-                    {opt}
-                  </button>
-                );
-              })}
-            </div>
+                  return (
+                    <button
+                      key={opt}
+                      type="button"
+                      disabled={checked}
+                      onClick={() => setSelected(opt)}
+                      className={`w-full text-left px-4 py-3 rounded-xl border text-sm font-medium transition-colors ${cls}`}
+                    >
+                      {opt}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
 
             {checked && (
               <div className="p-3.5 rounded-xl bg-[#FAF8F4] dark:bg-[#222630] text-xs space-y-1">
                 <div className="flex items-center gap-1.5 font-semibold">
-                  {selected === current.answer ? (
+                  {selected.trim().toLowerCase() ===
+                  current.answer.trim().toLowerCase() ? (
                     <>
                       <CheckCircle2 className="w-4 h-4 text-emerald-500" />
                       <span className="text-emerald-700 dark:text-emerald-300">

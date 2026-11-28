@@ -11,6 +11,7 @@ import { ArticleReader } from './components/ArticleReader';
 import { DailyWarmupModal } from './components/DailyWarmupModal';
 import { IpaLabModal } from './components/IpaLabModal';
 import { LessonPlayer } from './components/LessonPlayer';
+import { LexicalDuelModal } from './components/LexicalDuelModal';
 import { LexiconExplorerModal } from './components/LexiconExplorerModal';
 import { PlacementTestModal } from './components/PlacementTestModal';
 import { SettingsModal } from './components/SettingsModal';
@@ -37,6 +38,7 @@ const AppShell: React.FC = () => {
   const [lexiconQuery, setLexiconQuery] = useState('');
   const [showIpaLab, setShowIpaLab] = useState(false);
   const [showWarmup, setShowWarmup] = useState(false);
+  const [showDuel, setShowDuel] = useState(false);
 
   // 20-Min Deep Focus + 2-Min Wakeful Rest Consolidation Timer
   const [focusSeconds, setFocusSeconds] = useState(0);
@@ -187,6 +189,7 @@ const AppShell: React.FC = () => {
                 onOpenLexicon={() => openLexicon('')}
                 onOpenIpaLab={() => setShowIpaLab(true)}
                 onOpenWarmup={() => setShowWarmup(true)}
+                onOpenDuel={() => setShowDuel(true)}
                 onNavigateTab={handleNavigateTab}
               />
             )}
@@ -261,6 +264,7 @@ const AppShell: React.FC = () => {
       )}
       {showIpaLab && <IpaLabModal onClose={() => setShowIpaLab(false)} />}
       {showWarmup && <DailyWarmupModal onClose={() => setShowWarmup(false)} />}
+      {showDuel && <LexicalDuelModal onClose={() => setShowDuel(false)} />}
       {restMode && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
           <div className="w-full max-w-sm bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-6 text-center space-y-4 shadow-xl">

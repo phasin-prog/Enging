@@ -10,6 +10,7 @@ import {
   NotebookPen,
   Sparkles,
   Target,
+  Zap,
 } from 'lucide-react';
 import { useApp } from '../context/useApp';
 import { LEVEL_METADATA } from '../data/curriculumMeta';
@@ -22,6 +23,7 @@ interface HomePageProps {
   onOpenLexicon: () => void;
   onOpenIpaLab: () => void;
   onOpenWarmup: () => void;
+  onOpenDuel: () => void;
   onNavigateTab: (tab: 'home' | 'learn' | 'reading' | 'progress', subTab?: string) => void;
 }
 
@@ -32,6 +34,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenLexicon,
   onOpenIpaLab,
   onOpenWarmup,
+  onOpenDuel,
   onNavigateTab,
 }) => {
   const { settings, lessons, articles, progressMap, stats, mistakes } = useApp();
@@ -260,6 +263,106 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
+      {/* Band 9 Readiness Meter & Daily Quest */}
+      {(() => {
+        const today = new Date().toISOString().slice(0, 10);
+        const quest =
+          settings.dailyQuest && settings.dailyQuest.date === today
+            ? settings.dailyQuest
+            : {
+                date: today,
+                warmupDone: false,
+                readingDone: false,
+                vocabOrLessonDone: false,
+                rewardClaimed: false,
+              };
+        const questDoneCount = [
+          quest.warmupDone,
+          quest.readingDone,
+          quest.vocabOrLessonDone,
+        ].filter(Boolean).length;
+        const lessonRatio =
+          lessons.length > 0 ? totalCompletedAll / lessons.length : 0;
+        const estMap: Record<string, number> = {
+          A1: 20,
+          A2: 35,
+          B1: 50,
+          B2: 68,
+          C1: 84,
+          C2: 96,
+        };
+        const estBase = settings.estimatedLevel
+          ? estMap[settings.estimatedLevel] ?? 30
+          : 25;
+        const band9Pct = Math.min(
+          100,
+          Math.round(estBase * 0.55 + lessonRatio * 45)
+        );
+        const estimatedBand = (3.5 + (band9Pct / 100) * 5.5).toFixed(1);
+
+        return (
+          <section className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-4 space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <div>
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+                  Band 9 Readiness Meter
+                </div>
+                <div className="text-lg font-bold text-stone-900 dark:text-stone-100">
+                  ~Band {estimatedBand} / 9.0 ({band9Pct}%)
+                </div>
+              </div>
+              <div className="px-2.5 py-1 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30 text-xs font-bold text-amber-800 dark:text-amber-300">
+                🛡️ Streak Shields: {settings.streakShields ?? 0}
+              </div>
+            </div>
+            <div className="w-full h-2 rounded-full bg-stone-100 dark:bg-[#222630] overflow-hidden">
+              <div
+                className="h-full bg-amber-600 dark:bg-amber-400 rounded-full transition-all"
+                style={{ width: `${band9Pct}%` }}
+              />
+            </div>
+
+            <div className="pt-1 border-t border-[#E4DDD0] dark:border-[#2B303C] space-y-1.5">
+              <div className="flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-stone-300">
+                <span>Daily Quest ({questDoneCount}/3)</span>
+                <span className="text-[11px] text-stone-500">
+                  ครบ 3 รับ 🛡️ Streak Shield +1
+                </span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 text-[11px]">
+                <div
+                  className={`px-2.5 py-1.5 rounded-lg border ${
+                    quest.warmupDone
+                      ? 'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300'
+                      : 'border-stone-200 dark:border-[#2B303C] text-stone-500'
+                  }`}
+                >
+                  {quest.warmupDone ? '✅' : '⬜'} Brain Warm-up 1 รอบ
+                </div>
+                <div
+                  className={`px-2.5 py-1.5 rounded-lg border ${
+                    quest.readingDone
+                      ? 'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300'
+                      : 'border-stone-200 dark:border-[#2B303C] text-stone-500'
+                  }`}
+                >
+                  {quest.readingDone ? '✅' : '⬜'} อ่าน Reading 1 เรื่อง
+                </div>
+                <div
+                  className={`px-2.5 py-1.5 rounded-lg border ${
+                    quest.vocabOrLessonDone
+                      ? 'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300'
+                      : 'border-stone-200 dark:border-[#2B303C] text-stone-500'
+                  }`}
+                >
+                  {quest.vocabOrLessonDone ? '✅' : '⬜'} Lexical Duel / ศัพท์
+                </div>
+              </div>
+            </div>
+          </section>
+        );
+      })()}
+
       {/* Study Labs & Notebooks */}
       <section className="space-y-2">
         <h2 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
@@ -278,7 +381,26 @@ export const HomePage: React.FC<HomePageProps> = ({
                   Daily Brain Warm-up (5 ข้อ)
                 </div>
                 <div className="text-xs text-stone-500 dark:text-stone-400">
-                  Interleaved Retrieval · ทบทวนสลับหัวข้อ + ข้อผิดพลาดเก่า
+                  Interleaved Retrieval · สุ่ม 5 ข้อ + Active Typing
+                </div>
+              </div>
+            </div>
+            <ArrowRight className="w-4 h-4 text-stone-400 shrink-0" />
+          </button>
+
+          <button
+            type="button"
+            onClick={onOpenDuel}
+            className="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+          >
+            <div className="flex items-center gap-3">
+              <Zap className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
+              <div>
+                <div className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+                  Lexical Duel (60s Nuance Sprint)
+                </div>
+                <div className="text-xs text-stone-500 dark:text-stone-400">
+                  มินิเกมจับเวลา 60 วิ · High Score: {settings.bestDuelScore ?? 0}
                 </div>
               </div>
             </div>

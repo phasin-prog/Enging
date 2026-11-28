@@ -54,6 +54,9 @@ export interface AppContextValue {
   refreshAllData: () => Promise<void>;
   setEstimatedLevel: (level: CEFRLevel) => void;
   savePlacementAttempt: (record: PlacementAttemptRecord) => void;
+  completeDailyQuestStep: (
+    step: 'warmupDone' | 'readingDone' | 'vocabOrLessonDone'
+  ) => void;
   markLevelPassed: (level: CEFRLevel) => void;
 }
 

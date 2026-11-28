@@ -5,26 +5,39 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  Eye,
   Flame,
+  Heart,
   History,
   Play,
   ShieldAlert,
+  Snowflake,
   Sparkles,
   Target,
+  Volume2,
   X,
   Zap,
 } from 'lucide-react';
 import { useApp } from '../context/useApp';
 import { CEFR_LEVELS, LEVEL_METADATA } from '../data/curriculumMeta';
 import {
+  buildCategoryDrill,
   buildPlacementExam,
   evaluatePlacementResult,
+  pickAdaptiveQuestion,
   PLACEMENT_CATEGORY_META,
   PLACEMENT_MODE_META,
   type PlacementAnswerEntry,
   type PlacementQuestion,
 } from '../data/placementTest';
-import type { PlacementAttemptRecord, PlacementMode } from '../types';
+import { speechService } from '../services/tts';
+import type {
+  CEFRLevel,
+  PlacementAttemptRecord,
+  PlacementCategory,
+  PlacementMode,
+} from '../types';
+import { SkillRadarChart } from './SkillRadarChart';
 
 interface PlacementTestModalProps {
   onClose: () => void;
@@ -34,6 +47,9 @@ type ModalPhase = 'select' | 'testing' | 'result';
 type SelectTab = 'modes' | 'history';
 
 const MAX_LIFELINES = 3;
+const MAX_FREEZES = 2;
+const SURVIVAL_HEARTS = 3;
+const TOTAL_EXAM_QUESTIONS = 48;
 
 function formatDuration(sec: number): string {
   const m = Math.floor(sec / 60);
@@ -55,12 +71,17 @@ function formatDateTh(iso: string): string {
 export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
   onClose,
 }) => {
-  const { settings, savePlacementAttempt } = useApp();
+  const { settings, savePlacementAttempt, addMistake } = useApp();
   const history = settings.placementHistory ?? [];
 
   const [phase, setPhase] = useState<ModalPhase>('select');
   const [selectTab, setSelectTab] = useState<SelectTab>('modes');
   const [selectedMode, setSelectedMode] = useState<PlacementMode>('standard');
+  const [audioTrapEnabled, setAudioTrapEnabled] = useState(false);
+  const [isDrillRun, setIsDrillRun] = useState(false);
+  const [drillCategory, setDrillCategory] = useState<PlacementCategory | null>(
+    null
+  );
 
   // Active exam state
   const [examQuestions, setExamQuestions] = useState<PlacementQuestion[]>([]);
@@ -70,45 +91,137 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
   const [answers, setAnswers] = useState<Record<string, PlacementAnswerEntry>>({});
   const [streak, setStreak] = useState(0);
   const [maxStreak, setMaxStreak] = useState(0);
+  const [speedBonuses, setSpeedBonuses] = useState(0);
   const [lifelinesLeft, setLifelinesLeft] = useState(MAX_LIFELINES);
+  const [freezesLeft, setFreezesLeft] = useState(MAX_FREEZES);
+  const [freezeSecLeft, setFreezeSecLeft] = useState(0);
   const [eliminatedByQ, setEliminatedByQ] = useState<Record<string, string[]>>({});
   const [timeLeftSec, setTimeLeftSec] = useState<number | null>(null);
   const [elapsedSec, setElapsedSec] = useState(0);
+  const [heartsLeft, setHeartsLeft] = useState(SURVIVAL_HEARTS);
+  const [promptRevealed, setPromptRevealed] = useState(false);
+
+  // Adaptive Boss state
+  const [adaptiveLevel, setAdaptiveLevel] = useState<CEFRLevel>('B1');
+  const [adaptiveStreak, setAdaptiveStreak] = useState(0);
 
   // Result state
   const [latestRecord, setLatestRecord] = useState<PlacementAttemptRecord | null>(
     null
   );
   const [showReview, setShowReview] = useState(false);
+  const [mistakesExported, setMistakesExported] = useState(false);
 
   const startedAtRef = useRef<number>(0);
+  const questionStartRef = useRef<number>(0);
   const current = examQuestions[index];
   const modeMeta = PLACEMENT_MODE_META[selectedMode];
 
   const startExam = (mode: PlacementMode) => {
-    const questions = buildPlacementExam(mode);
+    setIsDrillRun(false);
+    setDrillCategory(null);
     setSelectedMode(mode);
-    setExamQuestions(questions);
+
+    let initialQuestions: PlacementQuestion[];
+    if (mode === 'adaptive') {
+      const first = pickAdaptiveQuestion('B1', new Set());
+      initialQuestions = first ? [first] : buildPlacementExam('standard');
+      setAdaptiveLevel('B1');
+      setAdaptiveStreak(0);
+    } else {
+      initialQuestions = buildPlacementExam(mode);
+    }
+
+    setExamQuestions(initialQuestions);
     setIndex(0);
     setSelectedOption('');
     setConfidence('confident');
     setAnswers({});
     setStreak(0);
     setMaxStreak(0);
+    setSpeedBonuses(0);
     setLifelinesLeft(MAX_LIFELINES);
+    setFreezesLeft(MAX_FREEZES);
+    setFreezeSecLeft(0);
     setEliminatedByQ({});
     setElapsedSec(0);
+    setHeartsLeft(SURVIVAL_HEARTS);
+    setPromptRevealed(!audioTrapEnabled);
     setLatestRecord(null);
     setShowReview(false);
-    startedAtRef.current = Date.now();
+    setMistakesExported(false);
+    const now = Date.now();
+    startedAtRef.current = now;
+    questionStartRef.current = now;
     setTimeLeftSec(PLACEMENT_MODE_META[mode].timeLimitSec);
     setPhase('testing');
   };
 
+  const startWeaknessDrill = (category: PlacementCategory) => {
+    const drillQuestions = buildCategoryDrill(category, 10);
+    setIsDrillRun(true);
+    setDrillCategory(category);
+    setExamQuestions(drillQuestions);
+    setIndex(0);
+    setSelectedOption('');
+    setConfidence('confident');
+    setAnswers({});
+    setStreak(0);
+    setMaxStreak(0);
+    setSpeedBonuses(0);
+    setLifelinesLeft(1);
+    setFreezesLeft(0);
+    setFreezeSecLeft(0);
+    setEliminatedByQ({});
+    setElapsedSec(0);
+    setPromptRevealed(true);
+    setLatestRecord(null);
+    setShowReview(false);
+    setMistakesExported(false);
+    const now = Date.now();
+    startedAtRef.current = now;
+    questionStartRef.current = now;
+    setTimeLeftSec(null);
+    setPhase('testing');
+  };
+
+  const finishExam = useCallback(
+    (
+      finalQuestions: PlacementQuestion[],
+      finalAnswers: Record<string, PlacementAnswerEntry>,
+      finalMaxStreak: number
+    ) => {
+      const totalDuration = Math.max(
+        1,
+        Math.round((Date.now() - startedAtRef.current) / 1000)
+      );
+      const record = evaluatePlacementResult(
+        finalQuestions,
+        finalAnswers,
+        selectedMode,
+        totalDuration,
+        finalMaxStreak,
+        MAX_LIFELINES - lifelinesLeft
+      );
+      if (!isDrillRun) {
+        savePlacementAttempt(record);
+      }
+      setLatestRecord(record);
+      setPhase('result');
+    },
+    [isDrillRun, lifelinesLeft, savePlacementAttempt, selectedMode]
+  );
+
   const commitAnswer = useCallback(
     (chosen: string, timedOut = false) => {
       if (!current) return;
+      speechService.stop();
       const isCorrect = !timedOut && chosen === current.answer;
+      const responseSec = (Date.now() - questionStartRef.current) / 1000;
+      if (isCorrect && responseSec <= 5) {
+        setSpeedBonuses((b) => b + 1);
+      }
+
       const nextEntry: PlacementAnswerEntry = {
         questionId: current.id,
         selected: chosen,
@@ -125,37 +238,78 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
       setMaxStreak(nextMaxStreak);
       setSelectedOption('');
       setConfidence('confident');
+      setFreezeSecLeft(0);
 
-      if (index + 1 >= examQuestions.length) {
-        const totalDuration = Math.max(
-          1,
-          Math.round((Date.now() - startedAtRef.current) / 1000)
-        );
-        const record = evaluatePlacementResult(
-          examQuestions,
-          nextAnswers,
-          selectedMode,
-          totalDuration,
-          nextMaxStreak,
-          MAX_LIFELINES - lifelinesLeft
-        );
-        savePlacementAttempt(record);
-        setLatestRecord(record);
-        setPhase('result');
-      } else {
-        setIndex((i) => i + 1);
-        setTimeLeftSec(PLACEMENT_MODE_META[selectedMode].timeLimitSec);
+      // Sudden Death Survival check
+      if (!isDrillRun && selectedMode === 'survival' && !isCorrect) {
+        const nextHearts = heartsLeft - 1;
+        setHeartsLeft(nextHearts);
+        if (nextHearts <= 0) {
+          finishExam(examQuestions.slice(0, index + 1), nextAnswers, nextMaxStreak);
+          return;
+        }
       }
+
+      const targetTotal = isDrillRun
+        ? examQuestions.length
+        : selectedMode === 'adaptive'
+          ? TOTAL_EXAM_QUESTIONS
+          : examQuestions.length;
+
+      if (index + 1 >= targetTotal) {
+        finishExam(examQuestions, nextAnswers, nextMaxStreak);
+        return;
+      }
+
+      // Adaptive Boss Mode next question selection
+      if (!isDrillRun && selectedMode === 'adaptive') {
+        const currentLvlIdx = CEFR_LEVELS.indexOf(adaptiveLevel);
+        let nextLvl = adaptiveLevel;
+        let nextAdStreak = adaptiveStreak;
+        if (isCorrect) {
+          nextAdStreak += 1;
+          if (nextAdStreak >= 2 && currentLvlIdx < CEFR_LEVELS.length - 1) {
+            nextLvl = CEFR_LEVELS[currentLvlIdx + 1];
+            nextAdStreak = 0;
+          }
+        } else {
+          nextAdStreak = 0;
+          if (currentLvlIdx > 0) {
+            nextLvl = CEFR_LEVELS[currentLvlIdx - 1];
+          }
+        }
+        setAdaptiveLevel(nextLvl);
+        setAdaptiveStreak(nextAdStreak);
+        const usedIds = new Set(examQuestions.map((q) => q.id));
+        const nextQ = pickAdaptiveQuestion(nextLvl, usedIds);
+        if (nextQ) {
+          setExamQuestions((prev) => [...prev, nextQ]);
+        } else {
+          finishExam(examQuestions, nextAnswers, nextMaxStreak);
+          return;
+        }
+      }
+
+      setIndex((i) => i + 1);
+      setPromptRevealed(!audioTrapEnabled);
+      questionStartRef.current = Date.now();
+      setTimeLeftSec(
+        isDrillRun ? null : PLACEMENT_MODE_META[selectedMode].timeLimitSec
+      );
     },
     [
+      adaptiveLevel,
+      adaptiveStreak,
       answers,
+      audioTrapEnabled,
       confidence,
       current,
       examQuestions,
+      finishExam,
+      heartsLeft,
       index,
-      lifelinesLeft,
+      isDrillRun,
       maxStreak,
-      savePlacementAttempt,
       selectedMode,
       streak,
     ]
@@ -166,18 +320,22 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
     commitAnswerRef.current = commitAnswer;
   }, [commitAnswer]);
 
-  // Elapsed timer + per-question countdown in timed mode
+  // Elapsed timer + per-question countdown + freeze countdown
   useEffect(() => {
     if (phase !== 'testing') return;
     const timer = window.setInterval(() => {
       setElapsedSec(Math.round((Date.now() - startedAtRef.current) / 1000));
-      setTimeLeftSec((prev) => {
-        if (prev === null) return null;
-        if (prev <= 1) {
-          window.setTimeout(() => commitAnswerRef.current('', true), 0);
-          return 0;
-        }
-        return prev - 1;
+      setFreezeSecLeft((f) => {
+        if (f > 0) return f - 1;
+        setTimeLeftSec((prev) => {
+          if (prev === null) return null;
+          if (prev <= 1) {
+            window.setTimeout(() => commitAnswerRef.current('', true), 0);
+            return 0;
+          }
+          return prev - 1;
+        });
+        return 0;
       });
     }, 1000);
     return () => window.clearInterval(timer);
@@ -213,10 +371,50 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
     setLifelinesLeft((n) => n - 1);
   };
 
+  const handleUseFreeze = () => {
+    if (freezesLeft <= 0 || timeLeftSec === null || freezeSecLeft > 0) return;
+    setFreezesLeft((n) => n - 1);
+    setFreezeSecLeft(10);
+  };
+
+  const handleExportMistakes = async () => {
+    if (mistakesExported) return;
+    const wrongQuestions = examQuestions.filter(
+      (q) => answers[q.id] && !answers[q.id].isCorrect
+    );
+    for (const q of wrongQuestions) {
+      const ans = answers[q.id];
+      await addMistake({
+        lessonId: `placement-${selectedMode}`,
+        lessonTitle: `Placement Test (${PLACEMENT_MODE_META[selectedMode].title})`,
+        exerciseId: q.id,
+        prompt: q.prompt,
+        userAnswer: ans.selected || '(หมดเวลา/ไม่ตอบ)',
+        correctAnswer: q.answer,
+        explanationTh: `[${q.targetLevel}] ${q.explanationTh}`,
+        confidence: ans.confidence,
+      });
+    }
+    setMistakesExported(true);
+  };
+
   const eliminatedForCurrent = useMemo(
     () => (current ? eliminatedByQ[current.id] ?? [] : []),
     [current, eliminatedByQ]
   );
+
+  const wrongCount = useMemo(
+    () =>
+      examQuestions.filter((q) => answers[q.id] && !answers[q.id].isCorrect)
+        .length,
+    [answers, examQuestions]
+  );
+
+  const totalDisplayCount = isDrillRun
+    ? examQuestions.length
+    : selectedMode === 'adaptive'
+      ? TOTAL_EXAM_QUESTIONS
+      : examQuestions.length;
 
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
@@ -225,7 +423,9 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
         <div className="flex items-start justify-between gap-3">
           <div>
             <span className="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-              Blind Diagnostic · 48 Questions
+              {isDrillRun && drillCategory
+                ? `Weakness Drill · ${PLACEMENT_CATEGORY_META[drillCategory].labelTh}`
+                : 'Blind Diagnostic · 48 Questions'}
             </span>
             <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
               ประเมินระดับเริ่มต้น (Estimated Level)
@@ -233,7 +433,10 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
           </div>
           <button
             type="button"
-            onClick={onClose}
+            onClick={() => {
+              speechService.stop();
+              onClose();
+            }}
             aria-label="ปิดหน้าต่าง"
             className="p-2 rounded-xl text-slate-400 hover:text-slate-700 dark:hover:text-slate-200"
           >
@@ -276,15 +479,41 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                 <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30 text-xs text-amber-900 dark:text-amber-200 space-y-1">
                   <div className="font-semibold flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5" />
-                    กติกาแบบ Blind Random 48 ข้อ
+                    กติกา Blind Random 48 ข้อ + High Scores
                   </div>
                   <p>
-                    ระบบจะสุ่มข้อสอบ 48 ข้อจากคลัง 72 ข้อและสลับลำดับ + สลับช้อยส์ใหม่ทุกครั้ง โดย
-                    <strong>ไม่บอก Target Level ระหว่างสอบ</strong> เพื่อวัดความสามารถจริง แล้วจึงสรุปผลระดับ A1–C2 พร้อมบันทึกประวัติหลังสอบจบ
+                    สุ่มข้อสอบจากคลัง 72 ข้อและสลับช้อยส์ใหม่ทุกครั้ง โดย
+                    <strong>ไม่บอก Target Level ระหว่างสอบ</strong>
+                    {(settings.bestSurvivalStreak ?? 0) > 0 && (
+                      <span className="ml-1 font-bold">
+                        · สถิติ Survival สูงสุด: {settings.bestSurvivalStreak} ข้อ
+                      </span>
+                    )}
                   </p>
                 </div>
 
-                <div className="space-y-2.5">
+                {/* Audio Trap Modifier */}
+                <label className="flex items-center justify-between gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 cursor-pointer">
+                  <div className="flex items-center gap-2.5">
+                    <Volume2 className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0" />
+                    <div>
+                      <div className="text-xs font-bold text-slate-900 dark:text-white">
+                        เปิดโหมดกับดักฟังเสียง (Audio Listening Trap)
+                      </div>
+                      <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                        ซ่อนข้อความโจทย์ภาษาอังกฤษไว้ ให้กดฟังเสียง TTS ก่อนตอบ (กดเปิดอ่านทีหลังได้)
+                      </div>
+                    </div>
+                  </div>
+                  <input
+                    type="checkbox"
+                    checked={audioTrapEnabled}
+                    onChange={(e) => setAudioTrapEnabled(e.target.checked)}
+                    className="w-4 h-4 accent-amber-500"
+                  />
+                </label>
+
+                <div className="space-y-2 max-h-[38vh] overflow-y-auto pr-1">
                   {(Object.keys(PLACEMENT_MODE_META) as PlacementMode[]).map(
                     (modeKey) => {
                       const info = PLACEMENT_MODE_META[modeKey];
@@ -294,7 +523,7 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                           key={modeKey}
                           type="button"
                           onClick={() => setSelectedMode(modeKey)}
-                          className={`w-full text-left p-4 rounded-xl border transition-all ${
+                          className={`w-full text-left p-3.5 rounded-xl border transition-all ${
                             active
                               ? 'border-slate-900 bg-slate-50 dark:border-amber-500 dark:bg-amber-500/10'
                               : 'border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/60'
@@ -311,7 +540,7 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                           <div className="text-xs font-medium text-amber-700 dark:text-amber-400 mt-0.5">
                             {info.subtitle}
                           </div>
-                          <p className="text-xs text-slate-600 dark:text-slate-400 mt-1.5">
+                          <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
                             {info.description}
                           </p>
                         </button>
@@ -320,18 +549,21 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                   )}
                 </div>
 
-                <div className="flex flex-wrap items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400 pt-1">
+                <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
                   <span className="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">
-                    ⚡ 50/50 Lifeline ×3
+                    ⚡ 50/50 ×3
                   </span>
                   <span className="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">
-                    🎯 Confidence Bet (มั่นใจ/เดา)
+                    ❄️ Time Freeze ×2
                   </span>
                   <span className="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">
-                    🔥 Streak Combo
+                    🎯 Confidence Bet
                   </span>
                   <span className="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">
-                    ⌨️ กดปุ่ม 1–4 & Enter
+                    ⚡ Speed Bonus ≤5s
+                  </span>
+                  <span className="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">
+                    ⌨️ ปุ่ม 1–4 & Enter
                   </span>
                 </div>
 
@@ -341,7 +573,7 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                   className="w-full h-12 rounded-xl bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition-opacity"
                 >
                   <Play className="w-4 h-4" />
-                  เริ่มประเมิน 48 ข้อ ({modeMeta.title})
+                  เริ่มประเมิน ({modeMeta.title})
                 </button>
               </div>
             ) : (
@@ -416,7 +648,6 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
         {/* PHASE 2: TESTING (BLIND - NO TARGET LEVEL SHOWN) */}
         {phase === 'testing' && current && (
           <div className="space-y-4">
-            {/* Top Status Bar */}
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
               <div className="flex items-center gap-2">
                 <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold text-slate-700 dark:text-slate-200">
@@ -428,6 +659,18 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                     {streak}x
                   </span>
                 )}
+                {!isDrillRun && selectedMode === 'survival' && (
+                  <span className="px-2 py-1 rounded-lg bg-rose-100 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 font-bold flex items-center gap-1">
+                    {Array.from({ length: SURVIVAL_HEARTS }).map((_, hIdx) => (
+                      <Heart
+                        key={hIdx}
+                        className={`w-3.5 h-3.5 ${
+                          hIdx < heartsLeft ? 'fill-rose-500 text-rose-500' : 'opacity-25'
+                        }`}
+                      />
+                    ))}
+                  </span>
+                )}
               </div>
               <div className="flex items-center gap-3 text-slate-500 dark:text-slate-400 font-medium">
                 <span className="flex items-center gap-1">
@@ -435,7 +678,7 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                   {formatDuration(elapsedSec)}
                 </span>
                 <span className="font-bold text-slate-900 dark:text-white">
-                  ข้อ {index + 1} / {examQuestions.length}
+                  ข้อ {index + 1} / {totalDisplayCount}
                 </span>
               </div>
             </div>
@@ -445,7 +688,7 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
               <div
                 className="h-full bg-amber-500 transition-all duration-300"
                 style={{
-                  width: `${Math.round(((index + 1) / examQuestions.length) * 100)}%`,
+                  width: `${Math.round(((index + 1) / totalDisplayCount) * 100)}%`,
                 }}
               />
             </div>
@@ -454,12 +697,18 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
             {timeLeftSec !== null && modeMeta.timeLimitSec && (
               <div className="space-y-1">
                 <div className="flex justify-between text-[11px] font-semibold">
-                  <span className="text-slate-500">เวลาที่เหลือของข้อนี้</span>
+                  <span className="text-slate-500">
+                    {freezeSecLeft > 0
+                      ? `❄️ หยุดเวลาชั่วคราว (${freezeSecLeft}s)`
+                      : 'เวลาที่เหลือของข้อนี้'}
+                  </span>
                   <span
                     className={
-                      timeLeftSec <= 7
-                        ? 'text-rose-600 dark:text-rose-400 animate-pulse'
-                        : 'text-amber-600 dark:text-amber-400'
+                      freezeSecLeft > 0
+                        ? 'text-sky-600 dark:text-sky-400'
+                        : timeLeftSec <= 7
+                          ? 'text-rose-600 dark:text-rose-400 animate-pulse'
+                          : 'text-amber-600 dark:text-amber-400'
                     }
                   >
                     {timeLeftSec}s
@@ -468,7 +717,11 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                 <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
                   <div
                     className={`h-full transition-all duration-500 ${
-                      timeLeftSec <= 7 ? 'bg-rose-500' : 'bg-emerald-500'
+                      freezeSecLeft > 0
+                        ? 'bg-sky-500'
+                        : timeLeftSec <= 7
+                          ? 'bg-rose-500'
+                          : 'bg-emerald-500'
                     }`}
                     style={{
                       width: `${Math.round(
@@ -480,11 +733,43 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
               </div>
             )}
 
-            {/* Question Prompt */}
-            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 space-y-1.5">
-              <p className="text-base font-semibold text-slate-900 dark:text-white leading-relaxed">
-                {current.prompt}
-              </p>
+            {/* Question Prompt (supports Audio Listening Trap) */}
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    speechService.playSingle({
+                      id: current.id,
+                      text: current.prompt.replace('___', 'blank'),
+                    })
+                  }
+                  className="px-2.5 py-1 rounded-lg bg-sky-100 dark:bg-sky-500/20 text-sky-800 dark:text-sky-300 text-xs font-semibold flex items-center gap-1.5"
+                >
+                  <Volume2 className="w-3.5 h-3.5" />
+                  ฟังเสียงโจทย์ (TTS)
+                </button>
+                {!promptRevealed && (
+                  <button
+                    type="button"
+                    onClick={() => setPromptRevealed(true)}
+                    className="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center gap-1"
+                  >
+                    <Eye className="w-3.5 h-3.5" />
+                    เปิดอ่านข้อความ
+                  </button>
+                )}
+              </div>
+
+              {promptRevealed ? (
+                <p className="text-base font-semibold text-slate-900 dark:text-white leading-relaxed">
+                  {current.prompt}
+                </p>
+              ) : (
+                <p className="text-sm italic text-slate-500 dark:text-slate-400">
+                  🔊 โหมดกับดักฟังเสียง: กด &ldquo;ฟังเสียงโจทย์&rdquo; แล้วเลือกคำตอบ (หรือกด &ldquo;เปิดอ่านข้อความ&rdquo; หากต้องการดูประโยค)
+                </p>
+              )}
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 {current.promptTh}
               </p>
@@ -518,17 +803,30 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
               })}
             </div>
 
-            {/* Mechanics Toolbar: 50/50 Lifeline + Confidence Bet */}
+            {/* Mechanics Toolbar: 50/50 Lifeline + Time Freeze + Confidence Bet */}
             <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-              <button
-                type="button"
-                disabled={lifelinesLeft <= 0 || Boolean(eliminatedByQ[current.id])}
-                onClick={handleUseLifeline}
-                className="px-3 py-1.5 rounded-lg border border-amber-300 dark:border-amber-500/40 bg-amber-50 dark:bg-amber-500/10 text-amber-800 dark:text-amber-300 text-xs font-semibold flex items-center gap-1.5 disabled:opacity-40"
-              >
-                <Zap className="w-3.5 h-3.5" />
-                ตัดช้อยส์ 50/50 ({lifelinesLeft})
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  disabled={lifelinesLeft <= 0 || Boolean(eliminatedByQ[current.id])}
+                  onClick={handleUseLifeline}
+                  className="px-2.5 py-1.5 rounded-lg border border-amber-300 dark:border-amber-500/40 bg-amber-50 dark:bg-amber-500/10 text-amber-800 dark:text-amber-300 text-xs font-semibold flex items-center gap-1 disabled:opacity-40"
+                >
+                  <Zap className="w-3.5 h-3.5" />
+                  50/50 ({lifelinesLeft})
+                </button>
+                {timeLeftSec !== null && (
+                  <button
+                    type="button"
+                    disabled={freezesLeft <= 0 || freezeSecLeft > 0}
+                    onClick={handleUseFreeze}
+                    className="px-2.5 py-1.5 rounded-lg border border-sky-300 dark:border-sky-500/40 bg-sky-50 dark:bg-sky-500/10 text-sky-800 dark:text-sky-300 text-xs font-semibold flex items-center gap-1 disabled:opacity-40"
+                  >
+                    <Snowflake className="w-3.5 h-3.5" />
+                    Freeze ({freezesLeft})
+                  </button>
+                )}
+              </div>
 
               <div className="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1 rounded-lg text-xs">
                 <button
@@ -562,14 +860,14 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
               onClick={() => commitAnswer(selectedOption, false)}
               className="w-full h-11 rounded-xl bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 font-semibold text-sm disabled:opacity-40"
             >
-              {index + 1 >= examQuestions.length
+              {index + 1 >= totalDisplayCount
                 ? 'ส่งคำตอบสุดท้าย & ดูผลระดับ'
                 : 'ยืนยันคำตอบ & ข้อถัดไป'}
             </button>
           </div>
         )}
 
-        {/* PHASE 3: RESULT REVEAL + BREAKDOWN + REVIEW */}
+        {/* PHASE 3: RESULT REVEAL + RADAR + BREAKDOWN + REVIEW */}
         {phase === 'result' && latestRecord && (
           <div className="space-y-4">
             <div className="text-center space-y-2 py-2">
@@ -577,18 +875,25 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                 <Award className="w-7 h-7" />
               </div>
               <div className="text-xs uppercase tracking-wider text-slate-500">
-                ผลประเมินระดับปัจจุบันของคุณ (Saved to History)
+                {isDrillRun
+                  ? 'ผลซ่อมจุดอ่อนเฉพาะทาง (10 ข้อ)'
+                  : 'ผลประเมินระดับปัจจุบันของคุณ (Saved to History)'}
               </div>
               <div className="text-3xl font-bold text-slate-900 dark:text-white">
-                {latestRecord.estimatedLevel} —{' '}
-                {LEVEL_METADATA[latestRecord.estimatedLevel].name}
+                {isDrillRun
+                  ? `${latestRecord.correctCount}/${latestRecord.totalQuestions} (${latestRecord.accuracyPercent}%)`
+                  : `${latestRecord.estimatedLevel} — ${LEVEL_METADATA[latestRecord.estimatedLevel].name}`}
               </div>
-              <div className="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-amber-700 dark:text-amber-400">
-                {latestRecord.ieltsEstimate}
-              </div>
-              <p className="text-sm text-slate-600 dark:text-slate-300">
-                {LEVEL_METADATA[latestRecord.estimatedLevel].thaiDesc}
-              </p>
+              {!isDrillRun && (
+                <>
+                  <div className="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-amber-700 dark:text-amber-400">
+                    {latestRecord.ieltsEstimate}
+                  </div>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">
+                    {LEVEL_METADATA[latestRecord.estimatedLevel].thaiDesc}
+                  </p>
+                </>
+              )}
             </div>
 
             {/* Summary Metrics */}
@@ -603,11 +908,13 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                 </div>
               </div>
               <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-center">
-                <div className="text-xs text-slate-500">Streak สูงสุด</div>
+                <div className="text-xs text-slate-500">Streak / Speed</div>
                 <div className="text-lg font-bold text-slate-900 dark:text-white">
-                  {latestRecord.maxStreak}
+                  {latestRecord.maxStreak}x
                 </div>
-                <div className="text-[11px] text-slate-500">ข้อติดกัน</div>
+                <div className="text-[11px] text-emerald-600 dark:text-emerald-400">
+                  ⚡ Fast: {speedBonuses} ข้อ
+                </div>
               </div>
               <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-center">
                 <div className="text-xs text-slate-500">หลงมั่นใจผิด</div>
@@ -622,89 +929,83 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                   {formatDuration(latestRecord.durationSeconds)}
                 </div>
                 <div className="text-[11px] text-slate-500">
-                  ใช้ 50/50: {latestRecord.lifelinesUsed}
+                  50/50: {latestRecord.lifelinesUsed}
                 </div>
               </div>
             </div>
 
+            {/* Export Mistakes CTA */}
+            {wrongCount > 0 && (
+              <button
+                type="button"
+                disabled={mistakesExported}
+                onClick={handleExportMistakes}
+                className="w-full py-2.5 px-4 rounded-xl bg-rose-50 dark:bg-rose-500/10 border border-rose-200 dark:border-rose-500/30 text-rose-700 dark:text-rose-300 text-xs font-semibold flex items-center justify-center gap-2 disabled:opacity-60"
+              >
+                <ShieldAlert className="w-4 h-4" />
+                {mistakesExported
+                  ? `ส่งข้อที่ผิด ${wrongCount} ข้อเข้าคลัง Mistakes เรียบร้อยแล้ว`
+                  : `ส่งข้อที่ผิด (${wrongCount} ข้อ) เข้าคลัง Mistakes & Warm-up ทันที`}
+              </button>
+            )}
+
+            {/* Skill Radar + Weakest Link 10-Q Drill */}
+            {!isDrillRun && (
+              <SkillRadarChart
+                categoryBreakdown={latestRecord.categoryBreakdown}
+                onDrillCategory={startWeaknessDrill}
+              />
+            )}
+
             {/* CEFR A1-C2 Mastery Breakdown */}
-            <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2.5">
-              <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                ตอนนี้คุณอยู่จุดไหน (คะแนนแยกตามระดับ A1–C2)
-              </div>
-              <div className="space-y-2">
-                {CEFR_LEVELS.map((lvl) => {
-                  const b = latestRecord.levelBreakdown[lvl];
-                  const pct =
-                    b.total > 0 ? Math.round((b.correct / b.total) * 100) : 0;
-                  return (
-                    <div key={lvl} className="space-y-1">
-                      <div className="flex justify-between text-xs font-medium">
-                        <span className="font-bold text-slate-800 dark:text-slate-200">
-                          {lvl} — {LEVEL_METADATA[lvl].name}
-                        </span>
-                        <span className="text-slate-600 dark:text-slate-400">
-                          {b.correct}/{b.total} ({pct}%)
-                        </span>
+            {!isDrillRun && (
+              <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2.5">
+                <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  ตอนนี้คุณอยู่จุดไหน (คะแนนแยกตามระดับ A1–C2)
+                </div>
+                <div className="space-y-2">
+                  {CEFR_LEVELS.map((lvl) => {
+                    const b = latestRecord.levelBreakdown[lvl];
+                    const pct =
+                      b.total > 0 ? Math.round((b.correct / b.total) * 100) : 0;
+                    return (
+                      <div key={lvl} className="space-y-1">
+                        <div className="flex justify-between text-xs font-medium">
+                          <span className="font-bold text-slate-800 dark:text-slate-200">
+                            {lvl} — {LEVEL_METADATA[lvl].name}
+                          </span>
+                          <span className="text-slate-600 dark:text-slate-400">
+                            {b.correct}/{b.total} ({pct}%)
+                          </span>
+                        </div>
+                        <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                          <div
+                            className={`h-full rounded-full ${
+                              pct >= 63
+                                ? 'bg-emerald-500'
+                                : pct >= 40
+                                  ? 'bg-amber-500'
+                                  : 'bg-rose-500'
+                            }`}
+                            style={{ width: `${pct}%` }}
+                          />
+                        </div>
                       </div>
-                      <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                        <div
-                          className={`h-full rounded-full ${
-                            pct >= 63
-                              ? 'bg-emerald-500'
-                              : pct >= 40
-                                ? 'bg-amber-500'
-                                : 'bg-rose-500'
-                          }`}
-                          style={{ width: `${pct}%` }}
-                        />
-                      </div>
-                    </div>
-                  );
-                })}
+                    );
+                  })}
+                </div>
               </div>
-            </div>
+            )}
 
-            {/* Skill Category Breakdown */}
-            <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2">
-              <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                ความแม่นยำแยกตามทักษะ
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                {(
-                  Object.keys(PLACEMENT_CATEGORY_META) as Array<
-                    keyof typeof PLACEMENT_CATEGORY_META
-                  >
-                ).map((cat) => {
-                  const stat = latestRecord.categoryBreakdown[cat];
-                  const pct =
-                    stat.total > 0
-                      ? Math.round((stat.correct / stat.total) * 100)
-                      : 0;
-                  return (
-                    <div
-                      key={cat}
-                      className="flex items-center justify-between px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-800/60 text-xs"
-                    >
-                      <span className="font-medium text-slate-700 dark:text-slate-200">
-                        {PLACEMENT_CATEGORY_META[cat].labelTh}
-                      </span>
-                      <span className="font-bold text-slate-900 dark:text-white">
-                        {stat.correct}/{stat.total} ({pct}%)
-                      </span>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-
-            {/* Toggle Full 48-Question Review */}
+            {/* Toggle Full Review */}
             <button
               type="button"
               onClick={() => setShowReview((v) => !v)}
               className="w-full py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-800"
             >
-              <span>ดูเฉลยละเอียดและ Target Level จริงของทั้ง 48 ข้อ</span>
+              <span>
+                ดูเฉลยละเอียดและ Target Level จริง ({examQuestions.length} ข้อ)
+              </span>
               {showReview ? (
                 <ChevronUp className="w-4 h-4" />
               ) : (
@@ -716,7 +1017,8 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
               <div className="space-y-2.5 max-h-80 overflow-y-auto pr-1">
                 {examQuestions.map((q, qIdx) => {
                   const ans = answers[q.id];
-                  const ok = Boolean(ans?.isCorrect);
+                  if (!ans) return null;
+                  const ok = Boolean(ans.isCorrect);
                   return (
                     <div
                       key={q.id}
@@ -738,8 +1040,8 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                               : 'text-rose-600 dark:text-rose-400'
                           }`}
                         >
-                          {ok ? 'ถูก' : ans?.timedOut ? 'หมดเวลา' : 'ผิด'}
-                          {!ok && ans?.confidence === 'confident' && (
+                          {ok ? 'ถูก' : ans.timedOut ? 'หมดเวลา' : 'ผิด'}
+                          {!ok && ans.confidence === 'confident' && (
                             <span className="ml-1 inline-flex items-center gap-0.5">
                               <ShieldAlert className="w-3 h-3" /> มั่นใจผิด
                             </span>
@@ -751,7 +1053,7 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
                       </div>
                       {!ok && (
                         <div className="text-rose-700 dark:text-rose-300">
-                          ที่เลือก: {ans?.selected || '(ไม่ได้ตอบ)'}
+                          ที่เลือก: {ans.selected || '(ไม่ได้ตอบ)'}
                         </div>
                       )}
                       <div className="text-emerald-700 dark:text-emerald-300 font-semibold">
@@ -766,12 +1068,14 @@ export const PlacementTestModal: React.FC<PlacementTestModalProps> = ({
               </div>
             )}
 
-            <div className="flex items-center justify-center gap-2 text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-              <CheckCircle2 className="w-4 h-4" />
-              <span>
-                อัปเดตระดับเริ่มต้นเป็น {latestRecord.estimatedLevel} และบันทึกผลเข้าประวัติแล้ว
-              </span>
-            </div>
+            {!isDrillRun && (
+              <div className="flex items-center justify-center gap-2 text-xs text-emerald-600 dark:text-emerald-400 font-medium">
+                <CheckCircle2 className="w-4 h-4" />
+                <span>
+                  อัปเดตระดับเริ่มต้นเป็น {latestRecord.estimatedLevel} และบันทึกผลเข้าประวัติแล้ว
+                </span>
+              </div>
+            )}
 
             <div className="grid grid-cols-2 gap-2.5">
               <button

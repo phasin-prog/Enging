@@ -10,6 +10,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { LessonReviewModal } from '../components/LessonReviewModal';
+import { SkillRadarChart } from '../components/SkillRadarChart';
 import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
 import { PLACEMENT_MODE_META } from '../data/placementTest';
@@ -261,6 +262,13 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
                   </div>
                 ))}
               </div>
+              {settings.placementHistory?.[0]?.categoryBreakdown && (
+                <SkillRadarChart
+                  categoryBreakdown={
+                    settings.placementHistory[0].categoryBreakdown
+                  }
+                />
+              )}
             </div>
           )}
 
