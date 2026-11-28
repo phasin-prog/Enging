@@ -1,4 +1,4 @@
-const CACHE_NAME = 'personal-english-v1';
+const CACHE_NAME = 'personal-english-v3';
 
 const PRECACHE_URLS = [
   '/',
@@ -43,6 +43,25 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+
+  const url = new URL(event.request.url);
+  const isContentJson = url.pathname.includes('/content/') && url.pathname.endsWith('.json');
+
+  // Network-first for content JSONs so translations & corpus updates always appear immediately
+  if (isContentJson) {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
+          return response;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(event.request).then((cached) => {
