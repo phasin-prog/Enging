@@ -6,9 +6,11 @@ const articlesCache = new Map<CEFRLevel, Article[]>();
 let matricesCache: LexicalMatrix[] | null = null;
 let corpusCache: CorpusVocabEntry[] | null = null;
 
+const BASE = import.meta.env.BASE_URL || '/';
+
 export async function loadLexicalMatrices(): Promise<LexicalMatrix[]> {
   if (matricesCache) return matricesCache;
-  const res = await fetch('/content/lexicon/matrices.json');
+  const res = await fetch(`${BASE}content/lexicon/matrices.json`);
   if (!res.ok) return [];
   matricesCache = (await res.json()) as LexicalMatrix[];
   return matricesCache;
@@ -16,7 +18,7 @@ export async function loadLexicalMatrices(): Promise<LexicalMatrix[]> {
 
 export async function loadCorpusVocab(): Promise<CorpusVocabEntry[]> {
   if (corpusCache) return corpusCache;
-  const res = await fetch('/content/lexicon/corpus_vocab.json');
+  const res = await fetch(`${BASE}content/lexicon/corpus_vocab.json`);
   if (!res.ok) return [];
   corpusCache = (await res.json()) as CorpusVocabEntry[];
   return corpusCache;
@@ -27,7 +29,7 @@ export async function loadLessonsByLevel(level: CEFRLevel): Promise<Lesson[]> {
     return lessonsCache.get(level)!;
   }
   const slug = level.toLowerCase();
-  const res = await fetch(`/content/${slug}/lessons.json`);
+  const res = await fetch(`${BASE}content/${slug}/lessons.json`);
   if (!res.ok) {
     throw new Error(`Failed to load lessons for ${level}`);
   }
@@ -41,7 +43,7 @@ export async function loadArticlesByLevel(level: CEFRLevel): Promise<Article[]> 
     return articlesCache.get(level)!;
   }
   const slug = level.toLowerCase();
-  const res = await fetch(`/content/${slug}/articles.json`);
+  const res = await fetch(`${BASE}content/${slug}/articles.json`);
   if (!res.ok) {
     throw new Error(`Failed to load articles for ${level}`);
   }

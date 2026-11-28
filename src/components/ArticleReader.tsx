@@ -12,10 +12,10 @@ import {
   Volume2,
   X,
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
-import { loadLexicalMatrices } from '../services/content';
+import { useApp } from '../context/useApp';
+import { loadCorpusVocab, loadLexicalMatrices } from '../services/content';
 import { speechService } from '../services/tts';
-import type { Article, LexicalMatrix, VocabItem } from '../types';
+import type { Article, CorpusVocabEntry, LexicalMatrix, VocabItem } from '../types';
 import { LexicalMatrixCard } from './LexicalMatrixCard';
 
 type PronunciationMode = 'listen' | 'read' | 'repeat' | 'shadowing' | 'independent';
@@ -57,11 +57,25 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
   const [mode, setMode] = useState<PronunciationMode>('listen');
   const [selectedVocab, setSelectedVocab] = useState<VocabItem | null>(null);
   const [matrices, setMatrices] = useState<LexicalMatrix[]>([]);
+  const [corpusMap, setCorpusMap] = useState<Map<string, CorpusVocabEntry>>(
+    () => new Map()
+  );
   const [drilldownMatrix, setDrilldownMatrix] = useState<LexicalMatrix | null>(null);
   const [ttsError, setTtsError] = useState<string | null>(null);
+  const [bookmarkSavedToast, setBookmarkSavedToast] = useState(false);
+
+  const studyStartRef = useRef<number>(0);
+  const listeningSecondsRef = useRef<number>(0);
 
   useEffect(() => {
     loadLexicalMatrices().then(setMatrices);
+    loadCorpusVocab().then((list) => {
+      const map = new Map<string, CorpusVocabEntry>();
+      for (const item of list) {
+        map.set(item.word.toLowerCase(), item);
+      }
+      setCorpusMap(map);
+    });
   }, []);
 
   const findMatrixForWord = (word: string): LexicalMatrix | undefined => {
@@ -75,14 +89,71 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
             c.word_family.noun.some((x) => x.toLowerCase() === w) ||
             c.word_family.verb.some((x) => x.toLowerCase() === w) ||
             c.word_family.adj.some((x) => x.toLowerCase() === w) ||
-            c.word_family.adv.some((x) => x.toLowerCase() === w)
+            c.word_family.adv.some((x) => x.toLowerCase() === w) ||
+            Object.values(c.word_family.verb_conjugations ?? {}).some(
+              (conj) =>
+                conj.past.toLowerCase() === w ||
+                conj.pastParticiple.toLowerCase() === w ||
+                conj.presentParticiple.toLowerCase() === w ||
+                conj.thirdPerson.toLowerCase() === w
+            )
         )
     );
   };
-  const [bookmarkSavedToast, setBookmarkSavedToast] = useState(false);
 
-  const studyStartRef = useRef<number>(Date.now());
-  const listeningSecondsRef = useRef<number>(0);
+  const lookupAnyWord = (rawWord: string, sentenceText: string) => {
+    const clean = rawWord.toLowerCase();
+    const articleMatch = vocabMap.get(clean);
+    if (articleMatch) {
+      setSelectedVocab(articleMatch);
+      return;
+    }
+
+    const matrix = findMatrixForWord(clean);
+    if (matrix) {
+      const node =
+        matrix.cline.find(
+          (c) =>
+            c.word.toLowerCase() === clean ||
+            c.word_family.noun.some((x) => x.toLowerCase() === clean) ||
+            c.word_family.verb.some((x) => x.toLowerCase() === clean) ||
+            c.word_family.adj.some((x) => x.toLowerCase() === clean) ||
+            c.word_family.adv.some((x) => x.toLowerCase() === clean)
+        ) ?? matrix.cline[0];
+
+      setSelectedVocab({
+        id: `lex-${matrix.seed_word}-${clean}`,
+        word: rawWord,
+        level: node.level,
+        meaningTh: `${node.nuance_th} (กลุ่มคำ: ${matrix.seed_word})`,
+        exampleEn: node.context_example,
+        exampleTh: node.context_example_th ?? '',
+      });
+      return;
+    }
+
+    const corpusMatch = corpusMap.get(clean);
+    if (corpusMatch) {
+      setSelectedVocab({
+        id: `corpus-${clean}`,
+        word: rawWord,
+        level: corpusMatch.level,
+        meaningTh: `คำศัพท์จากหนังสือ: ${corpusMatch.sourceBook}`,
+        exampleEn: corpusMatch.contextSentence,
+        exampleTh: '',
+      });
+      return;
+    }
+
+    setSelectedVocab({
+      id: `tap-${clean}`,
+      word: rawWord,
+      level: article.level,
+      meaningTh: 'คำศัพท์จากบริบทในบทความ (กดฟังเสียงหรือบันทึกลงสมุดคำศัพท์ได้)',
+      exampleEn: sentenceText,
+      exampleTh: '',
+    });
+  };
 
   // Flatten sentences for queue playback
   const flatSentences = useMemo(() => {
@@ -125,18 +196,20 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
     speechService.setRepeatMode(repeatMode);
   }, [repeatMode]);
 
-  useEffect(() => {
-    if (mode === 'repeat') {
+  const handleModeChange = (nextMode: PronunciationMode) => {
+    setMode(nextMode);
+    if (nextMode === 'repeat') {
       setRepeatMode('one');
-    } else if (mode === 'independent') {
+    } else if (nextMode === 'independent') {
       speechService.stop();
       setIsPlaying(false);
       setIsPaused(false);
       setActiveSentenceId(null);
+      setRepeatMode('none');
     } else {
       setRepeatMode('none');
     }
-  }, [mode]);
+  };
 
   const startPlaybackFrom = (index: number) => {
     setTtsError(null);
@@ -239,35 +312,35 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
   const existingBookmark = bookmarks[article.id];
 
   // Match vocabulary words inside a sentence for clickable contextual vocab
-  const vocabMap = useMemo(() => {
-    const map = new Map<string, VocabItem>();
-    for (const v of article.vocabulary) {
-      map.set(v.word.toLowerCase(), v);
-    }
-    return map;
-  }, [article.vocabulary]);
+  const vocabMap = new Map<string, VocabItem>();
+  for (const v of article.vocabulary) {
+    vocabMap.set(v.word.toLowerCase(), v);
+  }
 
   const renderSentenceText = (text: string) => {
-    if (article.vocabulary.length === 0) return text;
     const tokens = text.split(/(\b[a-zA-Z]+\b)/g);
     return tokens.map((tok, i) => {
-      const match = vocabMap.get(tok.toLowerCase());
-      if (match) {
-        return (
-          <button
-            key={i}
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              setSelectedVocab(match);
-            }}
-            className="underline decoration-amber-500/70 decoration-2 underline-offset-4 hover:bg-amber-100 dark:hover:bg-amber-500/20 rounded px-0.5 transition-colors font-medium"
-          >
-            {tok}
-          </button>
-        );
+      if (!/^[a-zA-Z]{3,}$/.test(tok)) {
+        return <React.Fragment key={i}>{tok}</React.Fragment>;
       }
-      return <React.Fragment key={i}>{tok}</React.Fragment>;
+      const isTagged = vocabMap.has(tok.toLowerCase());
+      return (
+        <button
+          key={i}
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            lookupAnyWord(tok, text);
+          }}
+          className={
+            isTagged
+              ? 'underline decoration-amber-500/70 decoration-2 underline-offset-4 hover:bg-amber-100 dark:hover:bg-amber-500/20 rounded px-0.5 transition-colors font-medium'
+              : 'hover:bg-slate-200/70 dark:hover:bg-slate-700/60 rounded px-0.5 transition-colors'
+          }
+        >
+          {tok}
+        </button>
+      );
     });
   };
 
@@ -317,7 +390,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
             <button
               key={m.id}
               type="button"
-              onClick={() => setMode(m.id)}
+              onClick={() => handleModeChange(m.id)}
               className={`px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap transition-colors ${
                 mode === m.id
                   ? 'bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950'

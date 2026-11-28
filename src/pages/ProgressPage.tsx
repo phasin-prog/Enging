@@ -9,7 +9,7 @@ import {
   Trash2,
   Volume2,
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
 import { isVocabDue } from '../services/srs';
 import { speechService } from '../services/tts';

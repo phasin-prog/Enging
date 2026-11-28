@@ -184,6 +184,7 @@ export interface AppSettings {
   currentLevel: CEFRLevel;
   showThaiTranslationDefault: boolean;
   estimatedLevel?: CEFRLevel;
+  passedLevels?: CEFRLevel[];
 }
 
 export interface BackupPayload {

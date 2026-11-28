@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Award, CheckCircle2, X } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { LEVEL_METADATA } from '../data/curriculumMeta';
 import {
   calculateEstimatedLevel,

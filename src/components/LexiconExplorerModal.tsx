@@ -1,15 +1,39 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, Check, Search, Volume2, X } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import {
+  ArrowLeft,
+  Check,
+  CheckCircle2,
+  Dumbbell,
+  Search,
+  Volume2,
+  X,
+  XCircle,
+} from 'lucide-react';
+import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
 import { loadCorpusVocab, loadLexicalMatrices } from '../services/content';
 import { speechService } from '../services/tts';
-import type { CEFRLevel, CorpusVocabEntry, LexicalMatrix } from '../types';
+import type {
+  CEFRLevel,
+  CorpusVocabEntry,
+  LexicalMatrix,
+  VerbForms,
+} from '../types';
 import { LexicalMatrixCard } from './LexicalMatrixCard';
 
 interface LexiconExplorerModalProps {
   onClose: () => void;
   initialSearch?: string;
+}
+
+interface ClineQuizItem {
+  seedWord: string;
+  level: CEFRLevel;
+  register: string;
+  nuanceTh: string;
+  blankedSentence: string;
+  answer: string;
+  options: string[];
 }
 
 export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
@@ -20,13 +44,25 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
   const [matrices, setMatrices] = useState<LexicalMatrix[]>([]);
   const [corpus, setCorpus] = useState<CorpusVocabEntry[]>([]);
   const [loading, setLoading] = useState(true);
-  const [mode, setMode] = useState<'matrix' | 'corpus'>('matrix');
+  const [mode, setMode] = useState<'matrix' | 'corpus' | 'drill'>('matrix');
   const [query, setQuery] = useState(initialSearch);
   const [category, setCategory] = useState('All');
   const [levelFilter, setLevelFilter] = useState<'All' | CEFRLevel>('All');
   const [selectedMatrix, setSelectedMatrix] = useState<LexicalMatrix | null>(
     null
   );
+
+  // Drill state
+  const [drillType, setDrillType] = useState<'cline' | 'verb'>('cline');
+  const [clineIdx, setClineIdx] = useState(0);
+  const [clineSelected, setClineSelected] = useState('');
+  const [clineChecked, setClineChecked] = useState(false);
+  const [drillScore, setDrillScore] = useState({ correct: 0, total: 0 });
+
+  const [verbIdx, setVerbIdx] = useState(0);
+  const [v2Input, setV2Input] = useState('');
+  const [v3Input, setV3Input] = useState('');
+  const [verbChecked, setVerbChecked] = useState(false);
 
   useEffect(() => {
     Promise.all([loadLexicalMatrices(), loadCorpusVocab()]).then(([m, c]) => {
@@ -72,7 +108,7 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
           item.sourceBook.toLowerCase().includes(q)
         );
       })
-      .slice(0, 80); // Render top 80 matches smoothly
+      .slice(0, 80);
   }, [corpus, levelFilter, query]);
 
   const totalUniqueWords = useMemo(() => {
@@ -93,6 +129,85 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
     for (const item of corpus) s.add(item.word.toLowerCase());
     return s.size;
   }, [matrices, corpus]);
+
+  // Build Nuance Cline Quiz Deck
+  const clineDeck = useMemo<ClineQuizItem[]>(() => {
+    const items: ClineQuizItem[] = [];
+    for (const m of matrices) {
+      for (const c of m.cline) {
+        const regex = new RegExp(`\\b${c.word}\\b`, 'i');
+        if (regex.test(c.context_example)) {
+          const opts = m.cline.map((x) => x.word).slice(0, 4);
+          if (!opts.includes(c.word)) {
+            opts[0] = c.word;
+          }
+          items.push({
+            seedWord: m.seed_word,
+            level: c.level,
+            register: c.register,
+            nuanceTh: c.nuance_th,
+            blankedSentence: c.context_example.replace(regex, '_____'),
+            answer: c.word,
+            options: opts,
+          });
+        }
+      }
+    }
+    return items;
+  }, [matrices]);
+
+  // Build Verb Conjugation Deck
+  const verbDeck = useMemo<VerbForms[]>(() => {
+    const map = new Map<string, VerbForms>();
+    for (const m of matrices) {
+      for (const c of m.cline) {
+        for (const conj of Object.values(c.word_family.verb_conjugations ?? {})) {
+          if (!map.has(conj.base)) {
+            map.set(conj.base, conj);
+          }
+        }
+      }
+    }
+    return Array.from(map.values());
+  }, [matrices]);
+
+  const currentClineQ = clineDeck[clineIdx % Math.max(1, clineDeck.length)];
+  const currentVerbQ = verbDeck[verbIdx % Math.max(1, verbDeck.length)];
+
+  const handleCheckCline = () => {
+    if (!currentClineQ || !clineSelected) return;
+    setClineChecked(true);
+    const ok = clineSelected === currentClineQ.answer;
+    setDrillScore((s) => ({
+      correct: s.correct + (ok ? 1 : 0),
+      total: s.total + 1,
+    }));
+  };
+
+  const handleNextCline = () => {
+    setClineIdx((i) => (i + 7) % Math.max(1, clineDeck.length));
+    setClineSelected('');
+    setClineChecked(false);
+  };
+
+  const handleCheckVerb = () => {
+    if (!currentVerbQ) return;
+    setVerbChecked(true);
+    const ok =
+      v2Input.trim().toLowerCase() === currentVerbQ.past.toLowerCase() &&
+      v3Input.trim().toLowerCase() === currentVerbQ.pastParticiple.toLowerCase();
+    setDrillScore((s) => ({
+      correct: s.correct + (ok ? 1 : 0),
+      total: s.total + 1,
+    }));
+  };
+
+  const handleNextVerb = () => {
+    setVerbIdx((i) => (i + 5) % Math.max(1, verbDeck.length));
+    setV2Input('');
+    setV3Input('');
+    setVerbChecked(false);
+  };
 
   return (
     <div className="fixed inset-0 z-50 bg-[#fafaf9] dark:bg-[#0b0f17] overflow-y-auto">
@@ -137,7 +252,7 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
         ) : (
           <>
             {/* Mode Switch */}
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-3 gap-2">
               <button
                 type="button"
                 onClick={() => setMode('matrix')}
@@ -147,7 +262,7 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                     : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
                 }`}
               >
-                Lexical Matrix ({matrices.length} Seeds)
+                Matrix ({matrices.length})
               </button>
               <button
                 type="button"
@@ -158,23 +273,36 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                     : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
                 }`}
               >
-                PDF Book Corpus ({corpus.length.toLocaleString()} Words)
+                Corpus ({corpus.length.toLocaleString()})
+              </button>
+              <button
+                type="button"
+                onClick={() => setMode('drill')}
+                className={`h-10 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 ${
+                  mode === 'drill'
+                    ? 'bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950'
+                    : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                <Dumbbell className="w-3.5 h-3.5" />
+                <span>Drill Quiz</span>
               </button>
             </div>
 
-            {/* Search */}
-            <div className="relative">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
-              <input
-                type="text"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="ค้นหาคำศัพท์, รากศัพท์, คำพ้อง หรือชื่อหนังสือ..."
-                className="w-full h-10 pl-10 pr-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"
-              />
-            </div>
+            {mode !== 'drill' && (
+              <div className="relative">
+                <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
+                <input
+                  type="text"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="ค้นหาคำศัพท์, รากศัพท์, คำพ้อง หรือชื่อหนังสือ..."
+                  className="w-full h-10 pl-10 pr-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"
+                />
+              </div>
+            )}
 
-            {mode === 'matrix' ? (
+            {mode === 'matrix' && (
               <>
                 <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
                   {categories.map((cat) => (
@@ -231,7 +359,9 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                   ))}
                 </div>
               </>
-            ) : (
+            )}
+
+            {mode === 'corpus' && (
               <>
                 <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
                   {(['All', ...CEFR_LEVELS] as const).map((lvl) => (
@@ -316,6 +446,215 @@ export const LexiconExplorerModal: React.FC<LexiconExplorerModalProps> = ({
                   })}
                 </div>
               </>
+            )}
+
+            {mode === 'drill' && (
+              <div className="space-y-4">
+                <div className="flex items-center justify-between">
+                  <div className="flex gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => setDrillType('cline')}
+                      className={`px-3 py-1.5 rounded-xl text-xs font-semibold ${
+                        drillType === 'cline'
+                          ? 'bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300'
+                          : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
+                      }`}
+                    >
+                      Nuance Cline Quiz
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setDrillType('verb')}
+                      className={`px-3 py-1.5 rounded-xl text-xs font-semibold ${
+                        drillType === 'verb'
+                          ? 'bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300'
+                          : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
+                      }`}
+                    >
+                      Verb Conjugation (V1→V2/V3)
+                    </button>
+                  </div>
+                  <div className="text-xs font-semibold text-slate-500">
+                    Score: {drillScore.correct}/{drillScore.total}
+                  </div>
+                </div>
+
+                {drillType === 'cline' && currentClineQ && (
+                  <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-4">
+                    <div className="flex items-center justify-between text-xs text-slate-500">
+                      <span className="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 font-bold">
+                        {currentClineQ.level} · {currentClineQ.register}
+                      </span>
+                      <span>Seed: {currentClineQ.seedWord}</span>
+                    </div>
+
+                    <div className="space-y-2">
+                      <p className="text-base font-semibold text-slate-900 dark:text-white reading-serif leading-relaxed">
+                        {currentClineQ.blankedSentence}
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400">
+                        Hint: {currentClineQ.nuanceTh}
+                      </p>
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-2">
+                      {currentClineQ.options.map((opt) => {
+                        const isSel = clineSelected === opt;
+                        let cls =
+                          'border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800';
+                        if (clineChecked) {
+                          if (opt === currentClineQ.answer) {
+                            cls =
+                              'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200';
+                          } else if (isSel) {
+                            cls =
+                              'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200';
+                          }
+                        } else if (isSel) {
+                          cls =
+                            'border-slate-900 bg-slate-900 text-white dark:border-amber-500 dark:bg-amber-500/20 dark:text-amber-200';
+                        }
+                        return (
+                          <button
+                            key={opt}
+                            type="button"
+                            disabled={clineChecked}
+                            onClick={() => setClineSelected(opt)}
+                            className={`p-3 rounded-xl border text-sm font-medium transition-colors ${cls}`}
+                          >
+                            {opt}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {!clineChecked ? (
+                      <button
+                        type="button"
+                        disabled={!clineSelected}
+                        onClick={handleCheckCline}
+                        className="w-full h-11 rounded-xl bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 text-sm font-semibold disabled:opacity-40"
+                      >
+                        ตรวจคำตอบ
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={handleNextCline}
+                        className="w-full h-11 rounded-xl bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 text-sm font-semibold"
+                      >
+                        ข้อถัดไป
+                      </button>
+                    )}
+                  </div>
+                )}
+
+                {drillType === 'verb' && currentVerbQ && (
+                  <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-4">
+                    <div className="flex items-center justify-between">
+                      <div>
+                        <span className="text-[11px] uppercase tracking-wider text-amber-600 dark:text-amber-400 font-semibold">
+                          Verb Base (V1)
+                        </span>
+                        <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
+                          {currentVerbQ.base}
+                        </h3>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          speechService.playSingle({
+                            id: currentVerbQ.base,
+                            text: currentVerbQ.base,
+                          })
+                        }
+                        className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+                      >
+                        <Volume2 className="w-4 h-4" />
+                      </button>
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-3">
+                      <div>
+                        <label className="block text-xs text-slate-500 mb-1">
+                          V2 (Past Simple)
+                        </label>
+                        <input
+                          type="text"
+                          disabled={verbChecked}
+                          value={v2Input}
+                          onChange={(e) => setV2Input(e.target.value)}
+                          placeholder="e.g. felt"
+                          className="w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 text-sm"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-xs text-slate-500 mb-1">
+                          V3 (Past Participle)
+                        </label>
+                        <input
+                          type="text"
+                          disabled={verbChecked}
+                          value={v3Input}
+                          onChange={(e) => setV3Input(e.target.value)}
+                          placeholder="e.g. felt"
+                          className="w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 text-sm"
+                        />
+                      </div>
+                    </div>
+
+                    {verbChecked && (
+                      <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 space-y-1 text-xs">
+                        <div className="flex items-center gap-1.5 font-semibold">
+                          {v2Input.trim().toLowerCase() ===
+                            currentVerbQ.past.toLowerCase() &&
+                          v3Input.trim().toLowerCase() ===
+                            currentVerbQ.pastParticiple.toLowerCase() ? (
+                            <>
+                              <CheckCircle2 className="w-4 h-4 text-emerald-500" />
+                              <span className="text-emerald-700 dark:text-emerald-300">
+                                ถูกต้อง!
+                              </span>
+                            </>
+                          ) : (
+                            <>
+                              <XCircle className="w-4 h-4 text-rose-500" />
+                              <span className="text-rose-700 dark:text-rose-300">
+                                เฉลย: V2 = {currentVerbQ.past}, V3 ={' '}
+                                {currentVerbQ.pastParticiple}
+                              </span>
+                            </>
+                          )}
+                        </div>
+                        <div className="text-slate-500">
+                          V1-s: {currentVerbQ.thirdPerson} · V-ing:{' '}
+                          {currentVerbQ.presentParticiple}
+                        </div>
+                      </div>
+                    )}
+
+                    {!verbChecked ? (
+                      <button
+                        type="button"
+                        disabled={!v2Input.trim() || !v3Input.trim()}
+                        onClick={handleCheckVerb}
+                        className="w-full h-11 rounded-xl bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 text-sm font-semibold disabled:opacity-40"
+                      >
+                        ตรวจการผันกริยา
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={handleNextVerb}
+                        className="w-full h-11 rounded-xl bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 text-sm font-semibold"
+                      >
+                        คำถัดไป
+                      </button>
+                    )}
+                  </div>
+                )}
+              </div>
             )}
           </>
         )}

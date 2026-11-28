@@ -6,7 +6,7 @@ import {
   CheckCircle2,
   Volume2,
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { speechService } from '../services/tts';
 import type { Lesson } from '../types';
 import { ArticleReader } from './ArticleReader';

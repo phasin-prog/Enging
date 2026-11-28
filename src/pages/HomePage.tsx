@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   ArrowRight,
   BookOpen,
@@ -9,7 +9,7 @@ import {
   Sparkles,
   Target,
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { LEVEL_METADATA } from '../data/curriculumMeta';
 import type { Article, Lesson } from '../types';
 
@@ -88,7 +88,9 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   const unresolvedMistakes = mistakes.filter((m) => !m.resolved).length;
 
-  const dayName = new Date().toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase();
+  const [dayName] = useState(() =>
+    new Date().toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase()
+  );
 
   return (
     <div className="space-y-6 pb-8">

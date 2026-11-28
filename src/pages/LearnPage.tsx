@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
-import { Award, CheckCircle2, Circle, Clock } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { Award, CheckCircle2, Circle, ClipboardCheck, Clock } from 'lucide-react';
+import { LevelAssessmentModal } from '../components/LevelAssessmentModal';
+import { useApp } from '../context/useApp';
 import { CEFR_LEVELS, LEVEL_METADATA } from '../data/curriculumMeta';
 import type { CEFRLevel, Lesson, LessonStatus } from '../types';
 
@@ -35,6 +36,9 @@ export const LearnPage: React.FC<LearnPageProps> = ({ onOpenLesson }) => {
   const [selectedLevel, setSelectedLevel] = useState<CEFRLevel>(
     settings.currentLevel
   );
+  const [showAssessment, setShowAssessment] = useState(false);
+
+  const isLevelPassed = (settings.passedLevels ?? []).includes(selectedLevel);
 
   const info = LEVEL_METADATA[selectedLevel];
   const levelLessons = useMemo(
@@ -104,6 +108,42 @@ export const LearnPage: React.FC<LearnPageProps> = ({ onOpenLesson }) => {
         </div>
       </div>
 
+      {/* Level Final Assessment Card */}
+      <button
+        type="button"
+        onClick={() => setShowAssessment(true)}
+        className={`w-full text-left rounded-2xl p-4 border flex items-center justify-between gap-3 transition-colors ${
+          isLevelPassed
+            ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-800'
+            : 'bg-amber-50/70 dark:bg-amber-950/20 border-amber-200 dark:border-amber-800/60 hover:border-amber-400'
+        }`}
+      >
+        <div className="flex items-center gap-3">
+          <div
+            className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
+              isLevelPassed
+                ? 'bg-emerald-500 text-white'
+                : 'bg-amber-500 text-slate-950'
+            }`}
+          >
+            <ClipboardCheck className="w-5 h-5" />
+          </div>
+          <div>
+            <div className="text-sm font-bold text-slate-900 dark:text-white">
+              {selectedLevel} Final Assessment
+            </div>
+            <div className="text-xs text-slate-600 dark:text-slate-300">
+              {isLevelPassed
+                ? 'ผ่านเกณฑ์แล้ว (Certified ✓) — กดเพื่อทำซ้ำได้'
+                : 'แบบทดสอบวัดความเข้าใจประจำระดับ (เกณฑ์ผ่าน ≥ 80%)'}
+            </div>
+          </div>
+        </div>
+        <span className="text-xs font-semibold text-amber-700 dark:text-amber-300 shrink-0">
+          {isLevelPassed ? 'Retake' : 'Start →'}
+        </span>
+      </button>
+
       {/* Lessons List */}
       <div className="space-y-3">
         {levelLessons.map((lesson) => {
@@ -161,6 +201,13 @@ export const LearnPage: React.FC<LearnPageProps> = ({ onOpenLesson }) => {
           );
         })}
       </div>
+
+      {showAssessment && (
+        <LevelAssessmentModal
+          level={selectedLevel}
+          onClose={() => setShowAssessment(false)}
+        />
+      )}
     </div>
   );
 };

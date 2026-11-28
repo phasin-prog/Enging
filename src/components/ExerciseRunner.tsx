@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CheckCircle2, RotateCcw, XCircle } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import type { Exercise } from '../types';
 
 interface ExerciseRunnerProps {

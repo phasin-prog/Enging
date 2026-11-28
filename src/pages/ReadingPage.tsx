@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Bookmark, BookOpen, Sparkles } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
 import type { Article, CEFRLevel, TopicCategory } from '../types';
 

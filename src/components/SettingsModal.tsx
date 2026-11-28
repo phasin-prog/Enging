@@ -8,7 +8,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { speechService } from '../services/tts';
 import {
   exportBackup,
