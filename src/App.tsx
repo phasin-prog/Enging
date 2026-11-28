@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { ArticleReader } from './components/ArticleReader';
 import { LessonPlayer } from './components/LessonPlayer';
+import { LexiconExplorerModal } from './components/LexiconExplorerModal';
 import { PlacementTestModal } from './components/PlacementTestModal';
 import { SettingsModal } from './components/SettingsModal';
 import { AppProvider, useApp } from './context/AppContext';
@@ -28,6 +29,13 @@ const AppShell: React.FC = () => {
   const [activeArticle, setActiveArticle] = useState<Article | null>(null);
   const [showSettings, setShowSettings] = useState(false);
   const [showPlacement, setShowPlacement] = useState(false);
+  const [showLexicon, setShowLexicon] = useState(false);
+  const [lexiconQuery, setLexiconQuery] = useState('');
+
+  const openLexicon = (q = '') => {
+    setLexiconQuery(q);
+    setShowLexicon(true);
+  };
 
   const handleNavigateTab = (tab: TabId, subTab?: string) => {
     setActiveLesson(null);
@@ -95,6 +103,7 @@ const AppShell: React.FC = () => {
                 onOpenLesson={setActiveLesson}
                 onOpenArticle={setActiveArticle}
                 onOpenPlacement={() => setShowPlacement(true)}
+                onOpenLexicon={() => openLexicon('')}
                 onNavigateTab={handleNavigateTab}
               />
             )}
@@ -153,6 +162,12 @@ const AppShell: React.FC = () => {
       )}
       {showPlacement && (
         <PlacementTestModal onClose={() => setShowPlacement(false)} />
+      )}
+      {showLexicon && (
+        <LexiconExplorerModal
+          initialSearch={lexiconQuery}
+          onClose={() => setShowLexicon(false)}
+        />
       )}
     </div>
   );

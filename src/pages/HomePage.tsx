@@ -4,6 +4,7 @@ import {
   BookOpen,
   Compass,
   Flame,
+  Layers,
   NotebookPen,
   Sparkles,
   Target,
@@ -16,6 +17,7 @@ interface HomePageProps {
   onOpenLesson: (lesson: Lesson) => void;
   onOpenArticle: (article: Article) => void;
   onOpenPlacement: () => void;
+  onOpenLexicon: () => void;
   onNavigateTab: (tab: 'home' | 'learn' | 'reading' | 'progress', subTab?: string) => void;
 }
 
@@ -23,6 +25,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenLesson,
   onOpenArticle,
   onOpenPlacement,
+  onOpenLexicon,
   onNavigateTab,
 }) => {
   const { settings, lessons, articles, progressMap, stats, mistakes } = useApp();
@@ -253,37 +256,60 @@ export const HomePage: React.FC<HomePageProps> = ({
       </div>
 
       {/* Quick Tools */}
-      <div className="grid grid-cols-3 gap-2.5">
+      <div className="grid grid-cols-2 gap-2.5">
+        <button
+          type="button"
+          onClick={onOpenLexicon}
+          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-amber-400"
+        >
+          <Layers className="w-4 h-4 text-amber-500" />
+          <div className="text-xs font-bold text-slate-900 dark:text-white">
+            3D Lexical Matrix
+          </div>
+          <div className="text-[11px] text-slate-500 dark:text-slate-400">
+            4,300+ words · A1→C2 Cline
+          </div>
+        </button>
+
         <button
           type="button"
           onClick={onOpenPlacement}
-          className="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1.5 hover:border-slate-300"
+          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-slate-300"
         >
-          <Compass className="w-4 h-4 text-amber-500" />
-          <div className="text-xs font-semibold text-slate-800 dark:text-slate-200">
+          <Compass className="w-4 h-4 text-sky-500" />
+          <div className="text-xs font-bold text-slate-900 dark:text-white">
             Placement Test
+          </div>
+          <div className="text-[11px] text-slate-500 dark:text-slate-400">
+            Estimated CEFR Level
           </div>
         </button>
 
         <button
           type="button"
           onClick={() => onNavigateTab('progress', 'mistakes')}
-          className="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1.5 hover:border-slate-300"
+          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-slate-300"
         >
           <Target className="w-4 h-4 text-rose-500" />
-          <div className="text-xs font-semibold text-slate-800 dark:text-slate-200">
+          <div className="text-xs font-bold text-slate-900 dark:text-white">
             Mistakes ({unresolvedMistakes})
+          </div>
+          <div className="text-[11px] text-slate-500 dark:text-slate-400">
+            Review past errors
           </div>
         </button>
 
         <button
           type="button"
           onClick={() => onNavigateTab('progress', 'notebook')}
-          className="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1.5 hover:border-slate-300"
+          className="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-1 hover:border-slate-300"
         >
           <NotebookPen className="w-4 h-4 text-emerald-500" />
-          <div className="text-xs font-semibold text-slate-800 dark:text-slate-200">
+          <div className="text-xs font-bold text-slate-900 dark:text-white">
             Notebook
+          </div>
+          <div className="text-[11px] text-slate-500 dark:text-slate-400">
+            Personal sentences
           </div>
         </button>
       </div>

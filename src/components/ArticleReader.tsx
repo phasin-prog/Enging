@@ -4,6 +4,7 @@ import {
   BookOpen,
   Check,
   Languages,
+  Layers,
   Pause,
   Play,
   Repeat,
@@ -12,8 +13,10 @@ import {
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { loadLexicalMatrices } from '../services/content';
 import { speechService } from '../services/tts';
-import type { Article, VocabItem } from '../types';
+import type { Article, LexicalMatrix, VocabItem } from '../types';
+import { LexicalMatrixCard } from './LexicalMatrixCard';
 
 type PronunciationMode = 'listen' | 'read' | 'repeat' | 'shadowing' | 'independent';
 
@@ -53,7 +56,29 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
   const [repeatMode, setRepeatMode] = useState<'none' | 'one' | 'all'>('none');
   const [mode, setMode] = useState<PronunciationMode>('listen');
   const [selectedVocab, setSelectedVocab] = useState<VocabItem | null>(null);
+  const [matrices, setMatrices] = useState<LexicalMatrix[]>([]);
+  const [drilldownMatrix, setDrilldownMatrix] = useState<LexicalMatrix | null>(null);
   const [ttsError, setTtsError] = useState<string | null>(null);
+
+  useEffect(() => {
+    loadLexicalMatrices().then(setMatrices);
+  }, []);
+
+  const findMatrixForWord = (word: string): LexicalMatrix | undefined => {
+    const w = word.toLowerCase();
+    return matrices.find(
+      (m) =>
+        m.seed_word.toLowerCase() === w ||
+        m.cline.some(
+          (c) =>
+            c.word.toLowerCase() === w ||
+            c.word_family.noun.some((x) => x.toLowerCase() === w) ||
+            c.word_family.verb.some((x) => x.toLowerCase() === w) ||
+            c.word_family.adj.some((x) => x.toLowerCase() === w) ||
+            c.word_family.adv.some((x) => x.toLowerCase() === w)
+        )
+    );
+  };
   const [bookmarkSavedToast, setBookmarkSavedToast] = useState(false);
 
   const studyStartRef = useRef<number>(Date.now());
@@ -609,6 +634,50 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
                 </>
               )}
             </button>
+
+            {findMatrixForWord(selectedVocab.word) && (
+              <button
+                type="button"
+                onClick={() => {
+                  const m = findMatrixForWord(selectedVocab.word);
+                  if (m) setDrilldownMatrix(m);
+                }}
+                className="w-full h-11 rounded-xl border border-amber-400 bg-amber-50 dark:bg-amber-500/15 text-amber-900 dark:text-amber-300 font-semibold text-xs flex items-center justify-center gap-2"
+              >
+                <Layers className="w-4 h-4" />
+                <span>เปิด 3D Lexical Matrix (A1→C2 & การผันกริยา)</span>
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* 3D Lexical Matrix Drill-down Modal */}
+      {drilldownMatrix && (
+        <div
+          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs overflow-y-auto p-4"
+          onClick={() => setDrilldownMatrix(null)}
+        >
+          <div
+            className="max-w-lg mx-auto bg-[#fafaf9] dark:bg-[#0b0f17] border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-4 my-4"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+                3D Lexical Matrix Drill-Down
+              </span>
+              <button
+                type="button"
+                onClick={() => setDrilldownMatrix(null)}
+                className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+            <LexicalMatrixCard
+              matrix={drilldownMatrix}
+              initialWord={selectedVocab?.word}
+            />
           </div>
         </div>
       )}

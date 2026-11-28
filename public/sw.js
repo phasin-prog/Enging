@@ -17,6 +17,8 @@ const PRECACHE_URLS = [
   '/content/c1/articles.json',
   '/content/c2/lessons.json',
   '/content/c2/articles.json',
+  '/content/lexicon/matrices.json',
+  '/content/lexicon/corpus_vocab.json',
 ];
 
 self.addEventListener('install', (event) => {

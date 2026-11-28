@@ -1,8 +1,26 @@
 import { CEFR_LEVELS } from '../data/curriculumMeta';
-import type { Article, CEFRLevel, Lesson } from '../types';
+import type { Article, CEFRLevel, CorpusVocabEntry, Lesson, LexicalMatrix } from '../types';
 
 const lessonsCache = new Map<CEFRLevel, Lesson[]>();
 const articlesCache = new Map<CEFRLevel, Article[]>();
+let matricesCache: LexicalMatrix[] | null = null;
+let corpusCache: CorpusVocabEntry[] | null = null;
+
+export async function loadLexicalMatrices(): Promise<LexicalMatrix[]> {
+  if (matricesCache) return matricesCache;
+  const res = await fetch('/content/lexicon/matrices.json');
+  if (!res.ok) return [];
+  matricesCache = (await res.json()) as LexicalMatrix[];
+  return matricesCache;
+}
+
+export async function loadCorpusVocab(): Promise<CorpusVocabEntry[]> {
+  if (corpusCache) return corpusCache;
+  const res = await fetch('/content/lexicon/corpus_vocab.json');
+  if (!res.ok) return [];
+  corpusCache = (await res.json()) as CorpusVocabEntry[];
+  return corpusCache;
+}
 
 export async function loadLessonsByLevel(level: CEFRLevel): Promise<Lesson[]> {
   if (lessonsCache.has(level)) {

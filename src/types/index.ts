@@ -197,3 +197,56 @@ export interface BackupPayload {
   bookmarks: ReadingBookmark[];
   stats: ActivityStats;
 }
+
+export interface VerbForms {
+  base: string;
+  thirdPerson: string;
+  past: string;
+  pastParticiple: string;
+  presentParticiple: string;
+}
+
+export interface WordFamily {
+  noun: string[];
+  verb: string[];
+  adj: string[];
+  adv: string[];
+  verb_conjugations?: Record<string, VerbForms>;
+}
+
+export interface EtymologyRoot {
+  morpheme: string;
+  meaning: string;
+  cognates: string[];
+}
+
+export interface LexicalClineNode {
+  level: CEFRLevel;
+  word: string;
+  register: string;
+  nuance_th: string;
+  usage_pattern?: string;
+  context_example: string;
+  context_example_th?: string;
+  word_family: WordFamily;
+  etymology: {
+    origin: string;
+    roots: EtymologyRoot[];
+  };
+}
+
+export interface LexicalMatrix {
+  seed_word: string;
+  category: string;
+  core_concept_th: string;
+  cline: LexicalClineNode[];
+}
+
+export interface CorpusVocabEntry {
+  word: string;
+  level: CEFRLevel;
+  sourceBook: string;
+  contextSentence: string;
+  seedRef?: string;
+}
+
