@@ -1,7 +1,9 @@
-import React, { useMemo, useState } from 'react';
-import { Brain, CheckCircle2, X, XCircle } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { Brain, CheckCircle2, Shuffle, X, XCircle } from 'lucide-react';
 import { useApp } from '../context/useApp';
+import { loadLexicalMatrices } from '../services/content';
 import { isVocabDue } from '../services/srs';
+import type { LexicalMatrix } from '../types';
 
 interface WarmupQuestion {
   id: string;
@@ -17,18 +19,35 @@ interface DailyWarmupModalProps {
   onClose: () => void;
 }
 
+function shuffleArray<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
   onClose,
 }) => {
   const { lessons, mistakes, savedVocab } = useApp();
+  const [matrices, setMatrices] = useState<LexicalMatrix[]>([]);
+  const [deck, setDeck] = useState<WarmupQuestion[]>([]);
+  const [index, setIndex] = useState(0);
+  const [selected, setSelected] = useState('');
+  const [checked, setChecked] = useState(false);
+  const [score, setScore] = useState(0);
+  const [done, setDone] = useState(false);
 
-  const deck = useMemo<WarmupQuestion[]>(() => {
-    const items: WarmupQuestion[] = [];
+  const buildRandomDeck = (matrixList: LexicalMatrix[]): WarmupQuestion[] => {
+    const candidates: WarmupQuestion[] = [];
 
-    // 1. Pull up to 2 unresolved mistakes (Hypercorrection priority)
-    const unresolved = [...mistakes]
-      .filter((m) => !m.resolved)
-      .sort((a, b) => (a.confidence === 'confident' ? -1 : b.confidence === 'confident' ? 1 : 0));
+    // 1. Unresolved mistakes (shuffled, prioritizing High-Confidence Errors)
+    const unresolved = shuffleArray(mistakes.filter((m) => !m.resolved)).sort(
+      (a, b) =>
+        a.confidence === 'confident' ? -1 : b.confidence === 'confident' ? 1 : 0
+    );
 
     for (const m of unresolved.slice(0, 2)) {
       const distractors = lessons
@@ -36,30 +55,30 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
         .find((ex) => ex.id === m.exerciseId)?.options;
 
       if (distractors && distractors.length >= 2) {
-        items.push({
+        candidates.push({
           id: `wm-m-${m.id}`,
           sourceLabel:
             m.confidence === 'confident'
-              ? 'High-Confidence Error Review'
+              ? 'High-Confidence Error'
               : 'Mistake Review',
           prompt: m.prompt,
-          options: distractors,
+          options: shuffleArray(distractors),
           answer: m.correctAnswer,
           explanationTh: m.explanationTh,
         });
       }
     }
 
-    // 2. Pull up to 2 due SRS vocab items
-    const due = savedVocab.filter((v) => isVocabDue(v)).slice(0, 2);
-    for (const v of due) {
-      const otherMeanings = savedVocab
-        .filter((x) => x.id !== v.id)
-        .slice(0, 3)
-        .map((x) => x.meaningTh);
+    // 2. Due / saved SRS vocab (shuffled)
+    const duePool = shuffleArray(savedVocab.filter((v) => isVocabDue(v)));
+    const vocabPool = duePool.length > 0 ? duePool : shuffleArray(savedVocab);
+    for (const v of vocabPool.slice(0, 2)) {
+      const otherMeanings = shuffleArray(
+        savedVocab.filter((x) => x.id !== v.id).map((x) => x.meaningTh)
+      ).slice(0, 3);
       const fallback = ['ความกลัว', 'ความสับสน', 'ความเร่งรีบ'];
-      const opts = [v.meaningTh, ...otherMeanings, ...fallback].slice(0, 4);
-      items.push({
+      const opts = shuffleArray([v.meaningTh, ...otherMeanings, ...fallback].slice(0, 4));
+      candidates.push({
         id: `wm-v-${v.id}`,
         sourceLabel: `SRS Vocab (${v.level})`,
         prompt: `What is the meaning of "${v.word}"?`,
@@ -70,36 +89,80 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
       });
     }
 
-    // 3. Fill remaining up to 5 with interleaved lesson questions
-    const pool = lessons.flatMap((l) =>
-      [...l.comprehension, ...l.practice]
-        .filter((ex) => ex.options && ex.options.length >= 2)
-        .map((ex) => ({
-          id: `wm-l-${ex.id}`,
-          sourceLabel: `${l.level} · Lesson ${l.number}`,
-          prompt: ex.prompt,
-          promptTh: ex.promptTh,
-          options: ex.options!,
-          answer: ex.answer,
-          explanationTh: ex.explanationTh,
-        }))
-    );
-
-    for (const q of pool) {
-      if (items.length >= 5) break;
-      if (!items.some((x) => x.prompt === q.prompt)) {
-        items.push(q);
+    // 3. Random Lexical Matrix Nuance Cline questions
+    const matrixQuestions: WarmupQuestion[] = [];
+    for (const m of matrixList) {
+      for (const c of m.cline) {
+        const regex = new RegExp(`\\b${c.word}\\b`, 'i');
+        if (regex.test(c.context_example)) {
+          const opts = m.cline.map((x) => x.word).slice(0, 4);
+          if (!opts.includes(c.word)) opts[0] = c.word;
+          matrixQuestions.push({
+            id: `wm-lex-${m.seed_word}-${c.word}`,
+            sourceLabel: `Lexical Cline (${c.level})`,
+            prompt: c.context_example.replace(regex, '_____'),
+            promptTh: `Hint: ${c.nuance_th}`,
+            options: shuffleArray(opts),
+            answer: c.word,
+            explanationTh: `${c.word} (${c.register}): ${c.nuance_th}`,
+          });
+        }
       }
     }
 
-    return items.slice(0, 5);
-  }, [lessons, mistakes, savedVocab]);
+    // 4. All lesson MCQs across A1–C2 (shuffled)
+    const lessonPool = shuffleArray(
+      lessons.flatMap((l) =>
+        [...l.comprehension, ...l.practice]
+          .filter((ex) => ex.options && ex.options.length >= 2 && ex.type !== 'sentence_order')
+          .map((ex) => ({
+            id: `wm-l-${ex.id}`,
+            sourceLabel: `${l.level} · Lesson ${l.number}`,
+            prompt: ex.prompt,
+            promptTh: ex.promptTh,
+            options: shuffleArray(ex.options!),
+            answer: ex.answer,
+            explanationTh: ex.explanationTh,
+          }))
+      )
+    );
 
-  const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState('');
-  const [checked, setChecked] = useState(false);
-  const [score, setScore] = useState(0);
-  const [done, setDone] = useState(false);
+    const mixedExtras = shuffleArray([
+      ...shuffleArray(matrixQuestions).slice(0, 6),
+      ...lessonPool.slice(0, 12),
+    ]);
+
+    for (const q of mixedExtras) {
+      if (candidates.length >= 5) break;
+      if (!candidates.some((x) => x.prompt === q.prompt)) {
+        candidates.push(q);
+      }
+    }
+
+    return shuffleArray(candidates.slice(0, 5));
+  };
+
+  useEffect(() => {
+    let active = true;
+    loadLexicalMatrices().then((m) => {
+      if (!active) return;
+      setMatrices(m);
+      setDeck(buildRandomDeck(m));
+    });
+    return () => {
+      active = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const handleReshuffle = () => {
+    setDeck(buildRandomDeck(matrices));
+    setIndex(0);
+    setSelected('');
+    setChecked(false);
+    setScore(0);
+    setDone(false);
+  };
 
   const current = deck[index];
 
@@ -132,7 +195,7 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
                 Interleaved Daily Brain Warm-up
               </h2>
               <p className="text-xs text-stone-500 dark:text-stone-400">
-                ทบทวนแบบสลับหัวข้อ 5 ข้อเพื่อกระตุ้น Retrieval Practice
+                สุ่มสลับหัวข้อ 5 ข้อจากคลังทั้งหมด (A1–C2, Matrix, SRS, Mistakes)
               </p>
             </div>
           </div>
@@ -147,7 +210,7 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
 
         {deck.length === 0 ? (
           <div className="py-8 text-center text-sm text-stone-500">
-            ยังไม่มีโจทย์สำหรับ Warm-up ในขณะนี้
+            กำลังสุ่มโจทย์ Warm-up...
           </div>
         ) : !done && current ? (
           <div className="space-y-4">
@@ -254,13 +317,23 @@ export const DailyWarmupModal: React.FC<DailyWarmupModalProps> = ({
             <p className="text-sm text-stone-600 dark:text-stone-300">
               สมองของคุณพร้อมรับเนื้อหาใหม่แล้ว — Retrieval Practice ช่วยเสริมความจำระยะยาว!
             </p>
-            <button
-              type="button"
-              onClick={onClose}
-              className="w-full h-11 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 font-semibold text-sm"
-            >
-              เสร็จสิ้น
-            </button>
+            <div className="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={handleReshuffle}
+                className="h-11 rounded-xl border border-[#E4DDD0] dark:border-[#2B303C] font-semibold text-sm flex items-center justify-center gap-1.5 text-stone-800 dark:text-stone-200"
+              >
+                <Shuffle className="w-4 h-4" />
+                <span>สุ่มชุดใหม่</span>
+              </button>
+              <button
+                type="button"
+                onClick={onClose}
+                className="h-11 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 font-semibold text-sm"
+              >
+                เสร็จสิ้น
+              </button>
+            </div>
           </div>
         )}
       </div>

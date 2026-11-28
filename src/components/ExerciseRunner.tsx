@@ -30,6 +30,12 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
   const [index, setIndex] = useState(0);
   const [selectedOption, setSelectedOption] = useState<string>('');
   const [orderedTokens, setOrderedTokens] = useState<string[]>([]);
+  const [dragPayload, setDragPayload] = useState<{
+    from: 'bank' | 'slot';
+    token: string;
+    index?: number;
+  } | null>(null);
+  const [dragOverSlot, setDragOverSlot] = useState(false);
   const [textInput, setTextInput] = useState('');
   const [checked, setChecked] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
@@ -203,21 +209,66 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
 
       {current.type === 'sentence_order' && (
         <div className="space-y-3">
-          <div className="min-h-14 p-3 rounded-xl border-2 border-dashed border-slate-200 dark:border-slate-700 flex flex-wrap gap-2 items-center">
+          <div
+            onDragOver={(e) => {
+              e.preventDefault();
+              setDragOverSlot(true);
+            }}
+            onDragLeave={() => setDragOverSlot(false)}
+            onDrop={(e) => {
+              e.preventDefault();
+              setDragOverSlot(false);
+              if (checked || !dragPayload) return;
+              if (dragPayload.from === 'bank') {
+                setOrderedTokens((prev) => [...prev, dragPayload.token]);
+              }
+              setDragPayload(null);
+            }}
+            className={`min-h-16 p-3 rounded-xl border-2 border-dashed flex flex-wrap gap-2 items-center transition-colors ${
+              dragOverSlot
+                ? 'border-amber-500 bg-amber-50/70 dark:bg-amber-500/10'
+                : 'border-[#E4DDD0] dark:border-[#2B303C]'
+            }`}
+          >
             {orderedTokens.length === 0 ? (
-              <span className="text-xs text-slate-400">
-                แตะคำด้านล่างเพื่อเรียงเป็นประโยค
+              <span className="text-xs text-stone-400">
+                ลากคำด้านล่างมาวางในช่องนี้ (หรือแตะเพื่อเรียงประโยค)
               </span>
             ) : (
               orderedTokens.map((tok, i) => (
                 <button
                   key={`${tok}-${i}`}
                   type="button"
+                  draggable={!checked}
                   disabled={checked}
+                  onDragStart={() =>
+                    setDragPayload({ from: 'slot', token: tok, index: i })
+                  }
+                  onDragOver={(e) => e.preventDefault()}
+                  onDrop={(e) => {
+                    e.stopPropagation();
+                    e.preventDefault();
+                    if (checked || !dragPayload) return;
+                    if (dragPayload.from === 'slot' && dragPayload.index !== undefined) {
+                      setOrderedTokens((prev) => {
+                        const copy = [...prev];
+                        const [moved] = copy.splice(dragPayload.index!, 1);
+                        copy.splice(i, 0, moved);
+                        return copy;
+                      });
+                    } else if (dragPayload.from === 'bank') {
+                      setOrderedTokens((prev) => {
+                        const copy = [...prev];
+                        copy.splice(i, 0, dragPayload.token);
+                        return copy;
+                      });
+                    }
+                    setDragPayload(null);
+                  }}
                   onClick={() =>
                     setOrderedTokens((prev) => prev.filter((_, idx) => idx !== i))
                   }
-                  className="px-3 py-1.5 rounded-lg bg-slate-900 text-white dark:bg-amber-500 dark:text-slate-950 text-sm font-medium"
+                  className="px-3 py-1.5 rounded-lg bg-stone-900 text-white dark:bg-amber-500 dark:text-amber-950 text-sm font-medium cursor-grab active:cursor-grabbing"
                 >
                   {tok}
                 </button>
@@ -225,14 +276,31 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
             )}
           </div>
 
-          <div className="flex flex-wrap gap-2 items-center">
+          <div
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={(e) => {
+              e.preventDefault();
+              if (checked || !dragPayload) return;
+              if (dragPayload.from === 'slot' && dragPayload.index !== undefined) {
+                setOrderedTokens((prev) =>
+                  prev.filter((_, idx) => idx !== dragPayload.index)
+                );
+              }
+              setDragPayload(null);
+            }}
+            className="flex flex-wrap gap-2 items-center min-h-10"
+          >
             {remainingOrderTokens.map((tok, i) => (
               <button
                 key={`${tok}-rem-${i}`}
                 type="button"
+                draggable={!checked}
                 disabled={checked}
+                onDragStart={() =>
+                  setDragPayload({ from: 'bank', token: tok })
+                }
                 onClick={() => setOrderedTokens((prev) => [...prev, tok])}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-medium text-slate-800 dark:text-slate-200"
+                className="px-3 py-1.5 rounded-lg border border-[#E4DDD0] dark:border-[#2B303C] bg-[#FAF8F4] dark:bg-[#222630] text-sm font-medium text-stone-800 dark:text-stone-200 cursor-grab active:cursor-grabbing hover:border-amber-500"
               >
                 {tok}
               </button>
@@ -241,7 +309,7 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
               <button
                 type="button"
                 onClick={() => setOrderedTokens([])}
-                className="p-2 text-slate-400 hover:text-slate-700"
+                className="p-2 text-stone-400 hover:text-stone-700"
                 title="Reset"
               >
                 <RotateCcw className="w-4 h-4" />
