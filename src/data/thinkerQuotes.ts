@@ -1,0 +1,173 @@
+import type { CEFRLevel } from '../types';
+
+export interface ThinkerQuote {
+  id: string;
+  author: string;
+  work: string;
+  level: CEFRLevel;
+  quoteEn: string;
+  quoteTh: string;
+}
+
+export const THINKER_QUOTES: ThinkerQuote[] = [
+  {
+    id: 'q-01',
+    author: 'Marcus Aurelius',
+    work: 'Meditations',
+    level: 'B1',
+    quoteEn: 'You have power over your mind—not outside events. Realize this, and you will find strength.',
+    quoteTh: 'คุณมีอำนาจเหนือจิตใจตนเอง ไม่ใช่เหนือเหตุการณ์ภายนอก จงตระหนักถึงสิ่งนี้ แล้วคุณจะพบความเข้มแข็ง',
+  },
+  {
+    id: 'q-02',
+    author: 'Marcus Aurelius',
+    work: 'Meditations',
+    level: 'B1',
+    quoteEn: 'The happiness of your life depends upon the quality of your thoughts.',
+    quoteTh: 'ความสุขในชีวิตของคุณขึ้นอยู่กับคุณภาพของความคิดที่คุณหล่อเลี้ยงไว้',
+  },
+  {
+    id: 'q-03',
+    author: 'Seneca',
+    work: 'On the Shortness of Life',
+    level: 'B2',
+    quoteEn: 'It is not that we have a short time to live, but that we waste a great deal of it.',
+    quoteTh: 'ไม่ใช่ว่าเรามีเวลาใช้ชีวิตน้อยเกินไป แต่เป็นเพราะเราใช้เวลาส่วนใหญ่อย่างสูญเปล่า',
+  },
+  {
+    id: 'q-04',
+    author: 'Seneca',
+    work: 'Letters from a Stoic',
+    level: 'B2',
+    quoteEn: 'We suffer more often in imagination than in reality.',
+    quoteTh: 'เรามักทนทุกข์ในจินตนาการบ่อยครั้งกว่าในความเป็นจริง',
+  },
+  {
+    id: 'q-05',
+    author: 'Shunryu Suzuki',
+    work: "Zen Mind, Beginner's Mind",
+    level: 'A2',
+    quoteEn: "In the beginner's mind there are many possibilities, but in the expert's there are few.",
+    quoteTh: 'ในจิตของผู้เริ่มต้นมีความเป็นไปได้มากมาย แต่ในจิตของผู้เชี่ยวชาญกลับมีอยู่น้อยนิด',
+  },
+  {
+    id: 'q-06',
+    author: 'Laozi',
+    work: 'Tao Te Ching',
+    level: 'A2',
+    quoteEn: 'Knowing others is intelligence; knowing yourself is true wisdom.',
+    quoteTh: 'การรู้จักผู้อื่นคือความฉลาด การรู้จักตนเองคือปัญญาที่แท้จริง',
+  },
+  {
+    id: 'q-07',
+    author: 'Viktor E. Frankl',
+    work: "Man's Search for Meaning",
+    level: 'B2',
+    quoteEn: 'Between stimulus and response there is a space. In that space lies our freedom.',
+    quoteTh: 'ระหว่างสิ่งเร้าและการตอบสนองมีพื้นที่ว่างซ่อนอยู่ ในพื้นที่นั้นเองคืออิสรภาพของเรา',
+  },
+  {
+    id: 'q-08',
+    author: 'Carl G. Jung',
+    work: 'Psychological Types',
+    level: 'B2',
+    quoteEn: 'Until you make the unconscious conscious, it will direct your life and you will call it fate.',
+    quoteTh: 'ตราบใดที่คุณยังไม่นำจิตไร้สำนึกขึ้นมาสู่ความตระหนักรู้ มันจะบงการชีวิตคุณและคุณจะเรียกมันว่าโชคชะตา',
+  },
+  {
+    id: 'q-09',
+    author: 'Alfred Adler',
+    work: 'Individual Psychology',
+    level: 'B1',
+    quoteEn: 'Meanings are not determined by situations, but we determine ourselves by the meanings we give to situations.',
+    quoteTh: 'ความหมายไม่ได้ถูกกำหนดโดยสถานการณ์ แต่เรากำหนดตนเองผ่านความหมายที่เรามอบให้สถานการณ์นั้น',
+  },
+  {
+    id: 'q-10',
+    author: 'Albert Camus',
+    work: 'The Myth of Sisyphus',
+    level: 'C1',
+    quoteEn: 'In the midst of winter, I found there was, within me, an invincible summer.',
+    quoteTh: 'ท่ามกลางฤดูหนาวอันเหน็บหนาว ฉันค้นพบว่าภายในตัวฉันมีฤดูร้อนที่ไม่อาจพ่ายแพ้ซ่อนอยู่',
+  },
+  {
+    id: 'q-11',
+    author: 'Friedrich Nietzsche',
+    work: 'Beyond Good and Evil',
+    level: 'B2',
+    quoteEn: 'He who has a why to live for can bear almost any how.',
+    quoteTh: 'ผู้ที่มีเหตุผลว่า "เพื่ออะไร" ในการมีชีวิตอยู่ ย่อมสามารถอดทนต่อ "อย่างไร" ได้เกือบทุกรูปแบบ',
+  },
+  {
+    id: 'q-12',
+    author: 'Aristotle',
+    work: 'Metaphysics',
+    level: 'B2',
+    quoteEn: 'We are what we repeatedly do. Excellence, then, is not an act, but a habit.',
+    quoteTh: 'เราคือสิ่งที่เราทำซ้ำๆ เป็นประจำ ความเป็นเลิศจึงไม่ใช่การกระทำชั่วคราว แต่คือนิสัย',
+  },
+  {
+    id: 'q-13',
+    author: 'Baruch Spinoza',
+    work: 'Ethics',
+    level: 'C1',
+    quoteEn: 'Peace is not the absence of war; it is a virtue, a state of mind, a disposition for benevolence.',
+    quoteTh: 'สันติภาพไม่ใช่เพียงการไร้สงคราม แต่คือคุณธรรม สภาวะจิต และความโน้มเอียงสู่ความปรารถนาดี',
+  },
+  {
+    id: 'q-14',
+    author: 'Immanuel Kant',
+    work: 'Critique of Pure Reason',
+    level: 'C1',
+    quoteEn: 'Thoughts without content are empty; intuitions without concepts are blind.',
+    quoteTh: 'ความคิดที่ไร้เนื้อหาสาระย่อมว่างเปล่า และการรับรู้ที่ไร้มโนทัศน์ย่อมมืดบอด',
+  },
+  {
+    id: 'q-15',
+    author: 'Fyodor Dostoevsky',
+    work: 'Crime and Punishment',
+    level: 'B2',
+    quoteEn: 'Pain and suffering are always inevitable for a large intelligence and a deep heart.',
+    quoteTh: 'ความเจ็บปวดและความทุกข์เป็นสิ่งที่ไม่อาจหลีกเลี่ยงได้สำหรับสติปัญญาอันกว้างไกลและหัวใจที่ลึกซึ้ง',
+  },
+  {
+    id: 'q-16',
+    author: 'Kelly McGonigal',
+    work: 'The Willpower Instinct',
+    level: 'A2',
+    quoteEn: 'Self-compassion, not self-criticism, is the true foundation of lasting self-control.',
+    quoteTh: 'ความเมตตาต่อตนเอง ไม่ใช่การตำหนิตัวเอง คือรากฐานที่แท้จริงของการควบคุมตนเองอย่างยั่งยืน',
+  },
+  {
+    id: 'q-17',
+    author: 'Daniel H. Pink',
+    work: 'Drive',
+    level: 'B1',
+    quoteEn: 'Control leads to compliance; autonomy leads to genuine engagement.',
+    quoteTh: 'การควบคุมนำไปสู่การทำตามคำสั่ง แต่อิสรภาพในการกำหนดตนเองนำไปสู่ความมุ่งมั่นอย่างแท้จริง',
+  },
+  {
+    id: 'q-18',
+    author: 'Byung-Chul Han',
+    work: 'The Burnout Society',
+    level: 'C1',
+    quoteEn: 'Deep attention requires the capacity to dwell quietly in contemplation without constant stimulation.',
+    quoteTh: 'สมาธิอันลึกซึ้งต้องอาศัยความสามารถในการอยู่กับความใคร่ครวญอย่างสงบโดยไม่ต้องถูกกระตุ้นตลอดเวลา',
+  },
+  {
+    id: 'q-19',
+    author: 'Plato',
+    work: 'The Republic',
+    level: 'B2',
+    quoteEn: 'The direction in which education starts a person will determine their future life.',
+    quoteTh: 'ทิศทางที่การศึกษาเริ่มต้นหล่อหลอมคนผู้หนึ่งจะเป็นตัวกำหนดเส้นทางชีวิตในอนาคตของเขา',
+  },
+  {
+    id: 'q-20',
+    author: 'Marcus Aurelius',
+    work: 'Meditations',
+    level: 'A2',
+    quoteEn: 'Waste no more time arguing about what a good person should be. Be one.',
+    quoteTh: 'จงอย่าเสียเวลาถกเถียงอีกต่อไปว่าคนดีควรเป็นเช่นไร จงลงมือเป็นคนเช่นนั้นเลย',
+  },
+];

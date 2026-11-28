@@ -2,13 +2,19 @@ import React, { useMemo, useState } from 'react';
 import {
   BookOpen,
   Bookmark,
+  Check,
   Languages,
+  NotebookPen,
+  Quote,
   Search,
+  Shuffle,
   Sparkles,
   Volume2,
 } from 'lucide-react';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
+import { THINKER_QUOTES } from '../data/thinkerQuotes';
 import { useApp } from '../context/useApp';
+import { speechService } from '../services/tts';
 import type { Article, CEFRLevel, TopicCategory } from '../types';
 
 const TOPICS: ('All' | TopicCategory)[] = [
@@ -34,11 +40,17 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
   onOpenArticle,
   onOpenIpaLab,
 }) => {
-  const { articles, bookmarks } = useApp();
+  const { articles, bookmarks, upsertNotebook } = useApp();
   const [levelFilter, setLevelFilter] = useState<'All' | CEFRLevel>('All');
   const [topicFilter, setTopicFilter] = useState<'All' | TopicCategory>('All');
   const [query, setQuery] = useState('');
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [quoteIdx, setQuoteIdx] = useState(() =>
+    Math.floor(Math.random() * THINKER_QUOTES.length)
+  );
+  const [quoteSaved, setQuoteSaved] = useState(false);
+
+  const currentQuote = THINKER_QUOTES[quoteIdx % THINKER_QUOTES.length];
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -67,14 +79,96 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
             คลังบทความ {articles.length.toLocaleString()} เรื่อง · แตะคำศัพท์ได้ทุกคำ · Karaoke Audio
           </p>
         </div>
-        <button
-          type="button"
-          onClick={onOpenIpaLab}
-          className="h-10 px-3.5 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-amber-800 dark:text-amber-400 flex items-center gap-1.5 shrink-0 hover:border-amber-500 transition-colors"
-        >
-          <Languages className="w-4 h-4" />
-          <span>IPA 44</span>
-        </button>
+        <div className="flex items-center gap-1.5 shrink-0">
+          <button
+            type="button"
+            onClick={() => {
+              const pool = filtered.length > 0 ? filtered : articles;
+              if (pool.length > 0) {
+                const pick = pool[Math.floor(Math.random() * pool.length)];
+                onOpenArticle(pick);
+              }
+            }}
+            className="h-10 px-3 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 text-xs font-semibold flex items-center gap-1.5"
+            title="สุ่มบทความ"
+          >
+            <Shuffle className="w-3.5 h-3.5" />
+            <span>สุ่มบทความ</span>
+          </button>
+          <button
+            type="button"
+            onClick={onOpenIpaLab}
+            className="h-10 px-3 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-amber-800 dark:text-amber-400 flex items-center gap-1.5 hover:border-amber-500 transition-colors"
+          >
+            <Languages className="w-4 h-4" />
+            <span>IPA 44</span>
+          </button>
+        </div>
+      </div>
+
+      {/* Thinker's Core Quote Card */}
+      <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-4 sm:p-5 space-y-3">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2 text-xs font-semibold text-amber-800 dark:text-amber-400">
+            <Quote className="w-4 h-4" />
+            <span>
+              {currentQuote.author} · {currentQuote.work} ({currentQuote.level})
+            </span>
+          </div>
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              onClick={() =>
+                speechService.playSingle({
+                  id: currentQuote.id,
+                  text: currentQuote.quoteEn,
+                })
+              }
+              className="p-1.5 rounded-lg text-stone-500 hover:bg-[#EFEAE0] dark:hover:bg-[#222630]"
+              aria-label="Listen to quote"
+            >
+              <Volume2 className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={async () => {
+                await upsertNotebook({
+                  title: `Quote: ${currentQuote.author}`,
+                  sentenceEn: currentQuote.quoteEn,
+                  translationTh: currentQuote.quoteTh,
+                  note: `${currentQuote.work} (${currentQuote.level})`,
+                  level: currentQuote.level,
+                });
+                setQuoteSaved(true);
+              }}
+              className="p-1.5 rounded-lg text-stone-500 hover:bg-[#EFEAE0] dark:hover:bg-[#222630]"
+              aria-label="Save quote to notebook"
+            >
+              {quoteSaved ? (
+                <Check className="w-4 h-4 text-emerald-600" />
+              ) : (
+                <NotebookPen className="w-4 h-4" />
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setQuoteIdx((i) => (i + 1) % THINKER_QUOTES.length);
+                setQuoteSaved(false);
+              }}
+              className="px-2.5 py-1 rounded-lg bg-[#EFEAE0] dark:bg-[#222630] text-[11px] font-semibold text-stone-700 dark:text-stone-200 flex items-center gap-1"
+            >
+              <Shuffle className="w-3 h-3" />
+              <span>ถัดไป</span>
+            </button>
+          </div>
+        </div>
+        <p className="text-base font-semibold text-stone-900 dark:text-stone-100 reading-serif leading-relaxed">
+          "{currentQuote.quoteEn}"
+        </p>
+        <p className="type-body-th text-xs text-stone-600 dark:text-stone-400">
+          {currentQuote.quoteTh}
+        </p>
       </div>
 
       {/* Search */}

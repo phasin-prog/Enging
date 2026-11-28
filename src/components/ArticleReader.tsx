@@ -3,15 +3,19 @@ import {
   Bookmark,
   BookOpen,
   Check,
+  ChevronLeft,
+  ChevronRight,
   Eye,
   EyeOff,
   Focus,
+  Home,
   Languages,
   Layers,
   NotebookPen,
   Pause,
   Play,
   Repeat,
+  Shuffle,
   Square,
   Volume2,
   X,
@@ -36,12 +40,20 @@ interface ArticleReaderProps {
   article: Article;
   compact?: boolean;
   onClose?: () => void;
+  onGoHome?: () => void;
+  onPrevArticle?: () => void;
+  onNextArticle?: () => void;
+  onRandomArticle?: () => void;
 }
 
 export const ArticleReader: React.FC<ArticleReaderProps> = ({
   article,
   compact = false,
   onClose,
+  onGoHome,
+  onPrevArticle,
+  onNextArticle,
+  onRandomArticle,
 }) => {
   const {
     settings,
@@ -391,33 +403,88 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
     <div className="space-y-4">
       {/* Header */}
       {!compact && (
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
-              <span className="px-2 py-0.5 rounded bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold">
-                {article.level}
-              </span>
-              <span>{article.topic}</span>
-              <span>·</span>
-              <span>{article.readingTimeMin} min read</span>
+        <div className="space-y-3">
+          {(onGoHome || onPrevArticle || onRandomArticle || onNextArticle) && (
+            <div className="flex items-center justify-between gap-2 pb-1">
+              <div className="flex items-center gap-1.5">
+                {onGoHome && (
+                  <button
+                    type="button"
+                    onClick={onGoHome}
+                    className="h-9 px-3 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-stone-700 dark:text-stone-200 flex items-center gap-1.5 hover:border-amber-500"
+                  >
+                    <Home className="w-3.5 h-3.5" />
+                    <span>Home</span>
+                  </button>
+                )}
+                {onPrevArticle && (
+                  <button
+                    type="button"
+                    onClick={onPrevArticle}
+                    className="h-9 px-2.5 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-stone-700 dark:text-stone-200 flex items-center gap-1 hover:border-amber-500"
+                    title="บทความก่อนหน้า"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                    <span>ก่อนหน้า</span>
+                  </button>
+                )}
+              </div>
+
+              <div className="flex items-center gap-1.5">
+                {onRandomArticle && (
+                  <button
+                    type="button"
+                    onClick={onRandomArticle}
+                    className="h-9 px-3 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 text-xs font-semibold flex items-center gap-1.5"
+                    title="สุ่มบทความใหม่"
+                  >
+                    <Shuffle className="w-3.5 h-3.5" />
+                    <span>สุ่มใหม่</span>
+                  </button>
+                )}
+                {onNextArticle && (
+                  <button
+                    type="button"
+                    onClick={onNextArticle}
+                    className="h-9 px-2.5 rounded-xl bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] text-xs font-semibold text-stone-700 dark:text-stone-200 flex items-center gap-1 hover:border-amber-500"
+                    title="บทความถัดไป"
+                  >
+                    <span>ถัดไป</span>
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                )}
+              </div>
             </div>
-            <h2 className="mt-1.5 text-2xl font-bold tracking-tight text-slate-900 dark:text-white reading-serif">
-              {article.title}
-            </h2>
-            <p className="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-              {article.titleTh}
-            </p>
-          </div>
-          {onClose && (
-            <button
-              type="button"
-              onClick={onClose}
-              className="p-2 rounded-full hover:bg-slate-200/70 dark:hover:bg-slate-800 text-slate-500"
-              aria-label="Close reader"
-            >
-              <X className="w-5 h-5" />
-            </button>
           )}
+
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <div className="flex items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+                <span className="px-2 py-0.5 rounded bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold">
+                  {article.level}
+                </span>
+                <span>{article.topic}</span>
+                <span>·</span>
+                <span>{article.readingTimeMin} min read</span>
+              </div>
+              <h2 className="mt-1.5 text-2xl font-bold tracking-tight text-slate-900 dark:text-white reading-serif">
+                {article.title}
+              </h2>
+              <p className="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+                {article.titleTh}
+              </p>
+            </div>
+            {onClose && (
+              <button
+                type="button"
+                onClick={onClose}
+                className="p-2 rounded-full hover:bg-slate-200/70 dark:hover:bg-slate-800 text-slate-500"
+                aria-label="Close reader"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            )}
+          </div>
         </div>
       )}
 

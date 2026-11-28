@@ -25,7 +25,7 @@ import type { Article, Lesson } from './types';
 type TabId = 'home' | 'learn' | 'reading' | 'progress';
 
 const AppShell: React.FC = () => {
-  const { loading } = useApp();
+  const { loading, articles } = useApp();
   const [activeTab, setActiveTab] = useState<TabId>('home');
   const [progressSubTab, setProgressSubTab] =
     useState<ProgressSubTab>('overview');
@@ -154,6 +154,28 @@ const AppShell: React.FC = () => {
           <ArticleReader
             article={activeArticle}
             onClose={() => setActiveArticle(null)}
+            onGoHome={() => handleNavigateTab('home')}
+            onPrevArticle={() => {
+              const idx = articles.findIndex((a) => a.id === activeArticle.id);
+              if (idx >= 0 && articles.length > 0) {
+                const prevIdx = (idx - 1 + articles.length) % articles.length;
+                setActiveArticle(articles[prevIdx]);
+              }
+            }}
+            onNextArticle={() => {
+              const idx = articles.findIndex((a) => a.id === activeArticle.id);
+              if (idx >= 0 && articles.length > 0) {
+                const nextIdx = (idx + 1) % articles.length;
+                setActiveArticle(articles[nextIdx]);
+              }
+            }}
+            onRandomArticle={() => {
+              if (articles.length > 1) {
+                const others = articles.filter((a) => a.id !== activeArticle.id);
+                const pick = others[Math.floor(Math.random() * others.length)];
+                setActiveArticle(pick);
+              }
+            }}
           />
         ) : (
           <>
