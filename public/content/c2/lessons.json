@@ -124,5 +124,754 @@
       }
     ],
     "reviewSummaryTh": "จบหลักสูตร A1–C2 แล้ว! คุณได้เดินทางจากประโยคพื้นฐาน A1 สู่การอ่านงานปรัชญาและวรรณกรรมระดับสูงของ Spinoza, Aristotle, Jung และ Deleuze"
+  },
+  {
+    "id": "c2-003",
+    "level": "C2",
+    "number": 3,
+    "title": "Antithesis & Metaphorical Precision in Philosophical Prose",
+    "titleTh": "ปฏิปักษ์โวหารและอุปมาอันแม่นยำในร้อยแก้วปรัชญา (จาก Critique of Pure Reason)",
+    "subtitle": "Decode extended legal, architectural, and physiological metaphors paired with philosophical antithesis.",
+    "durationMin": 25,
+    "category": "Literature",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "อุปมาเชิงระบบ (Extended Metaphor) และปฏิปักษ์โวหาร (Antithesis) ในปรัชญา",
+      "explanationTh": "ในงานเขียนระดับ C2 และ IELTS Band 9 ผู้เขียนไม่ได้ใช้อุปมาเพื่อความสวยงามลอยๆ แต่ใช้อุปมาแบบขยายความต่อเนื่อง (extended metaphor) เพื่อจำลองโครงสร้างความคิด เช่น อุปมาเชิงสถาปัตยกรรม (edifices), สรีรวิทยา (physiology) และศาลตุลาการ (tribunal) คู่กับ Antithesis เพื่อชี้ความขัดแย้งอย่างคมคาย",
+      "keyPoints": [
+        "Extended Metaphor: คุมภาพเปรียบเทียบในกลุ่มคำเดียวกันให้สอดคล้องกันทั้งย่อหน้า (เช่น constitution -> antiquated & rotten -> tribunal)",
+        "Antithesis: วางมโนทัศน์ขั้วตรงข้ามเคียงกันด้วยโครงสร้างขนาน (vain to profess indifference vs. cannot be indifferent to humanity)",
+        "Lexical Precision: เลือกคำที่บรรจุน้ำเสียงเชิงวิพากษ์ไว้ในตัว เช่น antiquated (คร่ำครึ), obnoxious to (ตกเป็นเป้าของ), edifice (สิ่งก่อสร้าง/ระบบคิด)"
+      ],
+      "patterns": [
+        {
+          "pattern": "It is vain to profess [X], the object of which cannot be [X] to [Y].",
+          "meaningTh": "เป็นการไร้ประโยชน์ที่จะแสร้งแสดงท่าที X ต่อสิ่งที่ไม่อาจเป็น X สำหรับ Y ได้"
+        },
+        {
+          "pattern": "Having collapsed into [Metaphor A], [Subject] must appear before the tribunal of [Concept B].",
+          "meaningTh": "เมื่อพังทลายลงสู่สภาวะ A แล้ว สิ่งนั้นย่อมต้องถูกนำขึ้นพิจารณาต่อหน้าศาลแห่ง B"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Metaphysics fell back into the antiquated constitution of dogmatism, only to be summoned before the tribunal of pure reason.",
+        "th": "อภิปรัชญาร่วงหล่นกลับคืนสู่ระบอบอันคร่ำครึของลัทธิยึดมั่นคำสอนตายตัว ก่อนจะต้องมาปรากฏกายต่อหน้าคณะตุลาการแห่งเหตุผลบริสุทธิ์",
+        "context": "ผสานอุปมาทางการเมือง (constitution) และตุลาการ (tribunal) เพื่อชี้ความล้มเหลวและการตรวจสอบ"
+      },
+      {
+        "en": "Thinkers persisted in raising ambitious edifices, albeit on no settled or uniform plan.",
+        "th": "เหล่านักคิดยังคงดึงดันสร้างอาคารระบบความคิดอันทะเยอทะยานขึ้น แม้จะปราศจากแบบแผนที่ลงตัวหรือเป็นเอกภาพก็ตาม",
+        "context": "edifice + on no settled or uniform plan (อุปมาสถาปัตยกรรม)"
+      },
+      {
+        "en": "It is vain to feign detachment toward questions that remain vital to human existence.",
+        "th": "เป็นการไร้ประโยชน์ที่จะแสร้งวางเฉยต่อคำถามซึ่งยังคงสำคัญยิ่งต่อการดำรงอยู่ของมนุษย์",
+        "context": "Antithesis เชิงตรรกะระหว่าง feign detachment กับ vital to human existence"
+      }
+    ],
+    "articleId": "c2-lib-016",
+    "comprehension": [
+      {
+        "id": "c2-003-c1",
+        "type": "comprehension",
+        "prompt": "Why does Kant compare metaphysics to a forsaken matron like Hecuba while declaring indifference toward it 'vain'?",
+        "promptTh": "เหตุใดคานท์จึงเปรียบอภิปรัชญาเสมือนสตรีอาวุโสผู้ถูกทอดทิ้งอย่างเฮคคิวบา แต่กลับกล่าวว่าการวางเฉยต่อมันเป็นเรื่อง 'ไร้ประโยชน์'?",
+        "options": [
+          "Because metaphysics had already solved every scientific question permanently",
+          "Because although contemporary fashion scorns failed dogmatic systems, humanity cannot genuinely remain indifferent to its core inquiries",
+          "Because Locke proved that human understanding requires no philosophical investigation",
+          "Because classical mythology is more reliable than rational philosophy"
+        ],
+        "answer": "Because although contemporary fashion scorns failed dogmatic systems, humanity cannot genuinely remain indifferent to its core inquiries",
+        "explanationTh": "บทความชี้ว่าแม้ยุคสมัยจะดูแคลนอภิปรัชญาจนร่วงหล่นกลับสู่ลัทธิ dogmatism (s1, s4) แต่ s5 ระบุชัดว่าการแสร้งวางเฉยเป็นเรื่องไร้ประโยชน์ เพราะวัตถุประสงค์ของการไต่ถามนั้นมนุษยชาติไม่อาจวางเฉยได้เลย"
+      },
+      {
+        "id": "c2-003-c2",
+        "type": "comprehension",
+        "prompt": "What metaphorical function does the 'Critical Investigation of Pure Reason' fulfill at the close of the passage?",
+        "promptTh": "การวิพากษ์ตรวจสอบเหตุผลบริสุทธิ์ทำหน้าที่เปรียบเปรยใดในช่วงท้ายของบทความ?",
+        "options": [
+          "An architectural ruin that can never be rebuilt",
+          "An impartial tribunal that adjudicates the legitimacy of reason's claims",
+          "A temporary truce between ancient poets and historians",
+          "A biological organ discovered by empirical medicine"
+        ],
+        "answer": "An impartial tribunal that adjudicates the legitimacy of reason's claims",
+        "explanationTh": "ประโยคสุดท้าย (s6) สรุปว่า 'This tribunal is nothing less than the Critical Investigation of Pure Reason.' เพื่อสานต่อภาพการตัดสินความชอบธรรมแห่งข้อเรียกร้องของเหตุผล"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-003-p1",
+        "type": "fill_blank",
+        "prompt": "Far from resolving the dispute, the treatise merely fell back into the ___ constitution of dogmatism.",
+        "promptTh": "เลือกคำคุณศัพท์ระดับ C2 ที่เข้ากับอุปมาของความเสื่อมโทรมล้าสมัยในบริบทของคานท์",
+        "options": ["antiquated", "empirical", "fleeting", "unanimous"],
+        "answer": "antiquated",
+        "hint": "หมายถึงคร่ำครึ ล้าสมัยจนผุพัง",
+        "explanationTh": "ในบทความใช้ 'antiquated and rotten constitution of dogmatism' เพื่อสื่อถึงระบอบความคิดที่เก่าคร่ำครึและไร้พลัง"
+      },
+      {
+        "id": "c2-003-p2",
+        "type": "multiple_choice",
+        "prompt": "Which revision best achieves Band 9 metaphorical precision and antithesis for: 'Old philosophy failed because it was built badly, so people stopped caring, even though the questions still matter.'?",
+        "promptTh": "ข้อใดเรียบเรียงใหม่ได้คมชัดทั้งอุปมาและปฏิปักษ์โวหารในระดับ C2 / Band 9?",
+        "options": [
+          "Old philosophy did not work out well, so many people do not care anymore, yet its topics remain important.",
+          "Having collapsed under the weight of its own doctrinal edifice, metaphysics invited public indifference—vainly professed, however, toward inquiries vital to humanity.",
+          "Because earlier thinkers built bad buildings in philosophy, everyone decided to ignore all questions forever.",
+          "Philosophy became rotten and outdated, which made humanity completely indifferent to reason itself."
+        ],
+        "answer": "Having collapsed under the weight of its own doctrinal edifice, metaphysics invited public indifference—vainly professed, however, toward inquiries vital to humanity.",
+        "explanationTh": "ตัวเลือกนี้รักษาอุปมา 'doctrinal edifice' และสร้าง Antithesis ระหว่าง 'public indifference—vainly professed' กับ 'inquiries vital to humanity' ได้อย่างแม่นยำ"
+      },
+      {
+        "id": "c2-003-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the clauses to form a balanced C2 antithetical statement.",
+        "promptTh": "เรียงกลุ่มคำให้เป็นประโยคเชิงปฏิปักษ์โวหารที่สมบูรณ์",
+        "options": [
+          "toward inquiries",
+          "indifference",
+          "It is vain",
+          "whose object",
+          "to profess",
+          "concerns humanity."
+        ],
+        "answer": "It is vain to profess indifference toward inquiries whose object concerns humanity.",
+        "explanationTh": "โครงสร้าง It is vain + to V (to profess indifference toward inquiries) + relative clause (whose object concerns humanity) สื่อความขัดแย้งระหว่างท่าทีภายนอกกับความจริงทางภววิสัย"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกวิเคราะห์อุปมาแบบขยายความต่อเนื่องและปฏิปักษ์โวหาร (Antithesis) ในร้อยแก้วปรัชญาของ Immanuel Kant"
+  },
+  {
+    "id": "c2-004",
+    "level": "C2",
+    "number": 4,
+    "title": "Epistemic Modality & Qualified Certainty (Apodictic vs Contingent)",
+    "titleTh": "มาลาทัศน์เชิงญาณวิทยา: ความจำเป็นเชิงนิรนัยกับความเป็นไปได้ตามเงื่อนไข (จาก Ethics)",
+    "subtitle": "Distinguish apodictic necessity ('must necessarily', 'cannot infer') from contingent conditionality in deductive prose.",
+    "durationMin": 25,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "ความแตกต่างระหว่าง Apodictic Necessity และ Contingent Modality",
+      "explanationTh": "การเขียนเชิงวิเคราะห์ระดับ Band 9 ต้องแยกแยะระดับความแน่นอนทางตรรกะให้ขาด: ข้อความที่เป็น Apodictic (จำเป็นอย่างไม่อาจเป็นอย่างอื่น) ใช้รูป must necessarily, cannot be inferred, must be deducible; ส่วนข้อความที่เป็น Contingent (ขึ้นกับเงื่อนไขหรือบริบท) ใช้รูป if ... exist, which may consist, it may be laid down",
+      "keyPoints": [
+        "Apodictic necessity: must necessarily be + V3 / from X alone Y must be deducible (ความจำเป็นเชิงตรรกะ)",
+        "Epistemic impossibility: cannot be contained in / we cannot infer X from Y (ความไม่อาจเป็นไปได้เชิงนิยาม)",
+        "Contingent framing: if a given number exist / everything which may consist of... (ข้อเท็จจริงที่ขึ้นกับเงื่อนไข)"
+      ],
+      "patterns": [
+        {
+          "pattern": "If [contingent premise], there must necessarily be [necessary condition].",
+          "meaningTh": "หากเงื่อนไขตามประสบการณ์เกิดขึ้นจริง ย่อมจำเป็นต้องมีสาเหตุรองรับอย่างหลีกเลี่ยงไม่ได้"
+        },
+        {
+          "pattern": "From [Definition] alone, [X] must be deducible; yet we cannot infer [Y].",
+          "meaningTh": "จากนิยามเพียงอย่างเดียว ย่อมอนุมาน X ได้อย่างจำเป็น ทว่าไม่อาจสรุป Y ออกมาได้"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "If a finite number of individuals exist, the cause of that exact number must necessarily be sought externally.",
+        "th": "หากปัจเจกจำนวนหนึ่งดำรงอยู่จริง สาเหตุของจำนวนเท่านั้นพอดีก็ย่อมจำเป็นต้องแสวงหาจากภายนอก",
+        "context": "จับคู่ Contingent 'If ... exist' กับ Apodictic 'must necessarily be sought'"
+      },
+      {
+        "en": "Existence appertains to substance; consequently, from its definition alone existence must be deducible.",
+        "th": "การดำรงอยู่ย่อมเป็นส่วนหนึ่งของสารัตถะ ฉะนั้นจากนิยามของมันเพียงอย่างเดียว การดำรงอยู่จึงต้องอนุมานออกมาได้",
+        "context": "appertains to + must be deducible (ความสัมพันธ์เชิงนิรนัย)"
+      },
+      {
+        "en": "We may lay down the rule that whatever may consist of several members cannot be self-caused.",
+        "th": "เราอาจวางกฎได้ว่าสิ่งใดก็ตามที่อาจประกอบด้วยหน่วยย่อยหลายหน่วยย่อมไม่อาจเป็นเหตุแห่งตนได้",
+        "context": "may (การเสนอหลักการ/ความเป็นไปได้) ตัดกับ cannot (ความไม่อาจเป็นไปได้ทางตรรกะ)"
+      }
+    ],
+    "articleId": "c2-lib-004",
+    "comprehension": [
+      {
+        "id": "c2-004-c1",
+        "type": "comprehension",
+        "prompt": "Why does Spinoza argue that the cause for the existence of twenty men must be sought externally to each individual?",
+        "promptTh": "เหตุใดสปิโนซาจึงโต้แย้งว่าสาเหตุแห่งการดำรงอยู่ของมนุษย์ยี่สิบคนต้องแสวงหาจากภายนอกตัวแต่ละบุคคล?",
+        "options": [
+          "Because twenty is considered an unlucky number in classical metaphysics",
+          "Because the true definition of human nature does not involve or determine any specific number such as twenty",
+          "Because human beings cannot exist in groups larger than ten",
+          "Because external causes only apply to inanimate objects, not to humans"
+        ],
+        "answer": "Because the true definition of human nature does not involve or determine any specific number such as twenty",
+        "explanationTh": "บทความ (s2–s3) ระบุว่านิยามอันแท้จริงของมนุษย์ไม่เกี่ยวข้องกับการพิจารณาจำนวนยี่สิบ ดังนั้นสาเหตุที่มีจำนวนยี่สิบคนพอดีจึงไม่อยู่ในธรรมชาติของมนุษย์เอง แต่ต้องอยู่ภายนอก"
+      },
+      {
+        "id": "c2-004-c2",
+        "type": "comprehension",
+        "prompt": "What conclusion does Spinoza deduce from the premise that existence belongs to the definition of substance?",
+        "promptTh": "สปิโนซาอนุมานข้อสรุปใดจากข้อตั้งที่ว่าการดำรงอยู่เป็นส่วนหนึ่งของนิยามแห่งสารัตถะ?",
+        "options": [
+          "That countless identical substances must exist simultaneously",
+          "That existence cannot be deduced from any philosophical definition",
+          "That there can be only one substance of the same nature",
+          "That substance depends on external human observation to exist"
+        ],
+        "answer": "That there can be only one substance of the same nature",
+        "explanationTh": "ประโยค s6 สรุปว่าจากนิยามของสารัตถะ เราไม่อาจอนุมานถึงสารัตถะหลายสิ่งได้ จึงสรุปได้ว่า 'there is only one substance of the same nature.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-004-p1",
+        "type": "fill_blank",
+        "prompt": "Because the concept does not entail numerical plurality, multiple instances ___ be inferred from the definition alone.",
+        "promptTh": "เลือกคำกริยาช่วยที่สื่อถึง 'ความไม่อาจเป็นไปได้ทางตรรกะ' (Apodictic impossibility)",
+        "options": ["cannot", "might", "ought", "dare"],
+        "answer": "cannot",
+        "hint": "ต้องการสื่อความหมายเชิงนิรนัยว่าอนุมานไม่ได้โดยเด็ดขาด",
+        "explanationTh": "cannot be inferred สื่อถึงข้อจำกัดเชิงนิยามอย่างเด็ดขาด ไม่ใช่เพียงความเห็นหรือความเป็นไปได้แบบ might"
+      },
+      {
+        "id": "c2-004-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence accurately separates a contingent condition from an apodictic conclusion?",
+        "promptTh": "ประโยคใดแยกแยะ 'เงื่อนไขตามสภาพการณ์ (contingent)' กับ 'ข้อสรุปอันจำเป็น (apodictic)' ได้อย่างแม่นยำที่สุด?",
+        "options": [
+          "If several individuals exist, they maybe probably need some kind of outside cause perhaps.",
+          "Should several individuals coexist, their collective cause must necessarily lie outside their shared definition.",
+          "Whenever things exist, it is mildly possible that definitions never work.",
+          "Because twenty people exist, human nature must definitely contain the number twenty."
+        ],
+        "answer": "Should several individuals coexist, their collective cause must necessarily lie outside their shared definition.",
+        "explanationTh": "Should ... coexist แสดงเงื่อนไขแบบ contingent ส่วน must necessarily lie แสดงผลสืบเนื่องเชิงนิรนัยแบบ apodictic อย่างชัดเจนและกระชับ"
+      },
+      {
+        "id": "c2-004-p3",
+        "type": "sentence_order",
+        "prompt": "Order the segments into a rigorous C2 deductive proposition.",
+        "promptTh": "เรียงส่วนประกอบของประโยคให้เป็นข้อเสนอเชิงนิรนัยที่สมบูรณ์",
+        "options": [
+          "from the definition",
+          "must necessarily",
+          "Existence",
+          "of substance alone.",
+          "follow"
+        ],
+        "answer": "Existence must necessarily follow from the definition of substance alone.",
+        "explanationTh": "Existence + must necessarily follow + from the definition of substance alone. แสดงความจำเป็นเชิงตรรกะโดยตรงจากนิยาม"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกจำแนกมาลาทัศน์เชิงญาณวิทยา (Apodictic vs Contingent) เพื่อเขียนข้อโต้แย้งเชิงนิรนัยได้เที่ยงตรงแบบ C2"
+  },
+  {
+    "id": "c2-005",
+    "level": "C2",
+    "number": 5,
+    "title": "Complex Periodic Sentences & Rhetorical Cadence",
+    "titleTh": "ประโยคแบบ Periodic และจังหวะวาทศิลป์ (จาก Metaphysics)",
+    "subtitle": "Control suspended clauses, cleft postponement, and epigrammatic rhythmic closure.",
+    "durationMin": 25,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "ศิลปะการหน่วงใจความ (Periodic Structure) และจังหวะปิดท้าย (Cadence)",
+      "explanationTh": "ในภาษาอังกฤษระดับสูง Periodic Sentence คือการวางอนุประโยคเงื่อนไข เหตุผล หรือเวลาไว้ด้านหน้าเพื่อสร้างแรงตึง ก่อนปล่อยใจความหลักในตอนท้าย (เช่น If, then, X, and Y, it would...) ผสานกับ Cleft Postponement (it was when ... that ...) และบทสรุปสั้นคมแบบ Epigrammatic Cadence เพื่อให้น้ำหนักทางวาทศิลป์",
+      "keyPoints": [
+        "Periodic Suspension: If, then, [Condition 1], and [Condition 2], [Main Clause] (หน่วงข้อสรุปไว้ท้ายสุด)",
+        "Temporal Cleft: It was when [long subordinate clause] that [Main Event] (เน้นช่วงเวลา/เงื่อนไขสำคัญ)",
+        "Epigrammatic Cadence: All X, indeed, are more [adj 1] than this, but none is [adj 2]. (จังหวะสั้นกระชับทรงพลัง)"
+      ],
+      "patterns": [
+        {
+          "pattern": "It was only when [Subordinate Achievement] had been secured that [Main Pursuit] began.",
+          "meaningTh": "ต่อเมื่อเงื่อนไขเบื้องต้นมั่นคงแล้วเท่านั้น การแสวงหาหลักจึงได้เริ่มต้นขึ้น"
+        },
+        {
+          "pattern": "All [Category], indeed, are more [A] than this, yet none is [B].",
+          "meaningTh": "แท้จริงแล้วทุกสิ่งในกลุ่มนี้ล้วน A ยิ่งกว่าสิ่งนี้ ทว่าไม่มีสิ่งใดเลยที่ B ยิ่งกว่า"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "It was when almost all the necessities of life and things making for comfort had been secured that theoretical knowledge began to be sought.",
+        "th": "ต่อเมื่อปัจจัยจำเป็นแทบทั้งหมดของชีวิตและสิ่งที่อำนวยความสะดวกสบายได้รับการจัดหาไว้พร้อมแล้วเท่านั้น ความรู้เชิงทฤษฎีจึงเริ่มเป็นที่แสวงหา",
+        "context": "Temporal Cleft (It was when ... that ...) หน่วงจุดสำคัญไว้ท้ายประโยค"
+      },
+      {
+        "en": "If jealousy were natural to the divine power, it would occur here above all, and those excelling in wisdom would be unfortunate.",
+        "th": "หากความริษยาเป็นธรรมชาติของอำนาจแห่งทวยเทพ มันย่อมเกิดขึ้นในกรณีนี้เหนืออื่นใด และผู้ที่เป็นเลิศในปัญญาก็คงจะประสบเคราะห์ร้าย",
+        "context": "Periodic Conditional ขนานสองอนุประโยคก่อนลงข้อสรุป"
+      },
+      {
+        "en": "All the sciences, indeed, are more necessary than this, but none is better.",
+        "th": "อันที่จริง ศาสตร์ทั้งปวงล้วนมีความจำเป็นมากกว่าศาสตร์นี้ ทว่าไม่มีศาสตร์ใดประเสริฐไปกว่าศาสตร์นี้เลย",
+        "context": "จังหวะปิดท้ายแบบสั้นคมและสมดุล (Epigrammatic Cadence)"
+      }
+    ],
+    "articleId": "c2-lib-008",
+    "comprehension": [
+      {
+        "id": "c2-005-c1",
+        "type": "comprehension",
+        "prompt": "According to Aristotle's historical observation, when did non-productive theoretical knowledge begin to be pursued?",
+        "promptTh": "ตามการสังเกตทางประวัติศาสตร์ของอริสโตเติล ความรู้เชิงทฤษฎีที่ไม่ได้มุ่งการผลิตเริ่มเป็นที่แสวงหาเมื่อใด?",
+        "options": [
+          "During times of acute scarcity when survival was uncertain",
+          "Only after nearly all basic necessities, comforts, and means of recreation had been secured",
+          "Before human beings invented any practical arts or crafts",
+          "Exclusively after poets banned philosophical inquiry"
+        ],
+        "answer": "Only after nearly all basic necessities, comforts, and means of recreation had been secured",
+        "explanationTh": "ประโยค s2 ระบุชัดเจนว่าความรู้เช่นนี้เริ่มเป็นที่แสวงหา 'when almost all the necessities of life and the things that make for comfort and recreation had been secured.'"
+      },
+      {
+        "id": "c2-005-c2",
+        "type": "comprehension",
+        "prompt": "How does Aristotle refute the poets' suggestion that divine power might be jealous of human wisdom?",
+        "promptTh": "อริสโตเติลหักล้างคำกล่าวของกวีที่ว่าพลังอำนาจแห่งทวยเทพอาจริษยาปัญญาของมนุษย์อย่างไร?",
+        "options": [
+          "By arguing that divine power cannot be jealous and citing the proverb that bards tell lies",
+          "By agreeing that wise philosophers are inevitably punished by fate",
+          "By proving that mathematics is more divine than metaphysics",
+          "By claiming that ancient philosophers were unaware of poetry"
+        ],
+        "answer": "By arguing that divine power cannot be jealous and citing the proverb that bards tell lies",
+        "explanationTh": "ใน s4 อริสโตเติลโต้แย้งว่า 'the divine power cannot be jealous (nay, according to the proverb, \"bards tell a lie\")' พร้อมยืนยันว่าไม่มีศาสตร์ใดทรงเกียรติยิ่งกว่าศาสตร์นี้"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-005-p1",
+        "type": "fill_blank",
+        "prompt": "It was only when material security had been attained ___ theoretical inquiry began to flourish.",
+        "promptTh": "เลือกคำเชื่อมเพื่อปิดโครงสร้าง Cleft Sentence ให้สมบูรณ์",
+        "options": ["that", "which", "when", "whereby"],
+        "answer": "that",
+        "hint": "โครงสร้าง It was [time clause] ___ [main clause]",
+        "explanationTh": "Cleft sentence ที่ขึ้นต้นด้วย It was + อนุประโยคเวลา ต้องเชื่อมเข้ากับภาคแสดงหลักด้วย that เสมอ (It was when ... that ...)"
+      },
+      {
+        "id": "c2-005-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence demonstrates the strongest periodic cadence by suspending the main judgment until the final clause?",
+        "promptTh": "ประโยคใดจัดวางโครงสร้างแบบ Periodic Sentence และจังหวะปิดท้ายได้ทรงพลังที่สุด?",
+        "options": [
+          "Intellectual excellence cannot claim pre-eminence if it is merely useful, though it might get respect.",
+          "Were intellectual excellence merely an instrument of utility, it might command respect, yet could never claim pre-eminence.",
+          "If intellectual excellence is useful, people respect it, and that is why it is not the best.",
+          "Useful things are respected by people, whereas pre-eminence is something totally different."
+        ],
+        "answer": "Were intellectual excellence merely an instrument of utility, it might command respect, yet could never claim pre-eminence.",
+        "explanationTh": "การขึ้นต้นด้วย inverted conditional (Were ... merely ...) แล้ววางผลลัพธ์เชิงสัมปทาน (might command respect) ก่อนปิดด้วยจุดหักมุมสั้นคม (yet could never claim pre-eminence) สร้างจังหวะแบบ C2 ได้สมบูรณ์"
+      },
+      {
+        "id": "c2-005-p3",
+        "type": "sentence_order",
+        "prompt": "Assemble the words into an epigrammatic closing sentence with balanced cadence.",
+        "promptTh": "เรียงกลุ่มคำให้เป็นประโยคปิดท้ายที่มีจังหวะสมดุลและเฉียบคม",
+        "options": [
+          "yet none",
+          "All other disciplines",
+          "more urgent,",
+          "surpasses this in worth.",
+          "are indeed"
+        ],
+        "answer": "All other disciplines are indeed more urgent, yet none surpasses this in worth.",
+        "explanationTh": "โครงสร้างขนาน All other disciplines are indeed more urgent, yet none surpasses this in worth. ถอดจังหวะ epigrammatic ของอริสโตเติลมาใช้อย่างลงตัว"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกควบคุมประโยคแบบ Periodic, Cleft Postponement และจังหวะปิดท้ายทางวาทศิลป์จาก Metaphysics ของ Aristotle"
+  },
+  {
+    "id": "c2-006",
+    "level": "C2",
+    "number": 6,
+    "title": "Subtle Irony, Tone & Implied Meaning",
+    "titleTh": "การเสียดสีอันแยบยล น้ำเสียง และความหมายโดยนัย (จาก Freire)",
+    "subtitle": "Read between the lines of litotes, biting register contrasts, and satirical understatement.",
+    "durationMin": 25,
+    "category": "Critical Thinking",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "การอ่านน้ำเสียงเสียดสี (Irony), Litotes และการเทียบระดับคำ (Register Contrast)",
+      "explanationTh": "ในข้อสอบอ่านระดับ C2 และ IELTS Band 9 ความหมายสำคัญมักไม่ได้เขียนตรงๆ แต่ซ่อนอยู่ในน้ำเสียง: (1) Verbal/Situational Irony เช่น การกล่าวว่า 'ความสำเร็จในการสอนชาวนาให้อ่านออกเขียนได้กลับพาเขาเข้าคุก' (2) Litotes หรือการปฏิเสธซ้อนเพื่อให้ความหมายหนักแน่น (It is not surprising / It is no wonder) และ (3) การเสียดสีด้วยการเทียบประสบการณ์จริงกับเรื่องผิวเผินของชนชั้นนำ",
+      "keyPoints": [
+        "Litotes: It is not surprising / It is no wonder that... (ใช้รูปปฏิเสธเพื่อเน้นว่าสิ่งที่เกิดขึ้นนั้น 'คาดเดาได้ไม่ยากเลย' อย่างขมขื่น)",
+        "Register Contrast for Satire: juxtaposing real deprivation with 'facile liberals', 'pseudocritical educators', or 'dieting'",
+        "Situational Irony: success in literacy -> imprisonment and exile (เผยตรรกะวิปริตของระบอบกดขี่)"
+      ],
+      "patterns": [
+        {
+          "pattern": "It is scarcely surprising that [positive achievement] provoked [punitive consequence].",
+          "meaningTh": "แทบไม่น่าแปลกใจเลยที่ความสำเร็จเชิงบวกกลับกระตุ้นให้เกิดบทลงโทษ (น้ำเสียงเสียดสีขมขื่น)"
+        },
+        {
+          "pattern": "[X] was not merely the [trivial exercise] found among [superficial group].",
+          "meaningTh": "X มิใช่เพียงกิจกรรมทางปัญญาผิวเผินอย่างที่พบในกลุ่มคนฉาบฉวย"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "It is no wonder that his success in teaching peasants to read landed him in prison.",
+        "th": "จึงไม่น่าแปลกใจเลยที่ความสำเร็จของเขาในการสอนชาวนาให้อ่านหนังสือออกกลับส่งผลให้เขาต้องติดคุก",
+        "context": "Litotes (It is no wonder) + Situational Irony (success -> prison)"
+      },
+      {
+        "en": "His denunciation of injustice was no mere intellectual pastime for facile commentators.",
+        "th": "การประณามความอยุติธรรมของเขามิใช่เพียงงานอดิเรกทางปัญญาของนักวิจารณ์ผู้ฉาบฉวย",
+        "context": "คำว่า facile (ผิวเผิน ง่ายดายเกินจริง) สื่อน้ำเสียงวิพากษ์อย่างคมคาย"
+      },
+      {
+        "en": "It was certainly not the voluntary hunger of those who happen to be dieting.",
+        "th": "แน่นอนว่ามันไม่ใช่ความหิวโดยสมัครใจของผู้ที่บังเอิญกำลังอดอาหารลดน้ำหนัก",
+        "context": "Satirical understatement เทียบความอดอยากจริงกับพฤติกรรมของผู้มีอภิสิทธิ์"
+      }
+    ],
+    "articleId": "c2-lib-058",
+    "comprehension": [
+      {
+        "id": "c2-006-c1",
+        "type": "comprehension",
+        "prompt": "What irony is underscored by the remark that Freire's 'success in teaching Brazilian peasants how to read landed him in prison'?",
+        "promptTh": "ถ้อยคำที่ว่าความสำเร็จของเฟรเรในการสอนชาวนาบราซิลให้อ่านหนังสือออกกลับทำให้เขาติดคุก สะท้อนความย้อนแย้งใด?",
+        "options": [
+          "The peasants refused to attend literacy classes in the countryside",
+          "An authoritarian state perceived basic literacy and critical awareness as a dangerous threat rather than a public good",
+          "Freire preferred living in exile rather than teaching in Brazil",
+          "Reading instruction was prohibited because books were too expensive to print"
+        ],
+        "answer": "An authoritarian state perceived basic literacy and critical awareness as a dangerous threat rather than a public good",
+        "explanationTh": "บทความ (s3–s4) เชื่อมโยงว่าทั้งในเคปเวิร์ดภายใต้รัฐเผด็จการและในบราซิล การอ่านและการรู้หนังสือเชิงวิพากษ์ถูกมองเป็นภัยคุกคาม จนความสำเร็จกลับนำไปสู่การจำคุกและลี้ภัย"
+      },
+      {
+        "id": "c2-006-c2",
+        "type": "comprehension",
+        "prompt": "Why does the author contrast real hunger with 'the hunger experienced by those who undergo a tonsil operation or are dieting'?",
+        "promptTh": "เหตุใดผู้เขียนจึงเปรียบเทียบความหิวโหยที่แท้จริงกับความหิวของผู้ผ่าตัดต่อมทอนซิลหรือผู้กำลังลดน้ำหนัก?",
+        "options": [
+          "To recommend medical treatments for malnutrition in developing countries",
+          "To argue that dieting is physically more painful than political exile",
+          "To expose the hollowness of privileged, pseudocritical intellectuals who treat oppression as an abstract exercise",
+          "To show that Freire only wrote about culinary traditions and health"
+        ],
+        "answer": "To expose the hollowness of privileged, pseudocritical intellectuals who treat oppression as an abstract exercise",
+        "explanationTh": "ใน s5–s6 ผู้เขียนวิพากษ์ 'facile liberals and pseudocritical educators' ที่มองการกดขี่เป็นเพียงแบบฝึกหัดทางปัญญา โดยเทียบให้เห็นความต่างระหว่างความหิวจริงกับความไม่สะดวกสบายชั่วคราวของคนมีฐานะ"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-006-p1",
+        "type": "fill_blank",
+        "prompt": "His critique was no mere parlor exercise devised by ___ commentators insulated from material hardship.",
+        "promptTh": "เลือกคำคุณศัพท์ที่สื่อน้ำเสียงตำหนิว่า 'ฉาบฉวย พูดง่ายแต่ขาดความลึกซึ้ง'",
+        "options": ["facile", "visceral", "arduous", "resolute"],
+        "answer": "facile",
+        "hint": "ปรากฏในบทความคู่กับคำว่า liberals",
+        "explanationTh": "facile หมายถึงผิวเผิน ง่ายเกินจริง หรือปราศจากความเข้าใจลึกซึ้ง จึงใช้เสียดสีนักวิจารณ์ที่ห่างไกลจากความทุกข์จริง"
+      },
+      {
+        "id": "c2-006-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence best employs litotes (ironic understatement via negation) to convey grim political inevitability?",
+        "promptTh": "ประโยคใดใช้ Litotes (การเน้นความหมายด้วยการปฏิเสธคำตรงข้าม) เพื่อสื่อความย้อนแย้งทางการเมืองได้แนบเนียนที่สุด?",
+        "options": [
+          "Governments always hate books and punish everyone loudly without exception.",
+          "It is scarcely surprising that regimes built on silence view critical literacy as sedition.",
+          "In fact, teaching people to read is totally harmless and nobody ever notices it.",
+          "It was very shocking and completely unpredictable that authoritarian leaders disliked critics."
+        ],
+        "answer": "It is scarcely surprising that regimes built on silence view critical literacy as sedition.",
+        "explanationTh": "'scarcely surprising' เป็นรูป Litotes ที่ลดโทนคำพูดให้เรียบเฉยเพื่อขับเน้นว่าผลลัพธ์อันเลวร้ายนั้นเป็นสิ่งที่คาดการณ์ได้อยู่แล้ว"
+      },
+      {
+        "id": "c2-006-p3",
+        "type": "sentence_order",
+        "prompt": "Order the segments into an ironic statement using litotes.",
+        "promptTh": "เรียงส่วนประกอบของประโยคให้เป็นถ้อยคำเชิงประชดประชันที่ใช้รูป Litotes",
+        "options": [
+          "provoked",
+          "It is no wonder",
+          "severe political reprisal.",
+          "that genuine empowerment"
+        ],
+        "answer": "It is no wonder that genuine empowerment provoked severe political reprisal.",
+        "explanationTh": "It is no wonder that + Subject (genuine empowerment) + Verb (provoked) + Object (severe political reprisal)."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกตีความน้ำเสียงเสียดสี ความหมายโดยนัย และการใช้ Litotes จากงานเขียนเชิงวิพากษ์ของ Paulo Freire และคณะ"
+  },
+  {
+    "id": "c2-007",
+    "level": "C2",
+    "number": 7,
+    "title": "Band 9 Discourse Architecture & Lexical Precision",
+    "titleTh": "สถาปัตยกรรมสัมพันธสารระดับ Band 9 และความแม่นยำทางศัพท์ (จาก Freud)",
+    "subtitle": "Master macro-cohesion, analogical framing, and self-qualifying academic caveats.",
+    "durationMin": 30,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "โครงสร้างข้อโต้แย้งระดับ Band 9: Analogy -> Critical Caveat -> Contrastive Synthesis",
+      "explanationTh": "ลักษณะเด่นของงานเขียนระดับ Band 9 (Coherence & Cohesion 9.0 + Lexical Resource 9.0) ไม่ใช่แค่ใช้คำเชื่อมสวยๆ แต่คือการวางสถาปัตยกรรมความคิด: เปิดประเด็น -> ขยายด้วยอุปมาข้ามศาสตร์ -> ยอมรับข้อจำกัดของอุปมาตัวเองอย่างซื่อตรงทางวิชาการ (Self-qualifying caveat: This analogy may be too remote, and it is also weakened by the circumstance that...) -> แล้วพลิกกลับด้วย 'on the other hand' เพื่อสรุปจุดแข็งของข้อเสนอหลัก",
+      "keyPoints": [
+        "Self-Qualifying Caveat: This analogy may be too remote, and it is also weakened by the circumstance that... (ชิงยอมรับจุดอ่อนของข้อเปรียบเทียบก่อนถูกโต้)",
+        "Contrastive Pivot: In the realm of [Domain B], on the other hand, ... (พลิกกลับสู่ประเด็นหลักอย่างมีน้ำหนัก)",
+        "Nominalized Precision: intermediate links, reconstruction, transformed version, as evidence"
+      ],
+      "patterns": [
+        {
+          "pattern": "This analogy may be too remote, and it is further weakened by the circumstance that [Limitation].",
+          "meaningTh": "การเปรียบเทียบนี้อาจห่างไกลเกินไป ทั้งยังอ่อนน้ำหนักลงด้วยข้อเท็จจริงที่ว่า..."
+        },
+        {
+          "pattern": "In the realm of [X], on the other hand, [A] is so commonly [V3] alongside [B] that [Result].",
+          "meaningTh": "ในทางกลับกัน ในขอบเขตของ X สิ่ง A มักดำรงอยู่เคียงข้าง B เสมอจนกระทั่ง..."
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "This parallel may be overly schematic, and it is further weakened by the circumstance that historical institutions rarely evolve linearly.",
+        "th": "ข้อเปรียบเทียบนี้อาจเรียบง่ายเป็นแบบแผนเกินไป ทั้งยังอ่อนน้ำหนักลงด้วยข้อเท็จจริงที่ว่าสถาบันทางประวัติศาสตร์แทบไม่เคยวิวัฒนาการเป็นเส้นตรง",
+        "context": "Self-qualifying caveat เพื่อเพิ่มความน่าเชื่อถือทางวิชาการระดับ Band 9"
+      },
+      {
+        "en": "As a rule, intermediate stages have vanished and are accessible to us solely through historical reconstruction.",
+        "th": "โดยทั่วไป ขั้นตอนเชื่อมต่อระหว่างกลางได้สูญหายไปแล้ว และเข้าถึงได้เพียงผ่านการสร้างภาพจำลองทางประวัติศาสตร์ขึ้นใหม่เท่านั้น",
+        "context": "Nominalization: historical reconstruction แทนการบรรยายยาว"
+      },
+      {
+        "en": "In the realm of cultural memory, on the other hand, archaic impulses are so persistently preserved alongside modern norms that examples are superfluous.",
+        "th": "ในทางกลับกัน ในขอบเขตของความทรงจำทางวัฒนธรรม แรงขับดึกดำบรรพ์ยังคงถูกรักษาไว้เคียงข้างบรรทัดฐานสมัยใหม่อย่างเหนียวแน่นจนไม่จำเป็นต้องยกตัวอย่าง",
+        "context": "on the other hand + so ... that (เชื่อมโยงกลับสู่ข้อสรุปหลัก)"
+      }
+    ],
+    "articleId": "c2-lib-047",
+    "comprehension": [
+      {
+        "id": "c2-007-c1",
+        "type": "comprehension",
+        "prompt": "Why does Freud explicitly concede that his animal-kingdom analogy 'may be too remote' and is 'weakened'?",
+        "promptTh": "เหตุใดฟรอยด์จึงยอมรับอย่างตรงไปตรงมาว่าการเปรียบเทียบกับอาณาจักรสัตว์ของเขา 'อาจห่างไกลเกินไป' และ 'อ่อนน้ำหนักลง'?",
+        "options": [
+          "Because crocodiles are completely unrelated to reptiles",
+          "Because surviving simple species are generally not the true ancestors of today's more complex species, whose intermediate links are extinct",
+          "Because he believes evolutionary biology has no relevance to scientific writing",
+          "Because no primitive animal forms remain alive in the modern world"
+        ],
+        "answer": "Because surviving simple species are generally not the true ancestors of today's more complex species, whose intermediate links are extinct",
+        "explanationTh": "ประโยค s4–s5 ระบุว่าสปีชีส์ระดับล่างที่ยังเหลือรอดส่วนใหญ่ไม่ใช่บรรพบุรุษแท้จริงของสปีชีส์ระดับสูงในปัจจุบัน และห่วงโซ่ระหว่างกลางก็สูญพันธุ์ไปหมดแล้ว"
+      },
+      {
+        "id": "c2-007-c2",
+        "type": "comprehension",
+        "prompt": "What decisive contrast does Freud establish when pivoting back to 'the realm of the mind'?",
+        "promptTh": "ฟรอยด์ชี้ความแตกต่างสำคัญใดเมื่อหวนกลับมาพูดถึง 'อาณาจักรแห่งจิตใจ'?",
+        "options": [
+          "Primitive mental layers vanish completely and can only be guessed at through fossils",
+          "Primitive psychic states are routinely preserved alongside the transformed versions that arose from them",
+          "Mental evolution always produces simpler thoughts over time",
+          "Human psychology follows identical rules to paleontology without exception"
+        ],
+        "answer": "Primitive psychic states are routinely preserved alongside the transformed versions that arose from them",
+        "explanationTh": "ประโยค s6 ระบุชัดว่า 'In the realm of the mind, on the other hand, what is primitive is so commonly preserved alongside of the transformed version which has arisen from it that it is unnecessary to give instances as evidence.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-007-p1",
+        "type": "fill_blank",
+        "prompt": "The comparison is admittedly ___ by the fact that historical contexts rarely replicate controlled laboratory conditions.",
+        "promptTh": "เลือกคำกริยาที่แสดงการลดทอนน้ำหนักของข้อโต้แย้งอย่างแม่นยำตามแบบฉบับวิชาการ",
+        "options": ["weakened", "fortified", "elicited", "dispatched"],
+        "answer": "weakened",
+        "hint": "ใช้คู่กับ admittedly เพื่อยอมรับจุดอ่อนของข้อเปรียบเทียบ",
+        "explanationTh": "weakened by the fact that... เป็นสำนวนมาตรฐานระดับ C2 สำหรับการประเมินข้อจำกัดของหลักฐานหรืออุปมาอย่างเป็นกลาง"
+      },
+      {
+        "id": "c2-007-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence best exemplifies Band 9 meta-argumentative qualification before a contrastive pivot?",
+        "promptTh": "ประโยคใดแสดงเทคนิคการจำกัดความน่าเชื่อถือของอุปมาตนเองก่อนพลิกเข้าสู่ประเด็นหลักได้อย่างเป็น Band 9?",
+        "options": [
+          "This analogy is bad and wrong, so forget it and look at my next point.",
+          "Admittedly, this parallel is strained insofar as institutions do not evolve along biological trajectories; nevertheless, the structural persistence remains instructive.",
+          "Maybe this example is okay, or maybe not, nobody really knows for sure.",
+          "On the other hand, animals and minds are basically the exact same thing in every way."
+        ],
+        "answer": "Admittedly, this parallel is strained insofar as institutions do not evolve along biological trajectories; nevertheless, the structural persistence remains instructive.",
+        "explanationTh": "ประโยคนี้ใช้ 'Admittedly ... strained insofar as ...; nevertheless ...' เพื่อยอมรับข้อจำกัดอย่างมีวุฒิภาวะแล้วดึงประเด็นสำคัญกลับมาได้อย่างสมบูรณ์"
+      },
+      {
+        "id": "c2-007-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the tokens to form a concise Band 9 contrastive synthesis sentence.",
+        "promptTh": "เรียงกลุ่มคำให้เป็นประโยคสรุปเชิงเปรียบเทียบที่กระชับและแม่นยำ",
+        "options": [
+          "alongside",
+          "earlier layers",
+          "In the mental realm,",
+          "their transformed successors.",
+          "persist"
+        ],
+        "answer": "In the mental realm, earlier layers persist alongside their transformed successors.",
+        "explanationTh": "In the mental realm, earlier layers persist alongside their transformed successors. ใช้ prepositional framing นำหน้าและคำนามนามธรรมที่แม่นยำ"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกวางสถาปัตยกรรมสัมพันธสารระดับ IELTS Band 9 ทั้งการใช้อุปมา การยอมรับข้อจำกัด และจุดพลิกเชื่อมความจากงานของ Sigmund Freud"
+  },
+  {
+    "id": "c2-008",
+    "level": "C2",
+    "number": 8,
+    "title": "Mastery Synthesis — Reading & Thinking in Philosophy and Literature",
+    "titleTh": "การสังเคราะห์ขั้นสูงสุด: การอ่านและคิดเชิงปรัชญาและวรรณกรรม (จาก The Divided Self)",
+    "subtitle": "Synthesize rhetorical interrogation, correlative balance, and phenomenological nuance across C2 texts.",
+    "durationMin": 30,
+    "category": "Literature",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "การสังเคราะห์วาทกรรมระดับ C2: Rhetorical Interrogation, Correlative Balance และ Semantic Quotation",
+      "explanationTh": "ในบทเรียนสุดท้ายของหลักสูตร A1–C2 เรารวมทุกกลวิธีระดับสูงสุดไว้ด้วยกัน: (1) Rhetorical Interrogation แบบไล่ระดับ (How can we speak... How, even, can one say...) เพื่อตั้งคำถามต่อกรอบคิดเดิม (2) Correlative Balance (not only ... but equally ...) เพื่อขยายขอบเขตคำวิพากษ์อย่างเที่ยงตรง และ (3) Semantic Quotation ('our' world vs. 'the' world) เพื่อแยกแยะมิติเชิงอัตวิสัยออกจากโลกภววิสัย",
+      "keyPoints": [
+        "Escalating Rhetorical Questions: How can we speak... / How, even, can one say... (ตั้งคำถามซ้ำเพื่อเปิดโปงความไม่พอเพียงของทฤษฎี)",
+        "Correlative Expansion: faces not only [Theory A] but equally any theory that [Criterion] (ขยายข้อโต้แย้งจากกรณีเฉพาะสู่หลักสากล)",
+        "Contrastive Quotation Nuance: 'our' world vs. 'the' world (ใช้อัญประกาศเดี่ยวเพื่อเน้นความต่างทางความหมายเชิงปรัชญา)"
+      ],
+      "patterns": [
+        {
+          "pattern": "How, even, can one account for [Phenomenon] in terms of [Reductive Model]?",
+          "meaningTh": "กระทั่งเราจะอธิบายปรากฏการณ์นี้ในรูปของแบบจำลองที่ลดทอนเช่นนั้นได้อย่างไรกัน?"
+        },
+        {
+          "pattern": "This difficulty confronts not only [Specific School] but equally any framework abstracted from [Core Context].",
+          "meaningTh": "ความยุ่งยากนี้มิได้เผชิญอยู่เฉพาะสำนักคิดใดสำนักคิดหนึ่ง หากแต่เผชิญกับกรอบคิดใดๆ ก็ตามที่ตัดขาดจากบริบทสำคัญ"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "How, even, can one articulate self-deception merely in terms of barriers within an isolated mental apparatus?",
+        "th": "กระทั่งเราจะอธิบายการหลอกลวงตนเองในรูปของกำแพงกั้นภายในกลไกทางจิตที่ถูกตัดแยกออกมาได้อย่างไรกัน?",
+        "context": "Rhetorical Interrogation แบบไล่ระดับ (How, even, can one ...?)"
+      },
+      {
+        "en": "This impasse confronts not only classical metapsychology but equally any account abstracted from human relatedness.",
+        "th": "ทางตันนี้มิได้เผชิญอยู่เฉพาะอภิปรัชญาจิตวิทยาดั้งเดิม หากแต่เผชิญกับคำอธิบายใดๆ ก็ตามที่ตัดแยกมนุษย์ออกจากความสัมพันธ์",
+        "context": "not only ... but equally ... เพื่อยกระดับคำวิพากษ์สู่หลักทั่วไป"
+      },
+      {
+        "en": "There is a sense in which 'our' world perishes with us, even as 'the' world endures indefinitely.",
+        "th": "ในแง่หนึ่ง 'โลกของเรา' ย่อมดับสูญไปพร้อมกับเรา แม้ว่า 'โลก' โดยรวมจะยังคงดำรงอยู่สืบไปอย่างไม่มีกำหนดก็ตาม",
+        "context": "Semantic Quotation ระหว่างโลกเชิงประสบการณ์ส่วนบุคคลกับโลกภววิสัย"
+      }
+    ],
+    "articleId": "c2-lib-060",
+    "comprehension": [
+      {
+        "id": "c2-008-c1",
+        "type": "comprehension",
+        "prompt": "What fundamental limitation does R.D. Laing identify in classical Freudian metapsychology and similar theories?",
+        "promptTh": "อาร์. ดี. เลียง ชี้ข้อจำกัดพื้นฐานใดในอภิปรัชญาจิตวิทยาแบบฟรอยด์ดั้งเดิมและทฤษฎีที่คล้ายกัน?",
+        "options": [
+          "They overemphasize existential philosophy at the expense of biology",
+          "They begin with human beings or mental parts abstracted from lived relationships with others in the world",
+          "They rely too heavily on personal literary diaries rather than logic",
+          "They deny that internal or external objects ever exist in thought"
+        ],
+        "answer": "They begin with human beings or mental parts abstracted from lived relationships with others in the world",
+        "explanationTh": "ประโยค s4 ระบุว่าความยุ่งยากนี้เผชิญกับ 'any theory that begins with man or a part of man abstracted from his relation with the other in his world.'"
+      },
+      {
+        "id": "c2-008-c2",
+        "type": "comprehension",
+        "prompt": "What distinction does Laing convey by contrasting \"'our' world\" with \"'the' world\" in sentence 5?",
+        "promptTh": "เลียงสื่อถึงความแตกต่างใดจากการเปรียบเทียบระหว่าง \"'our' world\" กับ \"'the' world\" ในประโยคที่ 5?",
+        "options": [
+          "Individual subjective experience and personal meaning die with the person, while the shared objective world continues without them",
+          "Private property disappears when a person moves to another country",
+          "Language cannot distinguish between singular and plural pronouns",
+          "Existential philosophy rejects the existence of an external world altogether"
+        ],
+        "answer": "Individual subjective experience and personal meaning die with the person, while the shared objective world continues without them",
+        "explanationTh": "ใน s5 เลียงอธิบายว่าเราเป็นตัวของตัวเองได้ในและผ่านโลกของเรา ดังนั้นในแง่หนึ่งโลกเชิงประสบการณ์ส่วนตัวของเราจะดับสูญไปพร้อมกับเรา แม้ว่าโลกโดยรวม (the world) จะดำเนินต่อไปก็ตาม"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c2-008-p1",
+        "type": "fill_blank",
+        "prompt": "This limitation confronts not only classical behaviorism ___ equally any framework that abstracts cognition from lived context.",
+        "promptTh": "เลือกคำเชื่อมคู่ (correlative conjunction) ที่สอดคล้องกับ not only ... equally",
+        "options": ["but", "nor", "and", "yet"],
+        "answer": "but",
+        "hint": "โครงสร้าง correlative: not only X ___ equally Y",
+        "explanationTh": "ในบทความใช้รูป 'not only classical Freudian metapsychology but equally any theory...' เพื่อเชื่อมน้ำหนักที่เท่าเทียมกันทั้งสองส่วน"
+      },
+      {
+        "id": "c2-008-p2",
+        "type": "multiple_choice",
+        "prompt": "Why does the author place single quotation marks around 'our' and 'the' in \"'our' world will die with us although 'the' world will go on without us\"?",
+        "promptTh": "เหตุใดผู้เขียนจึงใส่อัญประกาศเดี่ยวครอบคำว่า 'our' และ 'the' ในประโยคดังกล่าว?",
+        "options": [
+          "To indicate that both words were misspelled in an older manuscript",
+          "To signal a casual, colloquial tone unsuitable for formal philosophy",
+          "To sharpen the conceptual contrast between subjective, first-person lived reality and impersonal external reality",
+          "To quote a famous poem about astronomy verbatim"
+        ],
+        "answer": "To sharpen the conceptual contrast between subjective, first-person lived reality and impersonal external reality",
+        "explanationTh": "การเน้นคำว่า 'our' และ 'the' ด้วยอัญประกาศเป็นการดึงความสนใจทางมโนทัศน์ให้เห็นช่องว่างระหว่างโลกแห่งประสบการณ์ส่วนบุคคลกับโลกภววิสัยภายนอก"
+      },
+      {
+        "id": "c2-008-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the clauses to synthesize Laing's existential insight.",
+        "promptTh": "เรียงกลุ่มคำให้เป็นประโยคสังเคราะห์แนวคิดเชิงอัตถิภาวนิยมของเลียง",
+        "options": [
+          "lived relation",
+          "only through our",
+          "We become ourselves",
+          "to the world."
+        ],
+        "answer": "We become ourselves only through our lived relation to the world.",
+        "explanationTh": "We become ourselves + only through our + lived relation + to the world. สื่อแก่นความคิดว่าตัวตนไม่อาจแยกขาดจากความสัมพันธ์กับโลกและผู้อื่น"
+      }
+    ],
+    "reviewSummaryTh": "ยินดีด้วยกับการสำเร็จหลักสูตร A1–C2 อย่างสมบูรณ์! คุณได้สังเคราะห์ทักษะการอ่าน การคิดเชิงวิพากษ์ และวาทกรรมภาษาอังกฤษระดับ C2 / IELTS Band 9 ผ่านงานปรัชญาและวรรณกรรมของ Spinoza, Aristotle, Kant, Freire, Freud, Deleuze และ R.D. Laing"
   }
 ]

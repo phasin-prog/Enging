@@ -197,5 +197,528 @@
       }
     ],
     "reviewSummaryTh": "จบระดับ A2 แล้ว! คุณสามารถอธิบายเหตุผล วิธีการ และเปรียบเทียบแนวคิดในชีวิตประจำวันได้อย่างเป็นระบบ"
+  },
+  {
+    "id": "a2-004",
+    "level": "A2",
+    "number": 4,
+    "title": "Life Experience & Past-to-Present",
+    "titleTh": "การใช้ Present Perfect เล่าประสบการณ์ (have/has + V3)",
+    "subtitle": "Talk about life experiences and things you have or have never done.",
+    "durationMin": 15,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "โครงสร้าง Present Perfect (have/has + V3) กับ ever / never / before",
+      "explanationTh": "เมื่อต้องการเล่าประสบการณ์ในชีวิตโดยไม่ระบุเวลาที่แน่นอนว่าเกิดขึ้นเมื่อไร ให้ใช้ 'have/has + กริยาช่อง 3 (V3)' หากต้องการถามว่า 'เคย...ไหม' ใช้ 'Have/Has + ประธาน + ever + V3?' และถ้าไม่เคยทำมาก่อนใช้ 'have/has never + V3 ... before'",
+      "keyPoints": [
+        "I / You / We / They + have (never) + V3",
+        "He / She / It + has (never) + V3",
+        "คำถาม: Have you ever + V3? (คุณเคย...ไหม)"
+      ],
+      "patterns": [
+        { "pattern": "S + have/has + never + V3 + before", "meaningTh": "ไม่เคยทำสิ่งนี้มาก่อนเลย" },
+        { "pattern": "Have/Has + S + ever + V3?", "meaningTh": "...เคยทำสิ่งนี้บ้างไหม?" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "These studies take people who have never meditated before.",
+        "th": "งานวิจัยเหล่านี้นำผู้ที่ไม่เคยฝึกสมาธิมาก่อนมาเข้าร่วม",
+        "context": "have never + V3 (meditated) + before บอกประสบการณ์ที่ไม่เคยทำมาก่อน"
+      },
+      {
+        "en": "She has noticed a positive change in her focus.",
+        "th": "เธอสังเกตเห็นการเปลี่ยนแปลงที่ดีขึ้นในสมาธิของเธอ",
+        "context": "She (เอกพจน์) ใช้ has + V3 (noticed)"
+      }
+    ],
+    "articleId": "a2-lib-011",
+    "comprehension": [
+      {
+        "id": "a2-004-c1",
+        "type": "comprehension",
+        "prompt": "Who participated in the meditation studies described in the passage?",
+        "promptTh": "ใครคือผู้เข้าร่วมในการศึกษาเรื่องการฝึกสมาธิตามบทความ?",
+        "options": [
+          "Only experienced monks",
+          "People who have never meditated before, even skeptical folks",
+          "Professional athletes only",
+          "Children under ten years old"
+        ],
+        "answer": "People who have never meditated before, even skeptical folks",
+        "explanationTh": "บทความระบุว่า 'These studies take people who have never meditated before—even folks who are skeptical of the whole thing...'"
+      },
+      {
+        "id": "a2-004-c2",
+        "type": "comprehension",
+        "prompt": "How much meditation practice led to improved attention and self-control in one study?",
+        "promptTh": "การฝึกสมาธินานเท่าใดที่ทำให้งานวิจัยชิ้นหนึ่งพบว่าสมาธิและการควบคุมตนเองดีขึ้น?",
+        "options": [
+          "A whole lifetime",
+          "Just three hours of meditation practice",
+          "Ten years of daily study",
+          "Thirty minutes once a year"
+        ],
+        "answer": "Just three hours of meditation practice",
+        "explanationTh": "บทความระบุว่า 'One study found that just three hours of meditation practice led to improved attention and self-control.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-004-p1",
+        "type": "fill_blank",
+        "prompt": "They ___ never meditated before, so the technique feels new.",
+        "promptTh": "เลือกกริยาช่วยที่สอดคล้องกับประธานพหูพจน์ (They)",
+        "options": ["has", "have", "are", "did"],
+        "answer": "have",
+        "explanationTh": "ประธานพหูพจน์ (They) ในโครงสร้าง Present Perfect ใช้ have + never + V3"
+      },
+      {
+        "id": "a2-004-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคคำถามที่ถูกต้อง",
+        "options": ["tried", "you", "Have", "meditation", "ever"],
+        "answer": "Have you ever tried meditation",
+        "explanationTh": "โครงสร้างคำถามประสบการณ์: Have + subject (you) + ever + V3 (tried) + object (meditation)"
+      },
+      {
+        "id": "a2-004-p3",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษ: 'เธอเคยฝึกสมาธิมาก่อน'",
+        "promptTh": "ใช้คำว่า She, has, meditated, before",
+        "answer": "She has meditated before.",
+        "acceptedAnswers": ["She has meditated before", "she has meditated before.", "she has meditated before"],
+        "explanationTh": "She (เอกพจน์) + has + meditated (V3) + before."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Present Perfect (have/has + V3) ร่วมกับ ever, never และ before เพื่อเล่าประสบการณ์จากอดีตจนถึงปัจจุบัน"
+  },
+  {
+    "id": "a2-005",
+    "level": "A2",
+    "number": 5,
+    "title": "Comparatives & Superlatives",
+    "titleTh": "การเปรียบเทียบขั้นกว่าและขั้นสุดอย่างมีเหตุผล",
+    "subtitle": "Compare two ideas and highlight the most important point clearly.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "การใช้ขั้นกว่า (-er / more ... than) และขั้นสุด (the -est / the most ...)",
+      "explanationTh": "เมื่อเปรียบเทียบสิ่งของหรือแนวคิด 2 อย่าง ใช้ขั้นกว่า (adj-er + than หรือ more + adj + than) เช่น simpler, better และเมื่อต้องการชี้ให้เห็นสิ่งที่เป็นที่สุดในกลุ่ม ใช้ขั้นสุด (the + adj-est หรือ the most + adj/adv) เช่น the most commonly used words",
+      "keyPoints": [
+        "คำสั้นเติม -er / -est: simple -> simpler -> the simplest",
+        "คำยาวใช้ more / the most: more useful, the most commonly used",
+        "คำเปลี่ยนรูปพิเศษ: good -> better -> the best"
+      ],
+      "patterns": [
+        { "pattern": "A is [adj-er / more adj] than B.", "meaningTh": "A มีลักษณะ...กว่า B" },
+        { "pattern": "the most [adj/adv] + Noun", "meaningTh": "คำนามที่...ที่สุด" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "It includes the most commonly used Thai words.",
+        "th": "มันรวบรวมคำภาษาไทยที่ใช้บ่อยที่สุดไว้ด้วย",
+        "context": "the most + commonly used เป็นขั้นสุด (Superlative)"
+      },
+      {
+        "en": "Examples help the user get a better sense of how words function.",
+        "th": "ตัวอย่างช่วยให้ผู้ใช้เข้าใจการทำงานของคำได้ดียิ่งขึ้น",
+        "context": "better เป็นขั้นกว่าของ good"
+      }
+    ],
+    "articleId": "a2-lib-004",
+    "comprehension": [
+      {
+        "id": "a2-005-c1",
+        "type": "comprehension",
+        "prompt": "Why does the dictionary provide specific examples of usage?",
+        "promptTh": "ทำไมพจนานุกรมจึงให้ตัวอย่างการใช้งานเฉพาะเจาะจง?",
+        "options": [
+          "To make the book heavier",
+          "To help the user get a better sense of how Thai words function",
+          "To replace all English words",
+          "To teach European grammar rules"
+        ],
+        "answer": "To help the user get a better sense of how Thai words function",
+        "explanationTh": "บทความระบุว่า 'To help the user get a better sense of how different Thai words function, there are also a number of specific examples of usage provided.'"
+      },
+      {
+        "id": "a2-005-c2",
+        "type": "comprehension",
+        "prompt": "Why is basic Thai structure described as simple compared to some European languages?",
+        "promptTh": "ทำไมโครงสร้างพื้นฐานของภาษาไทยจึงเรียบง่ายเมื่อเทียบกับภาษายุโรปบางภาษา?",
+        "options": [
+          "Because Thai has only ten words",
+          "Because nouns have no plural forms or gender, and verbs are not conjugated",
+          "Because Thai uses the Roman alphabet",
+          "Because Thai has no idioms or slang"
+        ],
+        "answer": "Because nouns have no plural forms or gender, and verbs are not conjugated",
+        "explanationTh": "บทความระบุว่า 'Nouns do not have plural forms or gender. Verbs are not conjugated for tenses, plurals, or genders.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-005-p1",
+        "type": "fill_blank",
+        "prompt": "Usage examples give learners a ___ sense of how words work.",
+        "promptTh": "เลือกรูปขั้นกว่าของ good",
+        "options": ["good", "better", "best", "more good"],
+        "answer": "better",
+        "explanationTh": "good เมื่อเป็นขั้นกว่าต้องเปลี่ยนรูปเป็น better (ไม่ใช้ more good)"
+      },
+      {
+        "id": "a2-005-p2",
+        "type": "multiple_choice",
+        "prompt": "Which phrase correctly uses a superlative for high-frequency vocabulary?",
+        "promptTh": "เลือกวลีที่ใช้รูปขั้นสุด (Superlative) ได้ถูกต้อง",
+        "options": [
+          "the more commonly used words",
+          "the most commonly used words",
+          "most commoner used words",
+          "the used most common words"
+        ],
+        "answer": "the most commonly used words",
+        "explanationTh": "ขั้นสุดใช้ the most + adverb/adjective: the most commonly used words"
+      },
+      {
+        "id": "a2-005-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคเปรียบเทียบที่ถูกต้อง",
+        "options": ["than", "Thai grammar", "many European languages", "simpler", "is"],
+        "answer": "Thai grammar is simpler than many European languages",
+        "explanationTh": "Subject (Thai grammar) + is + comparative (simpler) + than + many European languages"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้คำคุณศัพท์ขั้นกว่า (better, simpler) และขั้นสุด (the most...) เพื่อเปรียบเทียบและให้เหตุผลอย่างชัดเจน"
+  },
+  {
+    "id": "a2-006",
+    "level": "A2",
+    "number": 6,
+    "title": "Future Intentions & Predictions",
+    "titleTh": "การพูดถึงความตั้งใจและการคาดการณ์ (will vs going to)",
+    "subtitle": "Express commitments, plans, and predictions with 'will' and 'going to'.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "ความแตกต่างระหว่าง will (คำมั่น/ตัดสินใจทันที) และ be going to (แผนที่ตั้งใจไว้)",
+      "explanationTh": "ในภาษาอังกฤษ เราใช้ 'will / won't + V.inf' เพื่อบอกความมุ่งมั่น คำสัญญา หรือการคาดการณ์ทั่วไป และใช้ 'am/is/are + going to + V.inf' เพื่อบอกแผนการหรือความตั้งใจที่คิดเตรียมไว้ล่วงหน้าแล้ว",
+      "keyPoints": [
+        "I will / I won't + V.inf: แสดงความตั้งใจเด็ดเดี่ยว คำสัญญา หรือการคาดการณ์",
+        "be going to + V.inf: แผนการที่วางไว้แล้ว (เช่น I am going to practice tonight.)",
+        "won't ย่อมาจาก will not (เช่น I won't give up.)"
+      ],
+      "patterns": [
+        { "pattern": "S + will / won't + V.inf", "meaningTh": "จะ / จะไม่... (คำมั่นหรือคาดการณ์)" },
+        { "pattern": "S + am/is/are + going to + V.inf", "meaningTh": "กำลังจะ / ตั้งใจว่าจะ... (แผนที่วางไว้)" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Whatever your 'I will' and 'I won't' challenges are, breath focus boosts willpower.",
+        "th": "ไม่ว่าความท้าทายแบบ 'ฉันจะทำ' และ 'ฉันจะไม่ทำ' ของคุณคืออะไร การจดจ่อลมหายใจช่วยเพิ่มพลังใจได้",
+        "context": "I will / I won't ใช้บอกความมุ่งมั่นและการยับยั้งใจ"
+      },
+      {
+        "en": "I am going to try this five-minute meditation before work.",
+        "th": "ฉันตั้งใจว่าจะลองฝึกสมาธิ 5 นาทีนี้ก่อนเริ่มงาน",
+        "context": "am going to + try บอกแผนที่วางไว้แล้ว"
+      }
+    ],
+    "articleId": "a2-lib-022",
+    "comprehension": [
+      {
+        "id": "a2-006-c1",
+        "type": "comprehension",
+        "prompt": "How does the brain adapt to regular mental exercise according to the passage?",
+        "promptTh": "ตามบทความ สมองปรับตัวต่อการฝึกฝนสม่ำเสมออย่างไร?",
+        "options": [
+          "It stops changing after childhood",
+          "It adapts like muscles, getting bigger and faster",
+          "It becomes slower over time",
+          "It only responds to physical running"
+        ],
+        "answer": "It adapts like muscles, getting bigger and faster",
+        "explanationTh": "บทความระบุว่า 'The brain appears to adapt to exercise in the same way that muscles do, getting both bigger and faster...'"
+      },
+      {
+        "id": "a2-006-c2",
+        "type": "comprehension",
+        "prompt": "What does breath focus teach the mind to handle?",
+        "promptTh": "การจดจ่อกับลมหายใจสอนให้จิตใจรับมือกับอะไร?",
+        "options": [
+          "Only loud noises outside",
+          "Both inner distractions and outer temptations",
+          "Complex math equations",
+          "Sleeping for twelve hours"
+        ],
+        "answer": "Both inner distractions and outer temptations",
+        "explanationTh": "บทความระบุว่า 'It reduces stress and teaches the mind how to handle both inner distractions (cravings, worries, desires) and outer temptations (sounds, sights, and smells).'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-006-p1",
+        "type": "fill_blank",
+        "prompt": "I ___ practice breath focus for five minutes every morning.",
+        "promptTh": "เลือกโครงสร้าง be going to เพื่อบอกแผนที่ตั้งใจไว้",
+        "options": ["am going to", "going to", "will to", "am will"],
+        "answer": "am going to",
+        "explanationTh": "หลังประธาน I ต้องใช้ am going to + V.inf (am going to practice)"
+      },
+      {
+        "id": "a2-006-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence expresses a firm personal commitment using 'will / won't'?",
+        "promptTh": "เลือกประโยคที่แสดงความมุ่งมั่นด้วย will หรือ won't ได้ถูกต้อง",
+        "options": [
+          "I won't giving up when I feel stressed.",
+          "I won't give up when I feel stressed.",
+          "I not will give up when I feel stressed.",
+          "I am won't give up when I feel stressed."
+        ],
+        "answer": "I won't give up when I feel stressed.",
+        "explanationTh": "หลัง will / won't ต้องตามด้วยกริยาไม่ผัน (V.inf): I won't give up..."
+      },
+      {
+        "id": "a2-006-p3",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษ: 'ฉันจะฝึกสมาธิทุกวัน'",
+        "promptTh": "ใช้คำว่า I, will, practice, meditation, every day",
+        "answer": "I will practice meditation every day.",
+        "acceptedAnswers": ["I will practice meditation every day", "i will practice meditation every day.", "i will practice meditation every day"],
+        "explanationTh": "I + will + practice + meditation + every day."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกแยกใช้ will/won't สำหรับคำมั่นและการคาดการณ์ กับ be going to สำหรับแผนที่ตั้งใจไว้แล้ว"
+  },
+  {
+    "id": "a2-007",
+    "level": "A2",
+    "number": 7,
+    "title": "Passive Voice Basics",
+    "titleTh": "พื้นฐานประโยคถูกกระทำ (is/are/was + V3)",
+    "subtitle": "Focus on the action or system rather than who performs it.",
+    "durationMin": 15,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 2
+    },
+    "learn": {
+      "titleTh": "โครงสร้าง Passive Voice (S + is/am/are/was/were + V3)",
+      "explanationTh": "เมื่อเราต้องการเน้น 'สิ่งที่ถูกกระทำ' หรืออธิบายระบบ กฎ และกระบวนการโดยไม่ต้องเน้นว่าใครเป็นคนทำ เราใช้ Passive Voice โดยวาง Verb to be (is/are สำหรับปัจจุบัน หรือ was/were สำหรับอดีต) ตามด้วยกริยาช่อง 3 (V3)",
+      "keyPoints": [
+        "ปัจจุบัน (เอกพจน์/พหูพจน์): is / are + V3 (เช่น is used, are indicated)",
+        "อดีต (เอกพจน์/พหูพจน์): was / were + V3 (เช่น was written)",
+        "ใส่เครื่องมือหรือวิธีการด้วย with / by: indicated with time words"
+      ],
+      "patterns": [
+        { "pattern": "S + is/are + V3 (+ with/by ...)", "meaningTh": "ประธานถูก... (ในปัจจุบัน / เป็นข้อเท็จจริงทั่วไป)" },
+        { "pattern": "S + was/were + V3 (+ by ...)", "meaningTh": "ประธานถูก... (ในอดีต)" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Tenses are indicated with simple 'time words'.",
+        "th": "กาล (Tense) ถูกแสดงด้วย 'คำบอกเวลา' อย่างง่ายๆ",
+        "context": "Tenses (พหูพจน์) + are indicated (are + V3)"
+      },
+      {
+        "en": "The romanization system is used to represent the sounds of Thai.",
+        "th": "ระบบถอดเสียงอักษรโรมันถูกนำมาใช้เพื่อแทนเสียงของภาษาไทย",
+        "context": "system (เอกพจน์) + is used (is + V3)"
+      }
+    ],
+    "articleId": "a2-lib-005",
+    "comprehension": [
+      {
+        "id": "a2-007-c1",
+        "type": "comprehension",
+        "prompt": "How are tenses shown in Thai according to the passage?",
+        "promptTh": "ตามบทความ กาล (Tense) ในภาษาไทยแสดงให้เห็นได้อย่างไร?",
+        "options": [
+          "By changing verb endings",
+          "With simple 'time words'",
+          "By adding question marks",
+          "By reversing subject and object"
+        ],
+        "answer": "With simple 'time words'",
+        "explanationTh": "บทความระบุว่า 'Tenses are indicated with simple “time words”.'"
+      },
+      {
+        "id": "a2-007-c2",
+        "type": "comprehension",
+        "prompt": "Why is the romanization system used in this dictionary?",
+        "promptTh": "ทำไมจึงใช้ระบบอักษรโรมันในพจนานุกรมเล่มนี้?",
+        "options": [
+          "To replace Thai tones completely",
+          "To represent the sounds and tones of Thai",
+          "To remove all vowels",
+          "To make Thai alphabetical like English"
+        ],
+        "answer": "To represent the sounds and tones of Thai",
+        "explanationTh": "บทความระบุว่า 'In this dictionary, the romanization system is used to represent the sounds and tones of Thai...'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-007-p1",
+        "type": "fill_blank",
+        "prompt": "In Thai, tenses ___ indicated with simple time words.",
+        "promptTh": "เลือก Verb to be ที่สอดคล้องกับ tenses (พหูพจน์)",
+        "options": ["is", "are", "was", "be"],
+        "answer": "are",
+        "explanationTh": "tenses เป็นพหูพจน์และเป็นข้อเท็จจริงทั่วไป จึงใช้ are + V3 (are indicated)"
+      },
+      {
+        "id": "a2-007-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยค Passive ในอดีตที่ถูกต้อง",
+        "options": ["written", "The dictionary", "for beginners", "was"],
+        "answer": "The dictionary was written for beginners",
+        "explanationTh": "Subject (The dictionary) + was + V3 (written) + for beginners"
+      },
+      {
+        "id": "a2-007-p3",
+        "type": "writing",
+        "prompt": "Write the passive sentence: 'This system is used to represent sounds.'",
+        "promptTh": "ฝึกเขียนประโยค Passive Voice: ระบบนี้ถูกใช้เพื่อแทนเสียง",
+        "answer": "This system is used to represent sounds.",
+        "acceptedAnswers": ["This system is used to represent sounds", "this system is used to represent sounds.", "this system is used to represent sounds"],
+        "explanationTh": "This system + is used (is + V3) + to represent sounds."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้เรียนรู้การสร้างประโยค Passive Voice (is/are/was + V3) เพื่ออธิบายระบบและกระบวนการอย่างชัดเจน"
+  },
+  {
+    "id": "a2-008",
+    "level": "A2",
+    "number": 8,
+    "title": "Advice, Obligation & Necessity",
+    "titleTh": "การให้คำแนะนำและบอกความจำเป็น (should / must / have to)",
+    "subtitle": "Express advice, strong rules, and what is not necessary.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ should (ควร), must (ต้องอย่างยิ่ง) และ have to (จำเป็นต้อง)",
+      "explanationTh": "เมื่อต้องการแนะนำว่าอะไรดีหรือเหมาะสม ใช้ 'should + V.inf' หากเป็นข้อเตือนใจสำคัญหรือข้อบังคับที่ผู้พูดเน้นย้ำ ใช้ 'must + V.inf' และหากเป็นความจำเป็นทั่วไปตามสถานการณ์ ใช้ 'have to / has to + V.inf' (รูปปฏิเสธคือ don't/doesn't have to แปลว่า ไม่จำเป็นต้อง)",
+      "keyPoints": [
+        "should / should not (shouldn't) + V.inf: คำแนะนำ (ควร / ไม่ควร)",
+        "must + V.inf: ข้อบังคับหรือข้อเตือนใจสำคัญ (ต้อง)",
+        "have to / don't have to + V.inf: จำเป็นต้อง / ไม่จำเป็นต้อง"
+      ],
+      "patterns": [
+        { "pattern": "S + should / shouldn't + V.inf", "meaningTh": "ควร / ไม่ควร..." },
+        { "pattern": "S + must + V.inf", "meaningTh": "ต้อง... (อย่างเคร่งครัด)" },
+        { "pattern": "S + have to / don't have to + V.inf", "meaningTh": "จำเป็นต้อง / ไม่จำเป็นต้อง..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "We must watch that we do not earn hostility.",
+        "th": "เราต้องระมัดระวังไม่ให้การกระทำของเราสร้างความเป็นศัตรู",
+        "context": "must + watch เน้นย้ำสิ่งที่ต้องระวังอย่างจริงจัง"
+      },
+      {
+        "en": "People should admire our way of life and find it understandable.",
+        "th": "ผู้คนควรชื่นชมวิถีชีวิตของเราและเห็นว่ามันเข้าใจได้",
+        "context": "should + admire แสดงข้อเสนอแนะหรือมาตรฐานที่ควรเป็น"
+      }
+    ],
+    "articleId": "a2-lib-016",
+    "comprehension": [
+      {
+        "id": "a2-008-c1",
+        "type": "comprehension",
+        "prompt": "According to Seneca, what should one's life be?",
+        "promptTh": "ตามแนวคิดของเซเนกา ชีวิตของคนเราควรเป็นอย่างไร?",
+        "options": [
+          "Completely isolated from everyone",
+          "A compromise between the ideal and popular morality",
+          "Full of expensive gold dishes",
+          "Always hostile to neighbors"
+        ],
+        "answer": "A compromise between the ideal and popular morality",
+        "explanationTh": "บทความระบุว่า 'one’s life should be a compromise between the ideal and the popular morality.'"
+      },
+      {
+        "id": "a2-008-c2",
+        "type": "comprehension",
+        "prompt": "How does Seneca describe the simple way of life?",
+        "promptTh": "เซเนกาอธิบายวิถีชีวิตที่เรียบง่ายไว้อย่างไร?",
+        "options": [
+          "It must be painful and rude",
+          "It calls for simple living, not penance or crudeness",
+          "It requires avoiding all normal food",
+          "It means copying every bad habit"
+        ],
+        "answer": "It calls for simple living, not penance or crudeness",
+        "explanationTh": "บทความระบุว่า 'Philosophy calls for simple living, not for doing penance, and the simple way of life need not be a crude one.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-008-p1",
+        "type": "fill_blank",
+        "prompt": "People ___ admire our way of life, yet still find it understandable.",
+        "promptTh": "เลือกคำกริยาช่วยเพื่อแสดงสิ่งที่ควรจะเป็น",
+        "options": ["should", "have", "are", "musted"],
+        "answer": "should",
+        "explanationTh": "ใช้ should + V.inf (should admire) เพื่อบอกสิ่งที่ควรเป็นหรือคำแนะนำ"
+      },
+      {
+        "id": "a2-008-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses a modal of strong obligation correctly?",
+        "promptTh": "เลือกประโยคที่ใช้ must แสดงความจำเป็นอย่างยิ่งได้ถูกต้อง",
+        "options": [
+          "We must to watch our actions carefully.",
+          "We must watch our actions carefully.",
+          "We must watching our actions carefully.",
+          "We are must watch our actions carefully."
+        ],
+        "answer": "We must watch our actions carefully.",
+        "explanationTh": "must เป็น modal verb ตามด้วยกริยาไม่ผัน (V.inf) ทันที โดยไม่ต้องใส่ to"
+      },
+      {
+        "id": "a2-008-p3",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษ: 'เราต้องฝึกฝนทุกวัน'",
+        "promptTh": "ใช้คำว่า We, have to, practice, every day",
+        "answer": "We have to practice every day.",
+        "acceptedAnswers": ["We have to practice every day", "we have to practice every day.", "we have to practice every day"],
+        "explanationTh": "We + have to + practice + every day."
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ A2 แล้ว! คุณสามารถใช้ should, must และ have to เพื่อแนะนำและสื่อสารความจำเป็นได้อย่างแม่นยำ"
   }
 ]

@@ -196,5 +196,535 @@
       }
     ],
     "reviewSummaryTh": "จบระดับ B1 แล้ว! คุณสามารถอ่านบทความจิตวิทยาและปรัชญาร่วมสมัยพร้อมเข้าใจโครงสร้าง Relative Clauses ได้อย่างแม่นยำ"
+  },
+  {
+    "id": "b1-004",
+    "level": "B1",
+    "number": 4,
+    "title": "Second Conditional & Hypothetical Reflection",
+    "titleTh": "ประโยคเงื่อนไขสมมติและการสะท้อนคิดเชิงทฤษฎี (If + V2, would + V)",
+    "subtitle": "Imagine contrary-to-fact scenarios using Second Conditional and formal inversion.",
+    "durationMin": 20,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ Second Conditional (If + V2, would/could + V1) เพื่อสมมติสิ่งที่ต่างจากความจริง",
+      "explanationTh": "ในการคิดวิเคราะห์เชิงจิตวิทยาและปรัชญา เรามักตั้งสมมติฐานว่า 'หากสิ่งหนึ่งไม่เป็นเช่นนี้ ผลลัพธ์จะเป็นอย่างไร' ด้วยโครงสร้าง Second Conditional (If + S + V2, S + would/could + V1) และในงานเขียนเชิงวิชาการยังพบแบบละ If ด้วยการกลับรูป 'Were it not for + คำนาม, ...' (หากปราศจากสิ่งนี้...)",
+      "keyPoints": [
+        "If + Subject + V2 (past simple / were), Subject + would / could + V1",
+        "ใช้ were กับทุกประธานในภาษาเขียนเชิงสมมติ (เช่น If it were not for...)",
+        "รูปทางการแบบละ If: Were it not for + [Noun], no psychologist could predict..."
+      ],
+      "patterns": [
+        { "pattern": "If + S + V2, S + would / could + V1.", "meaningTh": "ถ้า... (สมมติไม่จริงในปัจจุบัน) ก็คงจะ..." },
+        { "pattern": "Were it not for + N, S + could/would + V1.", "meaningTh": "หากปราศจาก N ก็คงไม่อาจ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "If a psychologist ignored future goals, he would misunderstand human behavior.",
+        "th": "หากนักจิตวิทยามองข้ามเป้าหมายในอนาคต เขาคงเข้าใจพฤติกรรมมนุษย์คลาดเคลื่อน",
+        "context": "Second Conditional: If + V2 (ignored), would + V1 (misunderstand)"
+      },
+      {
+        "en": "Were it not for this unity, no psychologist could predict human behavior.",
+        "th": "หากปราศจากเอกภาพนี้ นักจิตวิทยาคนใดก็ไม่อาจทำนายพฤติกรรมมนุษย์ได้",
+        "context": "รูปสมมติแบบทางการในบทความของ Alfred Adler (= If it were not for this unity...)"
+      }
+    ],
+    "articleId": "b1-lib-013",
+    "comprehension": [
+      {
+        "id": "b1-004-c1",
+        "type": "comprehension",
+        "prompt": "According to the passage, who considered the unity of human personality essential long before Adler?",
+        "promptTh": "ตามบทความ ใครถือว่าเอกภาพของบุคลิกภาพมนุษย์เป็นสิ่งสำคัญมานานก่อนยุคของแอดเลอร์?",
+        "options": [
+          "Modern computer scientists",
+          "The Greek dramatists",
+          "Freud's earliest students",
+          "Twentieth-century economists"
+        ],
+        "answer": "The Greek dramatists",
+        "explanationTh": "บทความระบุว่า 'The Greek dramatists considered this unity essential long before the birth of Christ.'"
+      },
+      {
+        "id": "b1-004-c2",
+        "type": "comprehension",
+        "prompt": "What would happen if this unity of personality did not exist?",
+        "promptTh": "จะเกิดอะไรขึ้นหากปราศจากเอกภาพของบุคลิกภาพมนุษย์นี้?",
+        "options": [
+          "Children would never need guidance",
+          "Poets would stop writing novels",
+          "No psychologist could predict human behavior",
+          "Every case protocol would become shorter"
+        ],
+        "answer": "No psychologist could predict human behavior",
+        "explanationTh": "บทความใช้ประโยคเงื่อนไขสมมติว่า 'Were it not for this unity, no psychologist could predict human behavior...'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-004-p1",
+        "type": "fill_blank",
+        "prompt": "If a psychologist ___ a child's life pattern clearly, he could guide the child more effectively.",
+        "promptTh": "เลือกกริยาช่อง 2 (Past Simple) เพื่อสร้างประโยคเงื่อนไขสมมติ Second Conditional",
+        "options": ["understand", "understood", "understands", "will understand"],
+        "answer": "understood",
+        "explanationTh": "Second Conditional ใช้ If + S + V2 (understood), S + could/would + V1 (could guide)"
+      },
+      {
+        "id": "b1-004-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคเงื่อนไขสมมติแบบทางการให้ถูกต้อง",
+        "options": ["no one", "this unity,", "not for", "behavior", "Were it", "could predict"],
+        "answer": "Were it not for this unity, no one could predict behavior",
+        "explanationTh": "Were it not for + คำนาม + , + ประธาน + could/would + V1"
+      },
+      {
+        "id": "b1-004-p3",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the Second Conditional for hypothetical reflection?",
+        "promptTh": "ข้อใดใช้โครงสร้าง Second Conditional ได้ถูกต้องตามหลักไวยากรณ์?",
+        "options": [
+          "If people had no unity, behavior will be impossible to understand.",
+          "If people have no unity, behavior would be impossible to understand.",
+          "If people had no unity, behavior would be impossible to understand.",
+          "If people would have no unity, behavior was impossible to understand."
+        ],
+        "answer": "If people had no unity, behavior would be impossible to understand.",
+        "explanationTh": "Second Conditional ต้องใช้ If + V2 (had) คู่กับ would + V1 (would be)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Second Conditional (If + V2, would/could + V) และรูปแบบทางการ Were it not for... เพื่อสะท้อนสมมติฐานทางจิตวิทยา"
+  },
+  {
+    "id": "b1-005",
+    "level": "B1",
+    "number": 5,
+    "title": "Reported Speech & Attributing Ideas",
+    "titleTh": "การรายงานคำพูดและการอ้างอิงแนวคิดของผู้เขียน (Reported Speech)",
+    "subtitle": "Report statements and attribute arguments clearly using reporting verbs.",
+    "durationMin": 20,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ Reporting Verbs และการเปลี่ยนคำพูดตรงเป็น Reported Speech",
+      "explanationTh": "ในการอ่านบทวิจารณ์วรรณกรรมและบทความวิชาการ เราต้องแยกให้ออกว่าประโยคใดเป็นคำพูดตรง (Direct Speech) และประโยคใดเป็นการรายงานหรืออ้างอิงแนวคิด (Reported Speech / Attribution) โดยใช้กริยาเช่น tells us that, comments on, argues that พร้อมปรับ tense และสรรพนามให้สอดคล้องกัน",
+      "keyPoints": [
+        "Direct Quote: The narrator tells us, \"[Raskolnikov] was hopelessly in debt...\"",
+        "Indirect Reported Speech: The narrator told us that Raskolnikov was hopelessly in debt.",
+        "Attributing Ideas: [Author] comments on / argues that / claims that..."
+      ],
+      "patterns": [
+        { "pattern": "[Speaker/Narrator] tells us that + [Clause]", "meaningTh": "ผู้เล่าบอกเราว่า..." },
+        { "pattern": "[Author] comments on + [Noun/Topic]", "meaningTh": "ผู้เขียนแสดงความเห็น/วิพากษ์เกี่ยวกับ..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The narrator tells us that Raskolnikov was hopelessly in debt to his landlady.",
+        "th": "ผู้เล่าเรื่องบอกเราว่า รัสโคลนิคอฟติดหนี้เจ้าของห้องเช่าอย่างหมดหนทาง",
+        "context": "เปลี่ยนคำพูดตรงเป็น Reported Speech ด้วย that-clause"
+      },
+      {
+        "en": "Dostoevsky implicitly comments on legal reforms through his protagonist.",
+        "th": "ดอสโตเยฟสกีวิพากษ์วิจารณ์การปฏิรูปกฎหมายโดยนัยผ่านตัวเอกของเขา",
+        "context": "ใช้กริยา comments on เพื่ออ้างอิงแนวคิดของผู้เขียน"
+      }
+    ],
+    "articleId": "b1-lib-035",
+    "comprehension": [
+      {
+        "id": "b1-005-c1",
+        "type": "comprehension",
+        "prompt": "What does the narrator tell us about Raskolnikov on the first page of Crime and Punishment?",
+        "promptTh": "ผู้เล่าเรื่องบอกอะไรกับเราเกี่ยวกับรัสโคลนิคอฟในหน้าแรกของนวนิยาย?",
+        "options": [
+          "He had already paid off every debt",
+          "He was hopelessly in debt to his landlady and afraid of meeting her",
+          "He was an optimistic businessman in Moscow",
+          "He refused to speak to anyone in his village"
+        ],
+        "answer": "He was hopelessly in debt to his landlady and afraid of meeting her",
+        "explanationTh": "บทความยกข้อความตรงมาว่า '[Raskolnikov] was hopelessly in debt to his landlady and was afraid of meeting her.'"
+      },
+      {
+        "id": "b1-005-c2",
+        "type": "comprehension",
+        "prompt": "According to the passage, what governs the structure of the entire book?",
+        "promptTh": "ตามบทความ อะไรเป็นตัวกำหนดโครงสร้างของหนังสือทั้งเล่ม?",
+        "options": [
+          "The strict rules of the Russian autocracy",
+          "Raskolnikov's dual consciousness",
+          "The narrator's personal letters",
+          "A series of courtroom speeches"
+        ],
+        "answer": "Raskolnikov's dual consciousness",
+        "explanationTh": "ประโยคสุดท้ายของบทความระบุชัดเจนว่า 'Raskolnikov’s dual consciousness governs the structure of the entire book.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-005-p1",
+        "type": "fill_blank",
+        "prompt": "The narrator told us that Raskolnikov ___ afraid of meeting his landlady.",
+        "promptTh": "เลือกกริยาที่สอดคล้องกับรูป Reported Speech ในอดีต (told us that...)",
+        "options": ["is", "was", "will be", "has been"],
+        "answer": "was",
+        "explanationTh": "เมื่อกริยานำเป็นอดีต (told) กริยาใน that-clause มักผันถอยหลังเป็นอดีต (was)"
+      },
+      {
+        "id": "b1-005-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคอ้างอิงแนวคิดของผู้เขียนให้ถูกต้อง",
+        "options": ["reforms", "Dostoevsky", "his protagonist", "comments on", "through"],
+        "answer": "Dostoevsky comments on reforms through his protagonist",
+        "explanationTh": "ประธาน (Dostoevsky) + กริยาอ้างอิง (comments on) + กรรม (reforms) + ส่วนขยาย (through his protagonist)"
+      },
+      {
+        "id": "b1-005-p3",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษโดยใช้โครงสร้าง Reported Speech: 'ผู้เล่าเรื่องบอกเราว่าเขารู้สึกกลัว'",
+        "promptTh": "ใช้คำว่า The narrator, told us that, he, was afraid",
+        "answer": "The narrator told us that he was afraid.",
+        "acceptedAnswers": [
+          "The narrator told us that he was afraid",
+          "The narrator tells us that he was afraid.",
+          "The narrator tells us that he was afraid"
+        ],
+        "explanationTh": "ใช้ The narrator told us that he was afraid. เพื่อรายงานคำพูดหรือความรู้สึกในเรื่องเล่า"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกแยกแยะคำพูดตรง การรายงานคำพูด (Reported Speech) และการอ้างอิงแนวคิดของผู้เขียนจากบทวิเคราะห์วรรณกรรมของ Dostoevsky"
+  },
+  {
+    "id": "b1-006",
+    "level": "B1",
+    "number": 6,
+    "title": "Past Perfect for Narrative Sequencing",
+    "titleTh": "การลำดับเหตุการณ์ในอดีตด้วย Past Perfect (had + V3)",
+    "subtitle": "Clarify which past event happened first when reading complex narratives.",
+    "durationMin": 20,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 4,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ Past Perfect (had + V3) เพื่อระบุเหตุการณ์ที่เกิดก่อนในอดีต",
+      "explanationTh": "ในเรื่องเล่าหรือบทวิเคราะห์เชิงจิตวิทยา เมื่อมีสองเหตุการณ์ในอดีตเกิดขึ้นไม่พร้อมกัน เราใช้ Past Perfect (had + V3) สำหรับเหตุการณ์ที่ 'เกิดก่อน' และใช้ Past Simple (V2) สำหรับเหตุการณ์ที่ 'เกิดตามมาทีหลัง' เพื่อให้ลำดับเวลาชัดเจนไม่สับสน",
+      "keyPoints": [
+        "เหตุการณ์เกิดก่อนในอดีต: Past Perfect (had + V3 เช่น had felt)",
+        "เหตุการณ์เกิดทีหลังในอดีต: Past Simple (V2 เช่น began, remembered)",
+        "ตัวอย่าง: The fearful sensation he had felt then began to come back."
+      ],
+      "patterns": [
+        { "pattern": "[Noun] that S + had + V3 + V2...", "meaningTh": "สิ่งที่เคย...มาก่อน เริ่ม..." },
+        { "pattern": "After S + had + V3, S + V2.", "meaningTh": "หลังจากที่ได้...แล้ว ก็เกิด..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The fearful sensation he had felt then began to come back more vividly.",
+        "th": "ความรู้สึกอันน่าสะพรึงกลัวที่เขาเคยรู้สึกในตอนนั้นเริ่มหวนกลับมาอย่างแจ่มชัดขึ้น",
+        "context": "had felt เกิดขึ้นก่อนตอนก่อเหตุ ส่วน began เกิดขึ้นทีหลังเมื่อเขานึกย้อน"
+      },
+      {
+        "en": "Porfiry explained that he had studied morbid psychology in his practice.",
+        "th": "ปอร์ฟีรีอธิบายว่าเขาได้ศึกษาจิตวิทยาแบบวิปริตนี้มาแล้วในการทำงานของเขา",
+        "context": "had studied (I've studied ในคำพูดตรง) เกิดก่อนเวลาที่เขากำลังสนทนา"
+      }
+    ],
+    "articleId": "b1-lib-038",
+    "comprehension": [
+      {
+        "id": "b1-006-c1",
+        "type": "comprehension",
+        "prompt": "Which two opposing ideas are contrasted through the motif of bells in the passage?",
+        "promptTh": "แนวคิดสองขั้วใดที่ถูกวางไว้ตรงข้ามกันผ่านสัญลักษณ์ของเสียงระฆังและกริ่งในบทความ?",
+        "options": [
+          "Wealth and poverty in the city",
+          "The murder and the saving faith of Raskolnikov's childhood",
+          "Modern science and ancient Greek poetry",
+          "Friendship and family business"
+        ],
+        "answer": "The murder and the saving faith of Raskolnikov's childhood",
+        "explanationTh": "บทความระบุว่า 'Through them the murder is set in opposition to the saving faith he learned in his village as a child.'"
+      },
+      {
+        "id": "b1-006-c2",
+        "type": "comprehension",
+        "prompt": "How does Porfiry unite Raskolnikov's association of bells and murder?",
+        "promptTh": "ปอร์ฟีรีเชื่อมโยงความสัมพันธ์ระหว่างกริ่งกับการฆาตกรรมของรัสโคลนิคอฟเข้ากับสิ่งใด?",
+        "options": [
+          "The university library",
+          "The church and the belfry",
+          "The landlady's ledger",
+          "The railway station"
+        ],
+        "answer": "The church and the belfry",
+        "explanationTh": "บทความกล่าวว่า 'Porfiry unites Raskolnikov’s association of bells and murder with the church and the belfry...'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-006-p1",
+        "type": "fill_blank",
+        "prompt": "The fearful sensation he ___ earlier suddenly began to return.",
+        "promptTh": "เลือกโครงสร้าง Past Perfect (had + V3) เพื่อบอกความรู้สึกที่เกิดก่อนหน้านั้น",
+        "options": ["feels", "had felt", "is feeling", "will feel"],
+        "answer": "had felt",
+        "explanationTh": "ใช้ had felt เพื่อชี้ว่าความรู้สึกนั้นเกิดขึ้นมาก่อนเวลาที่มันหวนกลับมา (began to return)"
+      },
+      {
+        "id": "b1-006-p2",
+        "type": "multiple_choice",
+        "prompt": "In 'After he had heard the bell, he remembered the faith he had learned as a child', which event happened LAST?",
+        "promptTh": "จากประโยคตัวอย่าง เหตุการณ์ใดเกิดขึ้นเป็นลำดับสุดท้าย?",
+        "options": [
+          "He learned faith as a child",
+          "He heard the bell",
+          "He remembered his childhood faith",
+          "All three happened at the exact same second"
+        ],
+        "answer": "He remembered his childhood faith",
+        "explanationTh": "had learned (วัยเด็ก) และ had heard (ก่อนหน้า) ใช้ Past Perfect ส่วน remembered ใช้ Past Simple จึงเกิดเป็นลำดับหลังสุด"
+      },
+      {
+        "id": "b1-006-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคลำดับเหตุการณ์ในอดีตให้ถูกต้อง",
+        "options": ["had felt", "to come back", "The sensation", "began", "he"],
+        "answer": "The sensation he had felt began to come back",
+        "explanationTh": "ประธาน + อนุประโยคขยาย (he had felt) + กริยาหลักในอดีต (began to come back)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Past Perfect (had + V3) เพื่อจับลำดับเหตุการณ์ก่อน-หลังในงานเขียนเชิงวรรณกรรมได้อย่างชัดเจน"
+  },
+  {
+    "id": "b1-007",
+    "level": "B1",
+    "number": 7,
+    "title": "Gerunds vs. Infinitives in Academic Prose",
+    "titleTh": "การใช้ Gerund (V-ing) และ Infinitive (to + V1) ในงานเขียนเชิงวิชาการ",
+    "subtitle": "Master verb patterns and prepositional phrases in persuasive writing.",
+    "durationMin": 20,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 3,
+      "vocabDiversity": 3,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "หลักแยกใช้ Gerund (V-ing) หลังบุพบท กับ Infinitive (to + V1) หลังคำกริยา",
+      "explanationTh": "ในบทความเชิงปรัชญาและวาทศิลป์ เราพบรูปแบบกริยาสองแบบบ่อยมาก: 1) หลังคำบุพบท (preposition เช่น towards, by, of, without) ต้องตามด้วย Gerund (V-ing) เสมอ แม้คำนั้นจะมีคำว่า to เช่น 'towards producing' และ 2) หลังกริยาบางตัว (เช่น begin, come, attempt, want) สามารถตามด้วย to + V1 ได้ เช่น 'begins to speak'",
+      "keyPoints": [
+        "Preposition (towards / by / in / of) + Gerund (V-ing): towards producing these effects",
+        "Verb (begin / come / choose / learn) + to-Infinitive: before he begins to speak",
+        "ระวัง: 'towards' และ 'by' เป็นบุพบท จึงต้องตามด้วย V-ing ไม่ใช่ V1"
+      ],
+      "patterns": [
+        { "pattern": "...towards / by + V-ing...", "meaningTh": "มุ่งไปสู่การ... / โดยการ..." },
+        { "pattern": "begin / come + to + V1", "meaningTh": "เริ่มต้นที่จะ... / มาถึงจุดที่พูดถึง..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Writers on rhetoric direct their efforts towards producing emotional effects.",
+        "th": "นักเขียนด้านวาทศิลป์มุ่งความพยายามของตนไปสู่การสร้างผลกระทบทางอารมณ์",
+        "context": "towards เป็นบุพบท จึงตามด้วย Gerund (producing)"
+      },
+      {
+        "en": "Persuasion should come from what the speaker says before he begins to speak of emotions.",
+        "th": "การโน้มน้าวใจควรมาจากสิ่งที่ผู้พูดกล่าว ก่อนที่เขาจะเริ่มพูดถึงอารมณ์ความรู้สึก",
+        "context": "begin ตามด้วย Infinitive (to speak)"
+      }
+    ],
+    "articleId": "b1-lib-060",
+    "comprehension": [
+      {
+        "id": "b1-007-c1",
+        "type": "comprehension",
+        "prompt": "According to Aristotle, how should persuasion based on character be achieved?",
+        "promptTh": "ตามแนวคิดของอริสโตเติล การโน้มน้าวใจด้วยบุคลิกภาพของผู้นำเสนอควรเกิดขึ้นจากอะไร?",
+        "options": [
+          "By what the speaker says during the speech itself",
+          "By the speaker's family wealth before the event",
+          "By hiring musicians to entertain the crowd",
+          "By avoiding all logical arguments"
+        ],
+        "answer": "By what the speaker says during the speech itself",
+        "explanationTh": "ประโยคแรกของบทความระบุว่า 'should be achieved by what the speaker says, not by what people think of his character before he begins to speak.'"
+      },
+      {
+        "id": "b1-007-c2",
+        "type": "comprehension",
+        "prompt": "What do present-day writers on rhetoric direct all of their efforts toward, according to the passage?",
+        "promptTh": "ตามบทความ นักเขียนด้านวาทศิลป์ในยุคของอริสโตเติลมุ่งความพยายามทั้งหมดไปที่สิ่งใด?",
+        "options": [
+          "Teaching mathematics to judges",
+          "Producing emotional effects in the hearers",
+          "Shortening every speech to one sentence",
+          "Writing biographies of politicians"
+        ],
+        "answer": "Producing emotional effects in the hearers",
+        "explanationTh": "บทความระบุว่า 'persuasion may come through the hearers, when the speech stirs their emotions... It is towards producing these effects... that present-day writers on rhetoric direct the whole of their efforts.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-007-p1",
+        "type": "fill_blank",
+        "prompt": "Writers on rhetoric direct their efforts towards ___ strong emotional effects.",
+        "promptTh": "เลือกกริยารูป Gerund หลังคำบุพบท towards",
+        "options": ["produce", "producing", "produced", "to produce"],
+        "answer": "producing",
+        "explanationTh": "towards เป็นคำบุพบท (preposition) จึงต้องตามด้วย Gerund (V-ing): towards producing"
+      },
+      {
+        "id": "b1-007-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses Gerunds and Infinitives correctly?",
+        "promptTh": "ข้อใดใช้ Gerund และ Infinitive ได้ถูกต้องทั้งคู่?",
+        "options": [
+          "Before he begins speaking, he prepares by to prove the main point.",
+          "Before he begins to speak, he prepares by proving the main point.",
+          "Before he begins speak, he prepares by proving the main point.",
+          "Before he begins to speaking, he prepares by prove the main point."
+        ],
+        "answer": "Before he begins to speak, he prepares by proving the main point.",
+        "explanationTh": "begin + to speak (Infinitive) และ by + proving (Gerund หลังบุพบท by)"
+      },
+      {
+        "id": "b1-007-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคที่ใช้ Gerund หลังบุพบท by ให้ถูกต้อง",
+        "options": ["proving", "Speakers", "a clear truth", "persuade listeners", "by"],
+        "answer": "Speakers persuade listeners by proving a clear truth",
+        "explanationTh": "Speakers + persuade listeners + by proving (บุพบท + V-ing) + a clear truth"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกแยกใช้ Gerund หลังบุพบทและ Infinitive หลังกริยาสำคัญจากงานวาทศิลป์ (Rhetoric) ของ Aristotle"
+  },
+  {
+    "id": "b1-008",
+    "level": "B1",
+    "number": 8,
+    "title": "Linking Arguments: Although, Despite & However",
+    "titleTh": "การเชื่อมข้อโต้แย้งที่ขัดแย้งกันด้วย Although, Despite และ However",
+    "subtitle": "Build nuanced academic arguments with concession and contrast connectors.",
+    "durationMin": 20,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 3,
+      "vocabDiversity": 4,
+      "inferenceLevel": 3
+    },
+    "learn": {
+      "titleTh": "การใช้ Although, Despite และ However เพื่อแสดงความขัดแย้งอย่างแม่นยำ",
+      "explanationTh": "เมื่ออ่านหรือเขียนงานวิเคราะห์ทางจิตวิทยา เรามักต้องเชื่อมสองข้อเท็จจริงที่ดูขัดแย้งกัน โดยคำเชื่อมทั้ง 3 ตัวมีกฎไวยากรณ์ต่างกัน: 'Although' ตามด้วยประโยค (S + V), 'Despite' ตามด้วยคำนามหรือ V-ing และ 'However' ใช้เชื่อมข้ามประโยคหรือแทรกระหว่างเครื่องหมายจุลภาค (, however,)",
+      "keyPoints": [
+        "Although + Clause (S + V): Although he grows up in the same house, he has a different environment.",
+        "Despite + Noun / V-ing: Despite growing up in the same house, they experience life differently.",
+        "However (กริยาวิเศษณ์เชื่อมประโยค): Great riches, however, may also have a disastrous effect."
+      ],
+      "patterns": [
+        { "pattern": "Although + S + V, S + (nevertheless) + V.", "meaningTh": "แม้ว่า... แต่กระนั้นก็..." },
+        { "pattern": "Despite + N / V-ing, S + V.", "meaningTh": "ทั้งๆ ที่... แต่..." },
+        { "pattern": "S, however, + V...", "meaningTh": "อย่างไรก็ตาม..." }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Great riches, however, may also have a disastrous effect on motivation.",
+        "th": "อย่างไรก็ตาม ความมั่งคั่งมหาศาลก็อาจส่งผลร้ายแรงต่อแรงจูงใจได้เช่นกัน",
+        "context": "วาง however คั่นระหว่างเครื่องหมายจุลภาคเพื่อหักมุมจากประเด็นก่อนหน้า"
+      },
+      {
+        "en": "The second child, although he grows up in the same house, has an entirely different environment.",
+        "th": "ลูกคนที่สอง แม้จะเติบโตในบ้านหลังเดียวกัน แต่ก็มีสภาพแวดล้อมที่แตกต่างออกไปโดยสิ้นเชิง",
+        "context": "although + ประโยคย่อย (he grows up...)"
+      }
+    ],
+    "articleId": "b1-lib-020",
+    "comprehension": [
+      {
+        "id": "b1-008-c1",
+        "type": "comprehension",
+        "prompt": "Why can great riches have a disastrous effect on a child, according to Adler?",
+        "promptTh": "ตามแนวคิดของแอดเลอร์ เหตุใดความมั่งคั่งมหาศาลจึงอาจส่งผลเสียต่อเด็กได้?",
+        "options": [
+          "Because affluent families never live in houses",
+          "Because the proper stimulus to work is often lacking in affluence",
+          "Because only children are forbidden from studying",
+          "Because older siblings always take all the toys"
+        ],
+        "answer": "Because the proper stimulus to work is often lacking in affluence",
+        "explanationTh": "ประโยคแรกของบทความระบุว่า 'because the proper stimulus to work is so frequently lacking where a child grows up in an atmosphere of affluence.'"
+      },
+      {
+        "id": "b1-008-c2",
+        "type": "comprehension",
+        "prompt": "What does the passage point out about the second child compared with the older child?",
+        "promptTh": "บทความชี้ให้เห็นอะไรเกี่ยวกับลูกคนที่สองเมื่อเทียบกับพี่คนโต?",
+        "options": [
+          "They always share the exact same psychological environment",
+          "The second child must move to a different house",
+          "Although they share the same house and room, the second child has a different environment",
+          "The second child never experiences family influence"
+        ],
+        "answer": "Although they share the same house and room, the second child has a different environment",
+        "explanationTh": "ประโยคสุดท้ายระบุว่า 'The second child, although he grows up in the same house... sleeps in the same room as the older child, nevertheless has an entirely different environment.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-008-p1",
+        "type": "fill_blank",
+        "prompt": "___ growing up in the same house, two siblings experience different social environments.",
+        "promptTh": "เลือกคำเชื่อมที่ตามด้วย V-ing (growing up) ได้ถูกต้อง",
+        "options": ["Although", "Despite", "However", "Because"],
+        "answer": "Despite",
+        "explanationTh": "Despite ตามด้วยคำนามหรือ V-ing (Despite growing up...) ส่วน Although ต้องตามด้วยประโยค S + V"
+      },
+      {
+        "id": "b1-008-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses 'however' accurately in academic prose?",
+        "promptTh": "ข้อใดใช้คำเชื่อม 'however' ได้ถูกต้องตามหลักโครงสร้างประโยค?",
+        "options": [
+          "However he grew up in affluence, he worked very hard.",
+          "Great riches, however, may reduce a child's stimulus to work.",
+          "Great riches may reduce motivation, however they can be useful.",
+          "However the same house, the second child feels differently."
+        ],
+        "answer": "Great riches, however, may reduce a child's stimulus to work.",
+        "explanationTh": "however เป็นคำวิเศษณ์เชื่อมประโยค (conjunctive adverb) จึงแทรกด้วย , however, หรือขึ้นประโยคใหม่แล้วตามด้วยจุลภาคได้"
+      },
+      {
+        "id": "b1-008-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงประโยคแสดงความขัดแย้งด้วย Although ให้ถูกต้อง",
+        "options": ["each child", "one home,", "Although", "different expectations", "they share", "faces"],
+        "answer": "Although they share one home, each child faces different expectations",
+        "explanationTh": "Although + ประโยคย่อย (they share one home), + ประโยคหลัก (each child faces different expectations)"
+      }
+    ],
+    "reviewSummaryTh": "จบระดับ B1 แล้ว! คุณได้ฝึกเชื่อมข้อโต้แย้งด้วย Although, Despite และ However พร้อมอ่านบทความจิตวิทยา ปรัชญา และวรรณกรรมได้อย่างคล่องแคล่ว"
   }
 ]

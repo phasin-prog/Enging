@@ -349,5 +349,324 @@
       }
     ],
     "reviewSummaryTh": "จบระดับ A1 แล้ว! คุณสามารถอ่านและเข้าใจแนวคิดจิตวิทยาและปรัชญาง่ายๆ พร้อมใช้โครงสร้างประโยคพื้นฐานได้ครบถ้วน"
+  },
+  {
+    "id": "a1-006",
+    "level": "A1",
+    "number": 6,
+    "title": "Asking Questions & Negatives (Do / Does / Did)",
+    "titleTh": "การตั้งคำถามและปฏิเสธด้วย Do / Does / Did",
+    "subtitle": "Ask clear yes/no and wh- questions and make negative sentences in present and past.",
+    "durationMin": 15,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Short",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "learn": {
+      "titleTh": "การใช้กริยาช่วย Do / Does / Did ในประโยคคำถามและปฏิเสธ",
+      "explanationTh": "ในภาษาอังกฤษ เมื่อประโยคไม่มีกริยา be (is/am/are) หรือ modal verb (can/will) เราต้องใช้กริยาช่วย Do, Does (ปัจจุบัน) หรือ Did (อดีต) มาช่วยตั้งคำถามและทำเป็นประโยคปฏิเสธ โดยกริยาหลักที่ตามมาต้องกลับเป็นรูปเดิม (V.inf) เสมอ",
+      "keyPoints": [
+        "Present Simple: I/You/We/They ใช้ Do / do not (don't), ส่วน He/She/It ใช้ Does / does not (doesn't)",
+        "Past Simple: ทุกประธานใช้ Did / did not (didn't) เหมือนกันทั้งหมด",
+        "หลัง Do / Does / Did กริยาหลักไม่ต้องเติม -s/-es หรือเปลี่ยนเป็นช่อง 2 เช่น Does she work? / Did they go?"
+      ],
+      "patterns": [
+        { "pattern": "(Wh-) + Do/Does/Did + Subject + V.inf?", "meaningTh": "โครงสร้างประโยคคำถาม (เช่น How do we influence each other?)" },
+        { "pattern": "Subject + don't / doesn't / didn't + V.inf", "meaningTh": "โครงสร้างประโยคปฏิเสธ (เช่น People don't always notice.)" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "How do we influence each other?",
+        "th": "เรามีอิทธิพลต่อกันและกันอย่างไร?",
+        "context": "Wh- + do + Subject (we) + V.inf (influence)"
+      },
+      {
+        "en": "She does not rush in the morning.",
+        "th": "เธอไม่รีบร้อนในตอนเช้า",
+        "context": "ประธานเอกพจน์ (She) ใช้ does not + V.inf"
+      },
+      {
+        "en": "Did you notice your thoughts yesterday?",
+        "th": "เมื่อวานคุณได้สังเกตความคิดของตัวเองไหม?",
+        "context": "คำถามในอดีตใช้ Did + Subject + V.inf"
+      }
+    ],
+    "articleId": "a1-lib-038",
+    "comprehension": [
+      {
+        "id": "a1-006-c1",
+        "type": "comprehension",
+        "prompt": "Besides people, which animals can be studied to understand mental life?",
+        "promptTh": "นอกจากมนุษย์แล้ว สัตว์ชนิดใดที่สามารถนำมาศึกษาเกี่ยวกับชีวิตทางจิตใจได้?",
+        "options": ["Rats or monkeys", "Cats and dogs", "Birds and fish", "Horses only"],
+        "answer": "Rats or monkeys",
+        "explanationTh": "บทความระบุว่า '...even though it can be studied in rats or monkeys as well as in people...'"
+      },
+      {
+        "id": "a1-006-c2",
+        "type": "comprehension",
+        "prompt": "How does the passage describe our knowledge of mental life?",
+        "promptTh": "บทความอธิบายว่าความรู้เรื่องชีวิตทางจิตใจของเรามีลักษณะอย่างไร?",
+        "options": [
+          "Public and shared by all",
+          "Primarily personal and private",
+          "Easy to measure on paper",
+          "Only found in textbooks"
+        ],
+        "answer": "Primarily personal and private",
+        "explanationTh": "ประโยคสุดท้ายของบทความระบุว่า 'For each of us, this knowledge is primarily personal and private.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-006-p1",
+        "type": "fill_blank",
+        "prompt": "___ we influence each other every day?",
+        "promptTh": "เลือกกริยาช่วยที่สอดคล้องกับประธาน we ในปัจจุบัน",
+        "options": ["Do", "Does", "Is", "Are"],
+        "answer": "Do",
+        "explanationTh": "ประธาน we ใช้ Do นำหน้าประโยคคำถามกับกริยาแท้ influence"
+      },
+      {
+        "id": "a1-006-p2",
+        "type": "multiple_choice",
+        "prompt": "Every morning, she ___ not drink coffee.",
+        "promptTh": "เลือกกริยาช่วยปฏิเสธสำหรับประธานเอกพจน์ (she) ในปัจจุบัน",
+        "options": ["do", "does", "are", "is"],
+        "answer": "does",
+        "explanationTh": "Every morning เป็นกิจวัตรปัจจุบัน และ she เป็นเอกพจน์ จึงใช้ does not + drink"
+      },
+      {
+        "id": "a1-006-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคคำถามในอดีตที่ถูกต้อง",
+        "options": ["you", "sleep", "Did", "well"],
+        "answer": "Did you sleep well",
+        "explanationTh": "โครงสร้างคำถามอดีต: Did + Subject (you) + V.inf (sleep) + well"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้เรียนรู้การสร้างประโยคคำถามและปฏิเสธด้วย Do / Does / Did โดยคงกริยาหลักไว้ในรูป V.inf เสมอ"
+  },
+  {
+    "id": "a1-007",
+    "level": "A1",
+    "number": 7,
+    "title": "Prepositions of Time, Place & Direction",
+    "titleTh": "คำบุพบทบอกเวลา สถานที่ และทิศทาง (In / On / At / To)",
+    "subtitle": "Describe when things happen, where people are, and which direction they move.",
+    "durationMin": 15,
+    "category": "Foundation",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "learn": {
+      "titleTh": "หลักจำง่ายๆ ของคำบุพบท In / On / At และทิศทาง To / From",
+      "explanationTh": "คำบุพบทช่วยบอกตำแหน่ง เวลา และทิศทางให้ชัดเจนขึ้น สำหรับเวลาและสถานที่ให้จำแบบพีระมิดจากกว้างไปแคบ: In (กว้าง: ปี เดือน เมือง ประเทศ) -> On (กลาง: วัน วันที่ ถนน พื้นผิว) -> At (เจาะจง: เวลาเป๊ะ จุดที่อยู่ เช่น at home) และใช้ To เพื่อบอกทิศทางปลายทาง",
+      "keyPoints": [
+        "in + เมือง/ประเทศ/เดือน/ปี เช่น in Rome, in Italy, in 1949",
+        "on + วัน/พื้นผิว/ภารกิจ เช่น on Monday, on the table, on military campaigns",
+        "at + เวลาเป๊ะ/จุดเฉพาะ เช่น at 7:00, at home, at work",
+        "to / from + สถานที่: ไปยัง... / มาจาก... เช่น go to school, return from Rome"
+      ],
+      "patterns": [
+        { "pattern": "Subject + Verb + in/on/at + Place/Time", "meaningTh": "บอกตำแหน่งหรือเวลาที่เหตุการณ์เกิดขึ้น" },
+        { "pattern": "Subject + go/come/walk + to + Place", "meaningTh": "บอกทิศทางการเคลื่อนที่ไปยังสถานที่" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Marcus served as emperor in Rome for eleven years.",
+        "th": "มาร์คัสดำรงตำแหน่งจักรพรรดิในกรุงโรมเป็นเวลาสิบเอ็ดปี",
+        "context": "in + ชื่อเมือง (Rome)"
+      },
+      {
+        "en": "I stay at home on Sunday morning.",
+        "th": "ฉันอยู่บ้านในเช้าวันอาทิตย์",
+        "context": "at home (จุดเฉพาะ) + on Sunday (วัน)"
+      },
+      {
+        "en": "We walk to the park before dinner.",
+        "th": "เราเดินไปยังสวนสาธารณะก่อนมื้อเย็น",
+        "context": "to + ปลายทาง (the park)"
+      }
+    ],
+    "articleId": "a1-lib-009",
+    "comprehension": [
+      {
+        "id": "a1-007-c1",
+        "type": "comprehension",
+        "prompt": "What did the Latin term 'domi' mean in Roman service?",
+        "promptTh": "คำภาษาละตินว่า 'domi' ในการปฏิบัติหน้าที่ของชาวโรมันหมายถึงอะไร?",
+        "options": [
+          "With the army on campaign",
+          "At home",
+          "In another country",
+          "At the end of life"
+        ],
+        "answer": "At home",
+        "explanationTh": "บทความระบุว่า 'The contrasting terms they employed were domi and militiae, \\'at home\\' and \\'with the army on campaign\\'.'"
+      },
+      {
+        "id": "a1-007-c2",
+        "type": "comprehension",
+        "prompt": "How many years did Marcus serve as emperor in Rome?",
+        "promptTh": "มาร์คัสดำรงตำแหน่งจักรพรรดิในกรุงโรมกี่ปี?",
+        "options": ["Seven years", "Eleven years", "Twenty years", "Two years"],
+        "answer": "Eleven years",
+        "explanationTh": "บทความระบุว่า '...between the eleven years he served as emperor in Rome and the last stage of his life.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-007-p1",
+        "type": "fill_blank",
+        "prompt": "Marcus served as emperor ___ Rome for eleven years.",
+        "promptTh": "เลือกคำบุพบทที่ใช้กับชื่อเมือง (Rome)",
+        "options": ["in", "on", "at", "to"],
+        "answer": "in",
+        "explanationTh": "ชื่อเมืองและประเทศใช้คำบุพบท in (in Rome)"
+      },
+      {
+        "id": "a1-007-p2",
+        "type": "multiple_choice",
+        "prompt": "We usually wake up ___ 7 o'clock and go ___ work.",
+        "promptTh": "เลือกคำบุพบทบอกเวลาที่เจาะจง และทิศทางไปยังที่ทำงาน",
+        "options": ["at / to", "in / on", "on / at", "to / in"],
+        "answer": "at / to",
+        "explanationTh": "เวลาที่เจาะจงใช้ at (at 7 o'clock) และทิศทางไปยังสถานที่ทำงานใช้ go to work"
+      },
+      {
+        "id": "a1-007-p3",
+        "type": "translation",
+        "prompt": "แปลเป็นภาษาอังกฤษ: 'ฉันอยู่ที่บ้านในวันอาทิตย์'",
+        "promptTh": "ใช้คำว่า I am, at home, on Sunday",
+        "answer": "I am at home on Sunday.",
+        "acceptedAnswers": [
+          "I am at home on Sunday",
+          "i am at home on sunday.",
+          "i am at home on sunday"
+        ],
+        "explanationTh": "at home แปลว่า อยู่ที่บ้าน และวันในสัปดาห์ใช้ on (on Sunday)"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกแยกแยะคำบุพบท In / On / At สำหรับเวลาและสถานที่ รวมถึงการใช้ To บอกทิศทางผ่านบริบททางประวัติศาสตร์ของ Marcus Aurelius"
+  },
+  {
+    "id": "a1-008",
+    "level": "A1",
+    "number": 8,
+    "title": "Expressing Ability & Polite Requests (Can / Could / Would)",
+    "titleTh": "การบอกความสามารถและการขอร้องอย่างสุภาพ (Can / Could / Would)",
+    "subtitle": "Talk about what you can do and make polite requests in everyday situations.",
+    "durationMin": 15,
+    "category": "Communication",
+    "difficulty": {
+      "sentenceLength": "Medium",
+      "structureComplexity": 2,
+      "vocabDiversity": 2,
+      "inferenceLevel": 1
+    },
+    "learn": {
+      "titleTh": "การใช้ Can, Could และ Would กับกริยาไม่ผัน (V.inf)",
+      "explanationTh": "Can, Could และ Would เป็น Modal Verbs ที่ไม่ผันตามประธาน และต้องตามด้วยกริยารูปเดิม (V.inf) เสมอ เราใช้ Can เพื่อบอกความสามารถหรือขออนุญาตแบบเป็นกันเอง และใช้ Could / Would เพื่อให้การขอร้องหรือการเสนอดูสุภาพและนุ่มนวลมากขึ้น",
+      "keyPoints": [
+        "Ability (ความสามารถ): Subject + can / cannot (can't) + V.inf เช่น You can change your habits.",
+        "Polite Request (การขอร้องอย่างสุภาพ): Could you ...? / Would you ...? เช่น Could you help me?",
+        "Polite Offer (การเสนออย่างสุภาพ): Would you like ...? เช่น Would you like some tea?"
+      ],
+      "patterns": [
+        { "pattern": "Subject + can / can't + V.inf", "meaningTh": "สามารถ / ไม่สามารถทำสิ่งนั้นได้" },
+        { "pattern": "Could / Would + you + (please) + V.inf?", "meaningTh": "คุณช่วย...หน่อยได้ไหม? (สุภาพ)" }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Before you can change something, you need to see it clearly.",
+        "th": "ก่อนที่คุณจะเปลี่ยนแปลงสิ่งใดได้ คุณต้องมองเห็นมันอย่างชัดเจนเสียก่อน",
+        "context": "can + change (V.inf) เพื่อบอกความสามารถ"
+      },
+      {
+        "en": "Could you speak a little more slowly, please?",
+        "th": "คุณช่วยพูดให้ช้าลงอีกนิดได้ไหมครับ/คะ?",
+        "context": "Could you + V.inf สำหรับการขอร้องอย่างสุภาพ"
+      },
+      {
+        "en": "Would you like some water?",
+        "th": "คุณต้องการน้ำดื่มสักหน่อยไหมครับ/คะ?",
+        "context": "Would you like...? สำหรับการถาม/เสนออย่างสุภาพ"
+      }
+    ],
+    "articleId": "a1-lib-054",
+    "comprehension": [
+      {
+        "id": "a1-008-c1",
+        "type": "comprehension",
+        "prompt": "Why does the author ask you to collect your own data?",
+        "promptTh": "ทำไมผู้เขียนจึงขอให้คุณรวบรวมข้อมูลของคุณเอง?",
+        "options": [
+          "To write a famous book",
+          "To find out what is true and what works for you",
+          "To share with strangers online",
+          "To replace all science books"
+        ],
+        "answer": "To find out what is true and what works for you",
+        "explanationTh": "บทความระบุว่า 'Collect your own data to find out what is true and what works for you.'"
+      },
+      {
+        "id": "a1-008-c2",
+        "type": "comprehension",
+        "prompt": "According to the passage, what do you need to do before you can change something?",
+        "promptTh": "จากบทความ คุณจำเป็นต้องทำสิ่งใดก่อนที่จะเปลี่ยนแปลงสิ่งใดได้?",
+        "options": [
+          "Wait for someone else",
+          "Forget your past habits",
+          "See it as it is",
+          "Stop asking questions"
+        ],
+        "answer": "See it as it is",
+        "explanationTh": "ประโยคสุดท้ายระบุว่า 'Before you can change something, you need to see it as it is.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a1-008-p1",
+        "type": "fill_blank",
+        "prompt": "Before you ___ change a habit, you need to notice it.",
+        "promptTh": "เลือกคำที่แปลว่า 'สามารถ' เพื่อเติมหน้ากริยา change",
+        "options": ["can", "are", "does", "have"],
+        "answer": "can",
+        "explanationTh": "can + V.inf (change) ใช้บอกความสามารถหรือความเป็นไปได้"
+      },
+      {
+        "id": "a1-008-p2",
+        "type": "multiple_choice",
+        "prompt": "___ you please speak more slowly?",
+        "promptTh": "เลือกคำขึ้นต้นประโยคขอร้องอย่างสุภาพ",
+        "options": ["Could", "Are", "Does", "Have"],
+        "answer": "Could",
+        "explanationTh": "Could you please + V.inf เป็นรูปแบบการขอร้องที่สุภาพและใช้บ่อยในชีวิตประจำวัน"
+      },
+      {
+        "id": "a1-008-p3",
+        "type": "writing",
+        "prompt": "Write a polite offer: 'Would you like some water?'",
+        "promptTh": "ฝึกเขียนประโยคเสนออย่างสุภาพ: คุณต้องการน้ำดื่มสักหน่อยไหม?",
+        "answer": "Would you like some water?",
+        "acceptedAnswers": [
+          "Would you like some water",
+          "would you like some water?",
+          "would you like some water"
+        ],
+        "explanationTh": "Would you like + คำนาม เป็นรูปประโยคสุภาพที่ใช้ถามความต้องการหรือชวนอย่างเป็นมิตร"
+      }
+    ],
+    "reviewSummaryTh": "ยินดีด้วย! คุณจบหลักสูตร A1 ทั้ง 8 บทเรียนแล้ว และสามารถใช้ Can, Could และ Would เพื่อบอกความสามารถและสื่อสารอย่างสุภาพได้"
   }
 ]

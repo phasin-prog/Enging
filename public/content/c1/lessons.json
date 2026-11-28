@@ -124,5 +124,749 @@
       }
     ],
     "reviewSummaryTh": "จบระดับ C1 แล้ว! คุณสามารถอ่านงานเชิงทฤษฎีของ Aristotle และ C.G. Jung พร้อมใช้ Conditional Inversion ได้อย่างคล่องแคล่ว"
+  },
+  {
+    "id": "c1-003",
+    "level": "C1",
+    "number": 3,
+    "title": "Rhetorical Concession (Albeit, Notwithstanding & Even So)",
+    "titleTh": "การยอมรับข้อโต้แย้งอย่างมีชั้นเชิง (Albeit, Notwithstanding และ Even So)",
+    "subtitle": "Qualify complex arguments with concise, high-register concessive markers for IELTS Band 8+.",
+    "durationMin": 25,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "การใช้ Albeit, Notwithstanding และ Even so เพื่อถ่วงดุลข้อโต้แย้ง",
+      "explanationTh": "ในงานเขียนระดับ IELTS Band 8.0–8.5 การใช้เพียง 'although' หรือ 'but' ซ้ำๆ ทำให้สำนวนดูธรรมดา ผู้เขียนระดับ C1 จึงใช้ 'albeit' (แม้ว่า...ก็ตาม ซึ่งตามด้วยวลี/คำคุณศัพท์ ไม่ใช่ประโยคเต็ม) 'notwithstanding' (ถึงกระนั้นก็ตาม / แม้จะมี...) และ 'even so' (ถึงอย่างนั้นก็ตาม) เพื่อยอมรับข้อจำกัดโดยไม่ทำให้จุดยืนหลักอ่อนลง",
+      "keyPoints": [
+        "albeit + Adjective / Adverb / Prepositional Phrase / Participle (ห้ามตามด้วย Subject + Finite Verb)",
+        "Notwithstanding + Noun Phrase (วางหน้าหรือหลังนามวลีได้ เช่น Notwithstanding these limitations...)",
+        "Even so, + Independent Clause (ใช้เชื่อมประโยคใหม่หลังยอมรับข้อเท็จจริงที่ขัดแย้ง)"
+      ],
+      "patterns": [
+        {
+          "pattern": "Clause, albeit + Adj / Prep Phrase.",
+          "meaningTh": "ประโยคหลักเกิดผลขึ้น แม้ว่าจะเป็นไปในลักษณะที่จำกัดก็ตาม"
+        },
+        {
+          "pattern": "Notwithstanding [Noun Phrase], [Main Clause].",
+          "meaningTh": "แม้จะมีอุปสรรคหรือข้อเท็จจริง [N] อยู่, [ประโยคหลัก] ก็ยังคงเป็นจริง"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The judicial panel reached a consensus swiftly, albeit under considerable public scrutiny.",
+        "th": "คณะตุลาการบรรลุฉันทามติได้อย่างรวดเร็ว แม้จะอยู่ภายใต้การจับตามองอย่างหนักจากสาธารณชนก็ตาม",
+        "context": "albeit ตามด้วย prepositional phrase (under considerable public scrutiny) เพื่อลดทอนขอบเขต"
+      },
+      {
+        "en": "Notwithstanding the brevity of the deliberation, the assembly endorsed the reform; even so, implementation hurdles persist.",
+        "th": "แม้ระยะเวลาการอภิปรายจะสั้น สภาก็รับรองการปฏิรูปดังกล่าว ถึงอย่างนั้นก็ตาม อุปสรรคในการบังคับใช้ยังคงอยู่",
+        "context": "ใช้ Notwithstanding + นามวลี และเชื่อมข้อจำกัดต่อด้วย Even so"
+      }
+    ],
+    "articleId": "c1-art-03",
+    "comprehension": [
+      {
+        "id": "c1-003-c1",
+        "type": "comprehension",
+        "prompt": "According to Aristotle, how does the formulation of laws differ from courtroom verdicts?",
+        "promptTh": "ตามที่อริสโตเติลสังเกต การบัญญัติกฎหมายต่างจากคำตัดสินในศาลอย่างไร?",
+        "options": [
+          "Laws are drafted under intense emotional pressure, whereas verdicts take years",
+          "Laws follow long deliberation, whereas verdicts are often delivered at short notice under emotional pressure",
+          "Both laws and verdicts rely purely on the judges' personal feelings",
+          "Courtroom verdicts apply to wider communal interests than laws do"
+        ],
+        "answer": "Laws follow long deliberation, whereas verdicts are often delivered at short notice under emotional pressure",
+        "explanationTh": "บทความประโยคแรกระบุชัดว่ากฎหมายถูกบัญญัติขึ้น 'after long deliberation' ขณะที่คำตัดสินในศาลมักเกิดขึ้น 'at short notice under emotional pressure'"
+      },
+      {
+        "id": "c1-003-c2",
+        "type": "comprehension",
+        "prompt": "Why are citizens less inclined to tolerate rhetorical manipulation in political oratory?",
+        "promptTh": "เหตุใดพลเมืองจึงไม่ค่อยยอมรับการชักจูงทางวาทศิลป์ที่ฉาบฉวยในวาทศิลป์ทางการเมือง?",
+        "options": [
+          "Because political oratory forbids any emotional expression",
+          "Because judges are present during political debates",
+          "Because political oratory directly concerns wider communal interests",
+          "Because citizens prefer courtroom drama to legislative debate"
+        ],
+        "answer": "Because political oratory directly concerns wider communal interests",
+        "explanationTh": "ย่อหน้าสุดท้ายระบุว่า 'Political oratory, by contrast, concerns wider communal interests, leaving citizens less inclined to tolerate rhetorical manipulation.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-003-p1",
+        "type": "fill_blank",
+        "prompt": "The committee adopted the framework unanimously, ___ with minor reservations regarding enforcement.",
+        "promptTh": "เลือกคำเชื่อมที่สามารถตามด้วยบุพบทวลี (with minor reservations) ได้ถูกต้องตามหลักไวยากรณ์ระดับ C1",
+        "options": ["albeit", "although", "even so", "despite of"],
+        "answer": "albeit",
+        "explanationTh": "albeit สามารถวางหน้า prepositional phrase (with minor reservations) ได้โดยตรง ส่วน although มักต้องมีกริยาในอนุประโยค หรือไม่เข้ากับสำนวนกระชับเท่า albeit และ despite of ผิดไวยากรณ์"
+      },
+      {
+        "id": "c1-003-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses a formal concessive structure accurately?",
+        "promptTh": "ข้อใดใช้โครงสร้าง Concession ระดับทางการได้ถูกต้องสมบูรณ์?",
+        "options": [
+          "Notwithstanding that the budget was tight, the project launched.",
+          "Notwithstanding the tight budget, the project launched on schedule.",
+          "The pilot succeeded, albeit it lacked long-term funding.",
+          "Even so the evidence was scarce, the tribunal proceeded."
+        ],
+        "answer": "Notwithstanding the tight budget, the project launched on schedule.",
+        "explanationTh": "notwithstanding เป็นคำบุพบทที่ตามด้วยนามวลี (the tight budget) ส่วน albeit ห้ามตามด้วย clause (it lacked...) และ even so เป็น adverbial connector ไม่ใช่คำสันธานเชื่อม clause แบบ although"
+      },
+      {
+        "id": "c1-003-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the tokens into a concise Band 8+ concessive sentence.",
+        "promptTh": "เรียงคำให้เป็นประโยคยอมรับข้อโต้แย้งที่ใช้ albeit อย่างสละสลวย",
+        "options": [
+          "persuasive,",
+          "Albeit",
+          "undermine",
+          "emotional",
+          "sound",
+          "appeals",
+          "judgment."
+        ],
+        "answer": "Albeit persuasive, emotional appeals undermine sound judgment.",
+        "explanationTh": "Albeit + adjective (persuasive) ขึ้นต้นเพื่อถ่วงดุล ก่อนตามด้วยประโยคหลัก emotional appeals undermine sound judgment."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกการใช้ albeit, notwithstanding และ even so เพื่อสร้างประโยคถ่วงดุลข้อโต้แย้งอย่างแม่นยำในระดับ Band 8+"
+  },
+  {
+    "id": "c1-004",
+    "level": "C1",
+    "number": 4,
+    "title": "Nominalization for High-Register Academic Prose",
+    "titleTh": "การแปลงกริยาเป็นคำนามนามธรรม (Nominalization) เพื่อสำนวนวิชาการขั้นสูง",
+    "subtitle": "Pack dense ideas into noun phrases to raise lexical resource and academic tone.",
+    "durationMin": 25,
+    "category": "Writing",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "Nominalization: เปลี่ยนกริยา/คุณศัพท์ให้เป็นแกนกลางของนามวลี",
+      "explanationTh": "ในระดับ IELTS Band 8.0–8.5 งานเขียนเชิงวิเคราะห์จะไม่เล่าเหตุการณ์ด้วยกริยาเรียงต่อกันยาวๆ ('people rapidly urbanize, which causes...') แต่จะรวบการกระทำเป็นคำนามนามธรรม ('Rapid urbanization precipitates...') วิธีนี้ช่วยให้คุณเชื่อมเหตุและผลในประโยคเดียวได้อย่างกระชับ ทรงพลัง และลดการใช้สรรพนามบุคคล (we/people)",
+      "keyPoints": [
+        "Verb → Noun: delineate → the delineation of, proliferate → the proliferation of, erode → the erosion of",
+        "Adj → Noun: scarce → the scarcity of, viable → the viability of",
+        "จับคู่ Nominalized Subject + Strong Academic Verb (precipitate, exacerbate, underscore, constitute)"
+      ],
+      "patterns": [
+        {
+          "pattern": "The [Nominalized Noun] of [X] constitutes [Y].",
+          "meaningTh": "การเกิด/การจำแนก [X] นับเป็น [Y] (กระชับกว่าการใช้ประโยคซ้อนยาว)"
+        },
+        {
+          "pattern": "Such [Nominalized Noun] often precipitates [Outcome].",
+          "meaningTh": "ปรากฏการณ์ [นามนามธรรม] ดังกล่าวมักก่อให้เกิด [ผลลัพธ์]"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "The delineation of genuinely reactive forces constitutes one of the most original points of Nietzschean thought.",
+        "th": "การจำแนกแจกแจงพลังเชิงปฏิกิริยาอย่างแท้จริงนับเป็นหนึ่งในประเด็นที่ริเริ่มสร้างสรรค์ที่สุดของความคิดแบบนีตเชอ",
+        "context": "ใช้คำนาม 'delineation' แทนประโยคที่ว่า 'how Nietzsche delineated...'"
+      },
+      {
+        "en": "Unchecked algorithmic curation has accelerated the fragmentation of public discourse.",
+        "th": "การคัดสรรเนื้อหาด้วยอัลกอริทึมที่ไร้การควบคุมได้เร่งให้เกิดการแตกเสี้ยวของวาทกรรมสาธารณะ",
+        "context": "รวบทั้งเหตุและผลด้วยนามวลี (curation ... fragmentation)"
+      }
+    ],
+    "articleId": "c1-lib-026",
+    "comprehension": [
+      {
+        "id": "c1-004-c1",
+        "type": "comprehension",
+        "prompt": "According to Deleuze, what constitutes one of the most original points of Nietzschean thought?",
+        "promptTh": "ตามความเห็นของเดอเลิซ อะไรคือหนึ่งในประเด็นที่แปลกใหม่และดั้งเดิมที่สุดในปรัชญาของนีตเชอ?",
+        "options": [
+          "The complete rejection of philology and linguistics",
+          "The delineation of a genuinely reactive type of forces",
+          "The refusal to analyze combinations of forces",
+          "The claim that propositions never reflect a mode of existence"
+        ],
+        "answer": "The delineation of a genuinely reactive type of forces",
+        "explanationTh": "บทความระบุว่า 'In particular, the delineation of a genuinely reactive type of forces constitutes one of the most original points of Nietzschean thought.'"
+      },
+      {
+        "id": "c1-004-c2",
+        "type": "comprehension",
+        "prompt": "In the passage's view of general semeiology, what does any given proposition reflect?",
+        "promptTh": "ในมุมมองของสัญวิทยาทั่วไปตามบทความ ประโยคหรือข้อเสนอหนึ่งๆ สะท้อนถึงสิ่งใดเสมอ?",
+        "options": [
+          "Pure grammatical rules detached from speakers",
+          "Only historical accidents of translation",
+          "A mode of existence or 'type' of the person who utters it",
+          "An objective mathematical truth independent of force"
+        ],
+        "answer": "A mode of existence or 'type' of the person who utters it",
+        "explanationTh": "บทความระบุว่า 'In this sense a proposition always reflects a mode of existence, a \"type\".'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-004-p1",
+        "type": "fill_blank",
+        "prompt": "The systematic ___ of active and reactive impulses underpins the entire typology.",
+        "promptTh": "เติมรูปคำนาม (Nominalization) ให้สอดคล้องกับโครงสร้างประธานเชิงวิชาการ",
+        "options": ["delineation", "delineate", "delineating", "delineated"],
+        "answer": "delineation",
+        "explanationTh": "หลัง 'The systematic' และหน้า 'of ...' ต้องใช้คำนามนามธรรมคือ delineation (การจำแนก/กำหนดขอบเขต)"
+      },
+      {
+        "id": "c1-004-p2",
+        "type": "multiple_choice",
+        "prompt": "Which revision best applies nominalization to upgrade 'When cities expand rapidly, infrastructure often fails' to Band 8.5 academic prose?",
+        "promptTh": "ประโยคใดแปลงโครงสร้างด้วย Nominalization เป็นภาษาวิชาการระดับ C1 ได้ดีที่สุด?",
+        "options": [
+          "Cities are expanding rapidly, so infrastructure is failing often.",
+          "Rapid urban expansion frequently strains municipal infrastructure.",
+          "When rapid expansion happens in cities, infrastructure fails.",
+          "Because cities expand fast, they fail in infrastructure."
+        ],
+        "answer": "Rapid urban expansion frequently strains municipal infrastructure.",
+        "explanationTh": "รวบอนุประโยค 'When cities expand rapidly' เป็นนามวลี 'Rapid urban expansion' และจับคู่กับกริยาวิชาการ 'strains'"
+      },
+      {
+        "id": "c1-004-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the tokens into a nominalized academic statement.",
+        "promptTh": "เรียงคำให้เป็นประโยควิชาการที่มีนามวลีเป็นประธาน",
+        "options": [
+          "accelerated",
+          "The",
+          "disengagement.",
+          "has",
+          "of",
+          "proliferation",
+          "civic",
+          "partisan",
+          "media"
+        ],
+        "answer": "The proliferation of partisan media has accelerated civic disengagement.",
+        "explanationTh": "โครงสร้าง: ประธานนามวลี (The proliferation of partisan media) + กริยา (has accelerated) + กรรมนามวลี (civic disengagement.)"
+      }
+    ],
+    "reviewSummaryTh": "คุณสามารถรวบความซับซ้อนของประโยคด้วย Nominalization เพื่อยกระดับน้ำเสียงงานเขียนสู่ Band 8+"
+  },
+  {
+    "id": "c1-005",
+    "level": "C1",
+    "number": 5,
+    "title": "Negative & Locative Inversion (Not only / Seldom / Between X and Y)",
+    "titleTh": "การกลับลำดับคำเพื่อเน้นน้ำหนักทางวาทศิลป์ (Negative & Locative Inversion)",
+    "subtitle": "Control syntactic emphasis with fronted negative adverbs and prepositional phrases.",
+    "durationMin": 25,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "การกลับประธาน-กริยาช่วยเมื่อวางคำปฏิเสธหรือตำแหน่งไว้หน้าประโยค",
+      "explanationTh": "ในระดับ C1 การขึ้นต้นประโยคด้วยคำกริยาวิเศษณ์เชิงปฏิเสธหรือจำกัดความ (Seldom, Rarely, Never, Not only, Little, Only by...) บังคับให้ต้องกลับกริยาช่วยมาวางหน้าประธาน (Auxiliary + Subject + Verb) คล้ายประโยคคำถาม ส่วน Locative Inversion จะนำกลุ่มคำบอกสถานที่/ความสัมพันธ์มาขึ้นต้นแล้วตามด้วยกริยาแท้ + ประธานทันที เพื่อเน้นประเด็นสำคัญในช่วงท้ายประโยค",
+      "keyPoints": [
+        "Negative Adverbial + Aux (do/does/did/has/is/can) + Subject + Main Verb",
+        "Not only + Aux + S + V, but S + also + V (กลับเฉพาะอนุประโยคแรก)",
+        "Locative / Relational Inversion: Between X and Y lies [Noun Phrase] (ไม่ต้องใช้ do/does)"
+      ],
+      "patterns": [
+        {
+          "pattern": "Seldom [has/is/does] [Subject] [Verb]...",
+          "meaningTh": "น้อยครั้งนักที่ [ประธาน] จะ [กระทำ]..."
+        },
+        {
+          "pattern": "Not only [did/does] [S] [V1], but [S] also [V2].",
+          "meaningTh": "ไม่เพียงแต่ [S] จะ [V1] เท่านั้น แต่ยัง [V2] อีกด้วย"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Seldom is enduring renown attributed to luck when an achievement is repeated consistently.",
+        "th": "น้อยครั้งนักที่ชื่อเสียงอันยั่งยืนจะถูกยกให้เป็นเรื่องของโชค เมื่อความสำเร็จนั้นเกิดขึ้นซ้ำอย่างสม่ำเสมอ",
+        "context": "Seldom ขึ้นต้น จึงสลับ 'is' มาหน้าประธาน 'enduring renown'"
+      },
+      {
+        "en": "Between genuine merit and fortuitous timing lies the subtle art of rhetorical praise.",
+        "th": "ระหว่างคุณความดีอันแท้จริงกับจังหวะเวลาอันเหมาะเจาะนั้นเอง คือศิลปะอันแยบยลของการยกย่องทางวาทศิลป์",
+        "context": "Locative/Relational Inversion: Between X and Y + lies + ประธานยาว"
+      }
+    ],
+    "articleId": "c1-lib-057",
+    "comprehension": [
+      {
+        "id": "c1-005-c1",
+        "type": "comprehension",
+        "prompt": "According to Aristotle's passage, which strategy heightens the effect of praise?",
+        "promptTh": "ตามบทความของอริสโตเติล กลวิธีใดช่วยเพิ่มน้ำหนักให้คำยกย่องชมเชยได้?",
+        "options": [
+          "Minimizing the difficulty of the occasion",
+          "Showing that the person acted alone, first, or better than anyone else",
+          "Crediting random fortune rather than the individual",
+          "Using identical wording for praise and prohibition"
+        ],
+        "answer": "Showing that the person acted alone, first, or better than anyone else",
+        "explanationTh": "บทความระบุว่า 'point out that a man is the only one, or the first, or almost the only one who has done something, or that he has done it better than any one else'"
+      },
+      {
+        "id": "c1-005-c2",
+        "type": "comprehension",
+        "prompt": "Why is it persuasive to mention that someone has repeatedly achieved the same success?",
+        "promptTh": "เหตุใดการกล่าวถึงความสำเร็จที่บุคคลนั้นทำได้ซ้ำแล้วซ้ำเล่าจึงมีน้ำหนักน่าเชื่อถือ?",
+        "options": [
+          "Because repetition proves the outcome depended on luck",
+          "Because it allows the speaker to avoid mentioning the occasion",
+          "Because the individual rather than luck will receive the credit",
+          "Because audiences forget single achievements immediately"
+        ],
+        "answer": "Because the individual rather than luck will receive the credit",
+        "explanationTh": "ประโยคสุดท้ายระบุว่า 'he himself, and not luck, will then be given the credit.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-005-p1",
+        "type": "fill_blank",
+        "prompt": "Seldom ___ such rhetorical precision achieved without deliberate revision.",
+        "promptTh": "เลือกกริยาช่วยที่เหมาะสมเพื่อสร้าง Negative Inversion ในรูป Passive Voice",
+        "options": ["is", "does", "has", "did"],
+        "answer": "is",
+        "explanationTh": "กริยาหลักคือ 'achieved' (Passive: is achieved) เมื่อ Seldom ขึ้นต้น จึงดึงกริยาช่วย 'is' มาหน้าประธาน 'such rhetorical precision'"
+      },
+      {
+        "id": "c1-005-p2",
+        "type": "multiple_choice",
+        "prompt": "Identify the grammatically correct sentence using 'Not only' inversion.",
+        "promptTh": "ข้อใดใช้ Inversion กับ Not only ได้ถูกต้องตามหลักไวยากรณ์?",
+        "options": [
+          "Not only she articulated the claim, but she also substantiated it.",
+          "Not only did she articulate the claim, but did she also substantiate it.",
+          "Not only did she articulate the claim, but she also substantiated it.",
+          "Not only did she articulated the claim, but she also substantiated it."
+        ],
+        "answer": "Not only did she articulate the claim, but she also substantiated it.",
+        "explanationTh": "ใช้ inversion เฉพาะอนุประโยคแรก (did + S + V.inf) ส่วนหลัง 'but' เรียงลำดับประธาน-กริยาตามปกติ"
+      },
+      {
+        "id": "c1-005-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the tokens to form a locative inversion sentence.",
+        "promptTh": "เรียงคำให้เป็นประโยค Locative Inversion ที่สละสลวย",
+        "options": [
+          "lies",
+          "Between",
+          "conviction",
+          "ethical",
+          "and",
+          "rhetoric",
+          "an",
+          "tension.",
+          "private",
+          "public"
+        ],
+        "answer": "Between public rhetoric and private conviction lies an ethical tension.",
+        "acceptedAnswers": [
+          "Between public rhetoric and private conviction lies an ethical tension.",
+          "Between private conviction and public rhetoric lies an ethical tension."
+        ],
+        "hint": "เริ่มด้วย Between public rhetoric and private conviction...",
+        "explanationTh": "นำบุพบทวลี Between public rhetoric and private conviction ขึ้นต้น ตามด้วยกริยา lies และประธาน"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกทั้ง Negative Inversion และ Locative Inversion เพื่อควบคุมจังหวะการเน้นความหมายในงานเขียนขั้นสูง"
+  },
+  {
+    "id": "c1-006",
+    "level": "C1",
+    "number": 6,
+    "title": "Subjunctive Mood & Formal Recommendations",
+    "titleTh": "การใช้ Subjunctive Mood เพื่อเสนอแนะเชิงนโยบายและจริยศาสตร์อย่างเป็นทางการ",
+    "subtitle": "Express necessity, moral obligation, and formal proposals using the mandative subjunctive.",
+    "durationMin": 25,
+    "category": "Grammar",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "Mandative Subjunctive: รูปกริยาช่อง 0 หลังคำแสดงความจำเป็น/ข้อเสนอแนะ",
+      "explanationTh": "ในบทความเชิงนโยบาย จริยธรรม และบทสรุป IELTS Writing Task 2 เมื่อเราเสนอสิ่งที่ 'ควรทำ' หรือ 'จำเป็นต้องทำ' หลังกริยาหรือคำคุณศัพท์แสดงเจตจำนง (demand, recommend, insist, propose; imperative, essential, vital) ภาษาวิชาการระดับสูงนิยมใช้ Mandative Subjunctive คือใช้ Base Verb (V.inf เช่น be, establish, remain) โดยไม่ผันตามประธานเอกพจน์และไม่เติม -s/-ed",
+      "keyPoints": [
+        "V/Adj of urgency + that + Subject + (not) + Base Verb (ไม่ใช้ is/are หรือ -s)",
+        "ตัวอย่างคำกริยา: demand, urge, stipulate, recommend, insist, propose",
+        "ตัวอย่างคำคุณศัพท์: imperative, essential, crucial, advisable, mandatory"
+      ],
+      "patterns": [
+        {
+          "pattern": "It is imperative that [S] [be / V.inf]...",
+          "meaningTh": "เป็นเรื่องจำเป็นอย่างยิ่งที่ [ประธาน] จะต้อง..."
+        },
+        {
+          "pattern": "[Authority] recommends that [S] not [V.inf]...",
+          "meaningTh": "[ผู้มีอำนาจ] เสนอแนะว่า [ประธาน] ไม่ควร..."
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Kant argues that moral philosophy demands that an agent act from duty rather than mere self-interest.",
+        "th": "คานท์โต้แย้งว่าปรัชญาศีลธรรมเรียกร้องให้ผู้กระทำปฏิบัติตามหน้าที่มากกว่าผลประโยชน์ส่วนตนเพียงอย่างเดียว",
+        "context": "หลัง demand that ใช้กริยารูปพื้นฐาน (act)"
+      },
+      {
+        "en": "It is imperative that regulatory oversight remain independent of commercial lobbying.",
+        "th": "เป็นเรื่องจำเป็นเร่งด่วนที่การกำกับดูแลต้องคงความเป็นอิสระจากการล็อบบี้เชิงพาณิชย์",
+        "context": "หลัง It is imperative that ใช้ remain ไม่เติม -s แม้ประธานเป็นเอกพจน์"
+      }
+    ],
+    "articleId": "c1-lib-049",
+    "comprehension": [
+      {
+        "id": "c1-006-c1",
+        "type": "comprehension",
+        "prompt": "Why does Kant state that we could not properly speak of duty if maxims were adopted for selfish ends?",
+        "promptTh": "เหตุใดคานท์จึงกล่าวว่าเราไม่อาจพูดถึง 'หน้าที่' ได้อย่างแท้จริง หากหลักปฏิบัติถูกเลือกเพื่อเป้าหมายที่เห็นแก่ตัว?",
+        "options": [
+          "Because legal rights always override moral principles",
+          "Because in ethics the notion of duty itself must lead to ends on moral principles",
+          "Because all duties of virtue are legally enforceable",
+          "Because maxims are irrelevant to human ends"
+        ],
+        "answer": "Because in ethics the notion of duty itself must lead to ends on moral principles",
+        "explanationTh": "บทความระบุว่า 'in ethics the notion of duty must lead to ends, and must on moral principles give the foundation of maxims'"
+      },
+      {
+        "id": "c1-006-c2",
+        "type": "comprehension",
+        "prompt": "How does Kant distinguish legal duties from ethical duties of virtue in this passage?",
+        "promptTh": "ในบทความนี้ คานท์แยกแยะ 'หน้าที่ทางกฎหมาย' ออกจาก 'หน้าที่ทางศีลธรรม/คุณธรรม' อย่างไร?",
+        "options": [
+          "Legal duties imply another person's right to compel someone, whereas ethical duties of virtue require an end that is also a duty",
+          "Ethical duties carry harsher legal punishments than legal duties",
+          "Legal duties apply only to philosophers, whereas ethical duties apply to states",
+          "There is no distinction between ethical obligation and duties of virtue"
+        ],
+        "answer": "Legal duties imply another person's right to compel someone, whereas ethical duties of virtue require an end that is also a duty",
+        "explanationTh": "บทความระบุว่ามีเพียง 'legal duties' เท่านั้นที่เปิดทางให้ผู้อื่นบังคับใช้ได้ และ 'It is only an end which is also duty that can be called a duty of virtue.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-006-p1",
+        "type": "fill_blank",
+        "prompt": "Civic justice demands that every statute ___ applied impartially across all citizens.",
+        "promptTh": "เลือกรูปกริยาที่ถูกต้องสำหรับ Mandative Subjunctive ในประโยค Passive",
+        "options": ["be", "is", "was", "being"],
+        "answer": "be",
+        "explanationTh": "หลัง demands that ใช้รูปพื้นฐานของกริยาคือ 'be' (ไม่ใช่ is หรือ was)"
+      },
+      {
+        "id": "c1-006-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence demonstrates accurate formal subjunctive usage?",
+        "promptTh": "ข้อใดใช้ Subjunctive Mood ในข้อเสนอเชิงนโยบายได้ถูกต้อง?",
+        "options": [
+          "The panel urged that the ministry revises its reporting standard.",
+          "The panel urged that the ministry not delay its annual audit.",
+          "It is vital that each agency submits its findings promptly.",
+          "They insisted that the policy is retained unchanged."
+        ],
+        "answer": "The panel urged that the ministry not delay its annual audit.",
+        "explanationTh": "รูปปฏิเสธของ Mandative Subjunctive ใช้ 'not + Base Verb' (not delay) โดยไม่ใช้ does not"
+      },
+      {
+        "id": "c1-006-p3",
+        "type": "sentence_order",
+        "prompt": "Order the words into a formal recommendation sentence.",
+        "promptTh": "เรียงคำให้เป็นประโยคข้อเสนอแนะที่ใช้ Mandative Subjunctive",
+        "options": [
+          "transparent",
+          "that",
+          "establish",
+          "recommended",
+          "The",
+          "council",
+          "every",
+          "oversight.",
+          "institution"
+        ],
+        "answer": "The council recommended that every institution establish transparent oversight.",
+        "explanationTh": "The council recommended that + every institution + establish (V.inf ไม่เติม -s) + transparent oversight."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Mandative Subjunctive เพื่อเขียนข้อเสนอแนะและหลักจริยศาสตร์ด้วยน้ำเสียงทางการระดับ C1"
+  },
+  {
+    "id": "c1-007",
+    "level": "C1",
+    "number": 7,
+    "title": "Lexical Cohesion, Reference & Parallelism (Band 8+ Coherence)",
+    "titleTh": "ความเชื่อมโยงทางศัพท์ การอ้างถึง และโครงสร้างคู่ขนาน (Band 8+ Coherence)",
+    "subtitle": "Eliminate mechanical linkers by chaining shell nouns, 'the former/the latter', and parallel clauses.",
+    "durationMin": 25,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "Cohesion ที่เป็นธรรมชาติ: Shell Nouns, Former/Latter และ Parallelism",
+      "explanationTh": "ผู้สอบ IELTS มักติดกับดักการใช้คำเชื่อมสำเร็จรูปอย่าง 'Firstly, Secondly, Moreover' มากเกินไป ในระดับ Band 8.0–8.5 ความต่อเนื่อง (Cohesion) เกิดจากการอ้างอิงกลับอย่างแนบเนียนด้วย Shell Nouns (such a dichotomy, this paradox, the aforementioned tension), คู่เทียบ (the former ... the latter) และโครงสร้างคู่ขนาน (Parallelism) ที่จัดสมดุลน้ำหนักทางไวยากรณ์เท่ากัน",
+      "keyPoints": [
+        "the former ... the latter: อย่างแรกที่กล่าวถึง ... อย่างหลังที่กล่าวถึง",
+        "Shell Nouns (Such + Abstract Noun): สรุปความทั้งประโยคก่อนหน้าด้วยคำนามเดียว เช่น Such a misconception...",
+        "Parallelism: รักษารูปไวยากรณ์ให้สมมาตร (เช่น V-ing กับ V-ing, นามวลีกับนามวลี)"
+      ],
+      "patterns": [
+        {
+          "pattern": "X and Y diverge sharply: the former [V1], whereas the latter [V2].",
+          "meaningTh": "X และ Y แตกต่างกันชัดเจน: อย่างแรก... ในขณะที่อย่างหลัง..."
+        },
+        {
+          "pattern": "Such a [Shell Noun] overlooks [Nuance].",
+          "meaningTh": "มุมมอง/ความเข้าใจผิดลักษณะนี้มองข้ามความละเอียดอ่อนที่ว่า..."
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Aristotle distinguishes honor from material profit: the former endures beyond one's lifetime, whereas the latter serves immediate utility.",
+        "th": "อริสโตเติลแยกเกียรติยศออกจากผลประโยชน์ทางวัตถุ: อย่างแรกดำรงอยู่สืบไปหลังสิ้นชีวิต ในขณะที่อย่างหลังตอบสนองประโยชน์เฉพาะหน้า",
+        "context": "ใช้ the former / the latter อ้างถึง honor และ material profit โดยไม่ซ้ำคำ"
+      },
+      {
+        "en": "True civic courage requires resisting intimidation, defending principle, and refraining from reckless excess.",
+        "th": "ความกล้าหาญทางพลเมืองที่แท้จริงต้องอาศัยการยืนหยัดต่อแรงข่มขู่ การปกป้องหลักการ และการยับยั้งชั่งใจจากความสุดโต่งที่บุ่มบ่าม",
+        "context": "Parallelism: resisting..., defending..., and refraining..."
+      }
+    ],
+    "articleId": "c1-lib-051",
+    "comprehension": [
+      {
+        "id": "c1-007-c1",
+        "type": "comprehension",
+        "prompt": "Why does Aristotle classify possessions that bring no profit as noble?",
+        "promptTh": "เหตุใดอริสโตเติลจึงจัดให้ทรัพย์สินที่ไม่ได้ก่อผลกำไรเป็นสิ่งอันทรงเกียรติ?",
+        "options": [
+          "Because profitable possessions are illegal for citizens",
+          "Because unprofitable possessions are seen as more fitting for a free gentleman than pursuing mere gain",
+          "Because they can always be traded for military victory",
+          "Because they allow a person to live at another's beck and call"
+        ],
+        "answer": "Because unprofitable possessions are seen as more fitting for a free gentleman than pursuing mere gain",
+        "explanationTh": "บทความระบุว่า 'possessions that bring no profit, since they are more fitting than others for a gentleman' และ 'not to live at another's beck and call.'"
+      },
+      {
+        "id": "c1-007-c2",
+        "type": "comprehension",
+        "prompt": "According to the final sentence, how are extremes reframed in praise?",
+        "promptTh": "ตามประโยคสุดท้ายของบทความ พฤติกรรมสุดโต่งถูกนำไปตีความใหม่ในการยกย่องอย่างไร?",
+        "options": [
+          "Courage is condemned as cowardice and generosity as greed",
+          "Rashness is called courage, and extravagance is called generosity",
+          "Moderation is mocked as weakness in public assemblies",
+          "Victory is dismissed as useless unless it yields profit"
+        ],
+        "answer": "Rashness is called courage, and extravagance is called generosity",
+        "explanationTh": "ประโยคสุดท้ายระบุตรงตัวว่า 'rashness will be called courage, and extravagance generosity.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-007-p1",
+        "type": "fill_blank",
+        "prompt": "Public debate often reduces complex ethics to mere slogans; ___ oversimplification obscures vital distinctions.",
+        "promptTh": "เลือกวลีอ้างอิง (Shell Noun Reference) เพื่อเชื่อมโยงกับประโยคแรกอย่างแนบเนียน",
+        "options": ["such an", "those", "similarly", "the latter"],
+        "answer": "such an",
+        "explanationTh": "'such an oversimplification' ทำหน้าที่เป็น Shell Noun อ้างถึงการลดทอนจริยธรรมให้เหลือเพียงคำขวัญในประโยคก่อนหน้า"
+      },
+      {
+        "id": "c1-007-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence maintains strict grammatical parallelism?",
+        "promptTh": "ข้อใดรักษาโครงสร้างคู่ขนาน (Parallelism) ได้สมบูรณ์ที่สุด?",
+        "options": [
+          "Effective governance depends on transparent rules, accountable leaders, and enforcing laws fairly.",
+          "Effective governance depends on establishing transparent rules, holding leaders accountable, and enforcing laws fairly.",
+          "Effective governance depends on transparent rules, leaders who are accountable, and to enforce laws fairly.",
+          "Effective governance depends on how rules are transparent, accountable leadership, and fair enforcement."
+        ],
+        "answer": "Effective governance depends on establishing transparent rules, holding leaders accountable, and enforcing laws fairly.",
+        "explanationTh": "ทั้งสามองค์ประกอบใช้โครงสร้าง Gerund Phrase เหมือนกันทั้งหมด (establishing..., holding..., and enforcing...)"
+      },
+      {
+        "id": "c1-007-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the tokens into a cohesive contrasting sentence.",
+        "promptTh": "เรียงคำให้เป็นประโยคเปรียบเทียบที่ใช้ the former / the latter",
+        "options": [
+          "short-term",
+          "prioritizes",
+          "gain,",
+          "The former",
+          "whereas",
+          "safeguards",
+          "the latter",
+          "institutional",
+          "integrity."
+        ],
+        "answer": "The former prioritizes short-term gain, whereas the latter safeguards institutional integrity.",
+        "explanationTh": "จับคู่สมดุลระหว่าง 'The former prioritizes short-term gain,' กับ 'whereas the latter safeguards institutional integrity.'"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกสร้างความเชื่อมโยงระดับ Band 8+ ด้วย Shell Nouns, the former/the latter และ Parallelism"
+  },
+  {
+    "id": "c1-008",
+    "level": "C1",
+    "number": 8,
+    "title": "Synthesizing Competing Claims & Nuanced Critique",
+    "titleTh": "การสังเคราะห์ข้อโต้แย้งที่ขัดแย้งกันและการวิพากษ์อย่างมีดุลยภาพ",
+    "subtitle": "Avoid sweeping generalizations by hedging claims, conceding limits, and synthesizing opposing perspectives.",
+    "durationMin": 30,
+    "category": "Critical Thinking",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "การถ่วงดุลและสังเคราะห์ทัศนะที่ขัดแย้งกัน (Hedging & Synthesis)",
+      "explanationTh": "เกณฑ์ Task Response ของ IELTS Band 8.0–8.5 ให้ความสำคัญกับ 'nuanced, well-substantiated position' มากกว่าคำตัดสินแบบสุดโต่ง ผู้เขียนระดับ C1 จะหลีกเลี่ยงคำเหมารวม (always, proves completely) และใช้ Hedging (contingent upon, remains open to debate, to the extent that) ควบคู่กับการยอมรับจุดแข็งของฝ่ายตรงข้าม (Admittedly..., nonetheless...) ก่อนสรุปสังเคราะห์จุดยืนของตน",
+      "keyPoints": [
+        "Hedging Phrases: contingent upon, arguably, to a considerable extent, warrants cautious scrutiny",
+        "Balanced Pivot: Admittedly, [Point A]; nonetheless, [Stronger Counter-Synthesis]",
+        "Precision Critique: differentiate X from Y (เช่น practical/emotional influence rather than theoretical)"
+      ],
+      "patterns": [
+        {
+          "pattern": "Admittedly, [Concession]; nonetheless, [Synthesized Claim].",
+          "meaningTh": "ต้องยอมรับว่า [ข้อเท็จจริงฝ่ายตรงข้าม]; ถึงกระนั้น [ข้อสังเคราะห์หลัก] ก็ยังคงหนักแน่น"
+        },
+        {
+          "pattern": "While [View A] accounts for [X], its broader validity remains contingent upon [Y].",
+          "meaningTh": "แม้ [ทัศนะ A] จะอธิบาย [X] ได้ แต่ความสมเหตุสมผลในวงกว้างยังขึ้นอยู่กับ [Y]"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "In England, Nietzsche exerted a practical and emotional influence rather than a theoretical one; nevertheless, he fundamentally reshaped philosophical inquiry.",
+        "th": "ในอังกฤษ นีตเชอสร้างอิทธิพลเชิงปฏิบัติและอารมณ์มากกว่าเชิงทฤษฎี กระนั้นก็ตาม เขายังคงพลิกโฉมการสืบค้นทางปรัชญาอย่างถึงราก",
+        "context": "แยกแยะขอบเขตของอิทธิพลก่อนสรุปด้วย nevertheless"
+      },
+      {
+        "en": "Admittedly, automated diagnostics streamline triage; nonetheless, their clinical reliability remains contingent upon rigorous human oversight.",
+        "th": "ต้องยอมรับว่าการวินิจฉัยอัตโนมัติช่วยให้การคัดกรองรวดเร็วขึ้น ถึงกระนั้น ความน่าเชื่อถือทางคลินิกก็ยังคงขึ้นอยู่กับการกำกับดูแลอย่างเข้มงวดของมนุษย์",
+        "context": "ใช้ Admittedly... nonetheless... และ contingent upon เพื่อวิพากษ์อย่างสมดุล"
+      }
+    ],
+    "articleId": "c1-lib-024",
+    "comprehension": [
+      {
+        "id": "c1-008-c1",
+        "type": "comprehension",
+        "prompt": "How does Deleuze characterize Nietzsche's influence in England?",
+        "promptTh": "เดอเลิซอธิบายลักษณะอิทธิพลของนีตเชอในประเทศอังกฤษไว้อย่างไร?",
+        "options": [
+          "Primarily theoretical, dominating academic philosophy departments",
+          "Practical and emotional on novelists, poets, and dramatists rather than philosophical",
+          "Completely nonexistent across both literature and philosophy",
+          "Identical to traditional English empiricism and common sense"
+        ],
+        "answer": "Practical and emotional on novelists, poets, and dramatists rather than philosophical",
+        "explanationTh": "บทความระบุว่าในอังกฤษ นีตเชอส่งอิทธิพลต่อนักเขียนนวนิยาย กวี และนักเขียนบทละคร ซึ่งเป็น 'practical, emotional influence rather than a philosophical one, lyrical rather than theoretical.'"
+      },
+      {
+        "id": "c1-008-c2",
+        "type": "comprehension",
+        "prompt": "What does Nietzsche's metaphor of the arrow and the term 'untimely' signify in the passage?",
+        "promptTh": "อุปมาเรื่องลูกศรและคำว่า 'untimely' (ไม่ขึ้นกับยุคสมัยจำเพาะ) ของนีตเชอสื่อความหมายใดในบทความ?",
+        "options": [
+          "That philosophers merely repeat fashionable opinions of their own era",
+          "That philosophy has no connection to future thinkers",
+          "That a thinker launches ideas that later thinkers pick up and redirect beyond a fixed historical moment",
+          "That philosophical works become irrelevant immediately after publication"
+        ],
+        "answer": "That a thinker launches ideas that later thinkers pick up and redirect beyond a fixed historical moment",
+        "explanationTh": "บทความเปรียบนักคิดเหมือนลูกศรที่ธรรมชาติยิงออกไปเพื่อให้นักคิดคนอื่นหยิบขึ้นมาแล้วยิงต่อไปยังที่อื่น และระบุว่านักปรัชญาคือผู้ 'untimely'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1-008-p1",
+        "type": "fill_blank",
+        "prompt": "While decentralized governance fosters local responsiveness, its long-term efficacy remains ___ transparent fiscal accountability.",
+        "promptTh": "เลือกสำนวน Hedging ที่สื่อว่าผลลัพธ์ยังคง 'ขึ้นอยู่กับเงื่อนไขของ...'",
+        "options": ["contingent upon", "oblivious to", "indifferent of", "tantamount for"],
+        "answer": "contingent upon",
+        "explanationTh": "be contingent upon = ขึ้นอยู่กับ (เงื่อนไขสำคัญ) ใช้สร้างข้อสรุปที่มีความรัดกุมและไม่เหมารวม"
+      },
+      {
+        "id": "c1-008-p2",
+        "type": "multiple_choice",
+        "prompt": "Which thesis statement demonstrates Band 8.5 nuanced synthesis rather than sweeping overstatement?",
+        "promptTh": "ประโยค Thesis Statement ใดสังเคราะห์มุมมองที่ขัดแย้งกันได้อย่างสมดุลและรัดกุมที่สุด?",
+        "options": [
+          "Technology always destroys critical thinking and has zero educational benefits.",
+          "Digital tools inevitably solve every educational inequality across all nations.",
+          "Although generative tools risk eroding foundational writing habits, their pedagogical value depends largely on structured human guidance.",
+          "Some people like educational technology, while other people dislike it for many reasons."
+        ],
+        "answer": "Although generative tools risk eroding foundational writing habits, their pedagogical value depends largely on structured human guidance.",
+        "explanationTh": "ยอมรับความเสี่ยง (risk eroding...) ก่อนสังเคราะห์เงื่อนไขที่ทำให้เกิดคุณค่า (depends largely on structured human guidance) หลีกเลี่ยงคำสุดโต่งอย่าง always/zero/every"
+      },
+      {
+        "id": "c1-008-p3",
+        "type": "sentence_order",
+        "prompt": "Arrange the tokens into a balanced critique sentence.",
+        "promptTh": "เรียงคำให้เป็นประโยคสังเคราะห์ข้อโต้แย้งที่ใช้ Admittedly... nonetheless...",
+        "options": [
+          "early",
+          "laid",
+          "Admittedly,",
+          "reforms",
+          "accountability.",
+          "nonetheless,",
+          "the",
+          "faltered;",
+          "groundwork",
+          "they",
+          "for"
+        ],
+        "answer": "Admittedly, early reforms faltered; nonetheless, they laid the groundwork for accountability.",
+        "explanationTh": "Admittedly, early reforms faltered; (ยอมรับข้อจำกัด) + nonetheless, they laid the groundwork for accountability. (สังเคราะห์ผลเชิงบวก)"
+      }
+    ],
+    "reviewSummaryTh": "จบชุดบทเรียน C1 ครบทั้ง 8 บท! คุณได้ฝึกทั้งโครงสร้างไวยากรณ์ชั้นสูง ความเชื่อมโยงเชิงวาทศิลป์ และการสังเคราะห์ข้อโต้แย้งระดับ IELTS Band 8.0–8.5"
   }
 ]

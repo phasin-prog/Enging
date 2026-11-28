@@ -187,5 +187,616 @@
       }
     ],
     "reviewSummaryTh": "จบระดับ B2 แล้ว! คุณสามารถอ่านและวิเคราะห์งานปรัชญาและวรรณกรรมคลาสสิกได้อย่างมีวิจารณญาณ"
+  },
+  {
+    "id": "b2-004",
+    "level": "B2",
+    "number": 4,
+    "title": "Participle Clauses for Concise Academic Writing",
+    "titleTh": "การใช้ Participle Clauses เพื่อการเขียนเชิงวิชาการที่กระชับ (IELTS Band 7+)",
+    "subtitle": "Reduce relative and adverbial clauses using V-ing and V3 participle structures.",
+    "durationMin": 22,
+    "category": "Philosophy",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "ลดรูปประโยคด้วย Participle Clauses (V-ing / V3)",
+      "explanationTh": "ในงานเขียนระดับ IELTS Band 7.0–7.5 และบทความวิชาการ เรามักลดรูป Relative Clause หรือ Adverbial Clause ให้กระชับและลื่นไหลขึ้นด้วย Present Participle (V-ing) เมื่อคำนามนั้นเป็นผู้กระทำ (Active) และ Past Participle (V3) เมื่อคำนามนั้นถูกกระทำ (Passive) รวมถึงใช้ขึ้นต้นประโยคเพื่อแสดงเหตุหรือลำดับเวลาก่อนหลัง",
+      "keyPoints": [
+        "Active reduction: a single idea explaining everything (= which explains everything)",
+        "Passive reduction: essences brought to light by the intention (= which are brought to light...)",
+        "Fronted participle (Having + V3 / Driven by...): ประธานของ clause หลักต้องเป็นตัวเดียวกับผู้กระทำใน participle clause เสมอ เพื่อเลี่ยง dangling modifier"
+      ],
+      "patterns": [
+        {
+          "pattern": "Noun + V-ing [Object/Complement]",
+          "meaningTh": "คำนามที่ทำกริยานั้นด้วยตนเอง (ลดรูปจาก who/which + Active Verb)"
+        },
+        {
+          "pattern": "Noun + V3 + by [Agent]",
+          "meaningTh": "คำนามที่ถูกกระทำ (ลดรูปจาก which/that + be + V3)"
+        },
+        {
+          "pattern": "Having + V3, Subject + Past Simple",
+          "meaningTh": "เมื่อได้ทำสิ่งแรกเสร็จสิ้นแล้ว ประธานจึงทำอีกสิ่งหนึ่งตามมา"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "There is no single idea explaining everything, but rather countless essences giving meaning to objects.",
+        "th": "ไม่มีมโนคติเพียงหนึ่งเดียวที่อธิบายทุกสิ่ง หากแต่มีแก่นแท้นับไม่ถ้วนที่มอบความหมายให้แก่วัตถุ",
+        "context": "การใช้ V-ing ลดรูป Relative Clause เชิงวิชาการ (จาก Camus)"
+      },
+      {
+        "en": "Essences brought to light by human intention are directly present in perception.",
+        "th": "แก่นแท้ที่ถูกเผยออกมาด้วยความมุ่งหมายของจิต ปรากฏอยู่โดยตรงในการรับรู้",
+        "context": "การใช้ V3 ลดรูป Passive Clause (brought = which are brought)"
+      },
+      {
+        "en": "Having analyzed the primary data, the researchers revised their initial hypothesis.",
+        "th": "หลังจากวิเคราะห์ข้อมูลปฐมภูมิเสร็จสิ้น คณะผู้วิจัยจึงปรับแก้สมมติฐานเบื้องต้น",
+        "context": "การใช้ Having + V3 ขึ้นต้นประโยคในงานเขียน IELTS Task 1/2"
+      }
+    ],
+    "articleId": "b2-lib-004",
+    "comprehension": [
+      {
+        "id": "b2-004-c1",
+        "type": "comprehension",
+        "prompt": "According to the passage, how do the ideas or essences mentioned relate to perception?",
+        "promptTh": "จากบทความ มโนคติหรือแก่นแท้ที่กล่าวถึงสัมพันธ์กับการรับรู้อย่างไร?",
+        "options": [
+          "They are completely detached from everyday perception.",
+          "They are directly present in each datum of perception.",
+          "They only exist as perfect theoretical models.",
+          "They can only be understood through Plato's geometry."
+        ],
+        "answer": "They are directly present in each datum of perception.",
+        "explanationTh": "บทความระบุชัดเจนในประโยค s5 ว่า 'it is asserted that they are directly present in each datum of perception.'"
+      },
+      {
+        "id": "b2-004-c2",
+        "type": "comprehension",
+        "prompt": "What shift in explanation does the final sentence of the passage describe?",
+        "promptTh": "ประโยคสุดท้ายของบทความอธิบายการเปลี่ยนผ่านของวิธีอธิบายสรรพสิ่งอย่างไร?",
+        "options": [
+          "Returning to one universal idea that explains everything",
+          "Rejecting both perception and meaning altogether",
+          "Moving from a single universal idea to an infinite number of essences giving meaning to objects",
+          "Replacing all objects with a single mathematical model"
+        ],
+        "answer": "Moving from a single universal idea to an infinite number of essences giving meaning to objects",
+        "explanationTh": "ประโยค s6 ระบุว่า 'There is no longer a single idea explaining everything, but an infinite number of essences giving a meaning to an infinite number of objects.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-004-p1",
+        "type": "fill_blank",
+        "prompt": "Policies ___ by empirical evidence tend to achieve more durable social outcomes.",
+        "promptTh": "เลือก Participle ที่ถูกต้องเพื่อลดรูป Passive Relative Clause (which are informed)",
+        "options": ["inform", "informing", "informed", "to inform"],
+        "answer": "informed",
+        "explanationTh": "Policies เป็นผู้ถูกกระทำ (นโยบายที่ได้รับการชี้นำ/รองรับด้วยหลักฐาน) จึงใช้ Past Participle 'informed' ลดรูปจาก 'which are informed'"
+      },
+      {
+        "id": "b2-004-p2",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses a fronted participle clause WITHOUT a dangling modifier?",
+        "promptTh": "ประโยคใดใช้ Participle Clause ขึ้นต้นประโยคได้ถูกต้องตามหลักไวยากรณ์ (ประธานสอดคล้องกัน)?",
+        "options": [
+          "Recognizing the limits of pure logic, new methods were proposed.",
+          "Recognizing the limits of pure logic, thinkers proposed new methods.",
+          "Having rejected dogma, the debate became much clearer.",
+          "Brought to light by inquiry, the philosopher questioned every rule."
+        ],
+        "answer": "Recognizing the limits of pure logic, thinkers proposed new methods.",
+        "explanationTh": "ผู้ที่ 'Recognizing the limits' คือ 'thinkers' ซึ่งต้องวางเป็นประธานของประโยคหลักทันที ไม่ใช่ 'new methods' หรือ 'the debate'"
+      },
+      {
+        "id": "b2-004-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงคำต่อไปนี้ให้เป็นประโยค Participle Clause ที่สมบูรณ์",
+        "promptTh": "จัดเรียงให้ถูกต้องตามลำดับเหตุการณ์เชิงวิชาการ",
+        "options": ["the theory.", "Having examined", "revised", "researchers", "the evidence,"],
+        "answer": "Having examined the evidence, researchers revised the theory.",
+        "explanationTh": "โครงสร้างที่ถูกต้องคือ Having + V3 + Object, Subject + Verb: 'Having examined the evidence, researchers revised the theory.'"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Participle Clauses (V-ing / V3 / Having + V3) เพื่อลดรูปประโยคและเขียนภาษาวิชาการให้กระชับระดับ Band 7+"
+  },
+  {
+    "id": "b2-005",
+    "level": "B2",
+    "number": 5,
+    "title": "Modals of Deduction & Speculation (must have / might have)",
+    "titleTh": "การใช้ Modal Verbs เพื่อการคาดคะเนและอนุมาน (must have / might have)",
+    "subtitle": "Calibrate certainty when analyzing evidence, historical motives, and philosophical claims.",
+    "durationMin": 22,
+    "category": "Critical Thinking",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 4,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "การระบุระดับความมั่นใจด้วย Modal Perfects (Modal + have + V3)",
+      "explanationTh": "ในการวิเคราะห์ประวัติศาสตร์ วรรณกรรม หรือหลักฐานเชิงวิชาการ เราไม่เหมารวมทุกอย่างเป็นข้อเท็จจริงตายตัว แต่ใช้ Modal Verbs เพื่อบอกระดับความน่าจะเป็น โดยเฉพาะการอนุมานเหตุการณ์ในอดีตด้วยโครงสร้าง Modal + have + V3 เช่นที่นีตเชอตั้งคำถามว่า 'How could even Plato have endured life...?'",
+      "keyPoints": [
+        "must have + V3: มั่นใจสูงมากจากหลักฐาน (~90-95%) เช่น 'ต้องเคยเป็นเช่นนั้นแน่ๆ'",
+        "might / may / could have + V3: เป็นไปได้/คาดคะเน (~30-50%) หรือใช้ 'How could X have + V3?' เพื่อตั้งคำถามเชิงวิเคราะห์",
+        "can't / couldn't have + V3: เป็นไปไม่ได้ในทางตรรกะ (ข้อควรระวัง: ห้ามใช้ mustn't have + V3 ในความหมายนี้เด็ดขาด)"
+      ],
+      "patterns": [
+        {
+          "pattern": "Subject + must have + V3",
+          "meaningTh": "ย่อมต้องเคย...อย่างแน่นอน (อนุมานจากหลักฐานที่มี)"
+        },
+        {
+          "pattern": "Subject + may/might/could have + V3",
+          "meaningTh": "อาจเคย... (การคาดคะเนอย่างระมัดระวัง)"
+        },
+        {
+          "pattern": "Subject + can't/couldn't have + V3",
+          "meaningTh": "ไม่อาจเป็นไปได้ที่จะเคย... (ปฏิเสธเชิงตรรกะ)"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Without Aristophanes, Plato could scarcely have endured the Greek world he repudiated.",
+        "th": "หากปราศจากอริสโตฟาเนส เพลโตก็แทบไม่อาจทนใช้ชีวิตในโลกกรีกที่เขาปฏิเสธได้",
+        "context": "การใช้ could have + V3 เพื่อประเมินเงื่อนไขในอดีต (อ้างอิงจาก Nietzsche)"
+      },
+      {
+        "en": "Early critics must have regarded independent thinkers as threats to social order.",
+        "th": "นักวิจารณ์ยุคแรกย่อมต้องมองนักคิดอิสระว่าเป็นภัยต่อระเบียบสังคมอย่างแน่นอน",
+        "context": "การใช้ must have + V3 เพื่อสรุปความเป็นไปได้สูงจากบริบท"
+      },
+      {
+        "en": "The decline in urban air quality might have stemmed from lax industrial enforcement.",
+        "th": "คุณภาพอากาศในเมืองที่ลดลงอาจมีสาเหตุมาจากการบังคับใช้กฎหมายอุตสาหกรรมที่หละหลวม",
+        "context": "การใช้ might have + V3 เพื่อตั้งสมมติฐานอย่างรอบคอบใน IELTS Writing"
+      }
+    ],
+    "articleId": "b2-lib-005",
+    "comprehension": [
+      {
+        "id": "b2-005-c1",
+        "type": "comprehension",
+        "prompt": "Why does Nietzsche mention Aristophanes in the opening sentence?",
+        "promptTh": "เหตุใดนีตเชอจึงกล่าวถึงอริสโตฟาเนสในประโยคเปิดของบทความ?",
+        "options": [
+          "To argue that Aristophanes wrote better philosophy than Plato",
+          "To suggest Plato could scarcely have endured Greek life without Aristophanes",
+          "To prove that Plato never read Greek comedy",
+          "To criticize Aristophanes for lacking independence"
+        ],
+        "answer": "To suggest Plato could scarcely have endured Greek life without Aristophanes",
+        "explanationTh": "ประโยค s1 ใช้โครงสร้างเชิงวาทศิลป์ว่า 'How could even Plato have endured life—a Greek life which he repudiated—without an Aristophanes!'"
+      },
+      {
+        "id": "b2-005-c2",
+        "type": "comprehension",
+        "prompt": "According to the passage, how do ordinary people react if an independent thinker 'comes to grief'?",
+        "promptTh": "ตามบทความ คนทั่วไปตอบสนองอย่างไรเมื่อนักคิดอิสระประสบความพินาศ?",
+        "options": [
+          "They immediately rescue and celebrate the thinker.",
+          "They adopt the thinker's insights without hesitation.",
+          "They fail to comprehend it and neither feel it nor sympathize with it.",
+          "They punish themselves out of guilt."
+        ],
+        "answer": "They fail to comprehend it and neither feel it nor sympathize with it.",
+        "explanationTh": "ประโยค s4 ระบุว่า 'it is so far from the comprehension of men that they neither feel it, nor sympathize with it.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-005-p1",
+        "type": "fill_blank",
+        "prompt": "Given the strict censorship of that era, such radical manuscripts ___ circulated openly without disguise.",
+        "promptTh": "เลือก Modal Perfect ที่แสดงว่า 'เป็นไปไม่ได้ในทางตรรกะ' ในอดีต",
+        "options": ["mustn't have", "couldn't have", "shouldn't have", "mightn't"],
+        "answer": "couldn't have",
+        "explanationTh": "สำหรับความหมาย 'เป็นไปไม่ได้แน่ๆ ในอดีต' ต้องใช้ couldn't have + V3 หรือ can't have + V3 (ห้ามใช้ mustn't have)"
+      },
+      {
+        "id": "b2-005-p2",
+        "type": "multiple_choice",
+        "prompt": "Industrial output surged just as river pollution spiked; therefore, factory waste ___ contributed to the contamination.",
+        "promptTh": "เลือก Modal ที่ตรงกับหลักฐานที่ชี้ชัดว่ามีความเป็นไปได้สูงมาก",
+        "options": [
+          "must have",
+          "can't have",
+          "would rather have",
+          "needn't have"
+        ],
+        "answer": "must have",
+        "explanationTh": "หลักฐานสองอย่างเกิดสอดคล้องกันโดยตรง จึงเป็นการอนุมานที่มีความมั่นใจสูง ใช้ 'must have contributed'"
+      },
+      {
+        "id": "b2-005-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคคาดคะเนเชิงเหตุผลที่ถูกต้อง",
+        "promptTh": "ใช้โครงสร้าง Subject + must have + V3 + Object",
+        "options": ["severe criticism.", "Early thinkers", "faced", "must have"],
+        "answer": "Early thinkers must have faced severe criticism.",
+        "explanationTh": "ลำดับคำที่ถูกต้องคือ Early thinkers + must have + faced + severe criticism."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกแยกแยะระดับความมั่นใจด้วย Modals of Deduction (must have / might have / couldn't have) เพื่อการวิเคราะห์หลักฐานอย่างแม่นยำ"
+  },
+  {
+    "id": "b2-006",
+    "level": "B2",
+    "number": 6,
+    "title": "Cleft Sentences for Focus & Emphasis (It is X that...)",
+    "titleTh": "การใช้ Cleft Sentences เพื่อเน้นประเด็นสำคัญในข้อโต้แย้ง (It is X that...)",
+    "subtitle": "Spotlight specific causes, agents, or mechanisms using It-clefts and Wh-clefts.",
+    "durationMin": 24,
+    "category": "Philosophy",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 5,
+      "vocabDiversity": 4,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "การเน้นจุดสนใจด้วย It-Cleft และ Wh-Cleft",
+      "explanationTh": "Cleft Sentence คือการแยกประโยคเดี่ยวออกเป็นสองส่วนเพื่อ 'ฉายสปอตไลต์' ไปยังคำหรือวลีที่สำคัญที่สุดของข้อโต้แย้ง ช่วยเพิ่มคะแนน Grammatical Range ใน IELTS Writing และช่วยให้ผู้อ่านจับใจความหลักได้ทันที เช่นประโยคของนีตเชอ: 'it is precisely thereby that it attracts the more subtle minds'",
+      "keyPoints": [
+        "It-cleft: It is + [จุดเน้น] + that/who + [ส่วนที่เหลือ] เช่น 'It is this charm that sustains the debate.'",
+        "Contrastive It-cleft: It is not A, but B, that + [Verb] ใช้หักล้างความเข้าใจผิดแล้วชี้สาเหตุที่แท้จริง",
+        "Wh-cleft (What-cleft): What + [Clause] + is + [จุดเน้น] ใช้สรุปประเด็นสำคัญในย่อหน้า"
+      ],
+      "patterns": [
+        {
+          "pattern": "It is [Focused Noun/Phrase] that [Verb...]",
+          "meaningTh": "สิ่งนี้เอง (X) ที่เป็นผู้กระทำหรือก่อให้เกิด..."
+        },
+        {
+          "pattern": "It is not A, but B, that [Verb...]",
+          "meaningTh": "ไม่ใช่ A หากแต่เป็น B ต่างหากที่..."
+        },
+        {
+          "pattern": "What matters most is [Noun Phrase / that-clause].",
+          "meaningTh": "สิ่งที่สำคัญที่สุดก็คือ..."
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "It is precisely its refutability that attracts the more subtle philosophical minds.",
+        "th": "ความสามารถในการถูกหักล้างได้ของมันนี่เอง ที่ดึงดูดจิตใจนักปรัชญาอันเฉียบแหลม",
+        "context": "It-cleft เพื่อเน้นคุณสมบัติเฉพาะ (ปรับจาก Nietzsche)"
+      },
+      {
+        "en": "It is not lack of funding, but inefficient allocation, that undermines public transit.",
+        "th": "ไม่ใช่การขาดแคลนงบประมาณ แต่เป็นการจัดสรรที่ไร้ประสิทธิภาพต่างหาก ที่บ่อนทำลายระบบขนส่งสาธารณะ",
+        "context": "Contrastive It-cleft สำหรับย่อหน้าโต้แย้งใน IELTS Task 2"
+      },
+      {
+        "en": "What distinguishes durable reforms from short-lived gestures is institutional accountability.",
+        "th": "สิ่งที่แยกการปฏิรูปที่ยั่งยืนออกจากท่าทีฉาบฉวย ก็คือความรับผิดรับชอบของสถาบัน",
+        "context": "Wh-cleft เพื่อเปิดประโยคสรุปประเด็น"
+      }
+    ],
+    "articleId": "b2-lib-028",
+    "comprehension": [
+      {
+        "id": "b2-006-c1",
+        "type": "comprehension",
+        "prompt": "According to Nietzsche, why does a refutable theory like 'free will' continue to attract subtle minds?",
+        "promptTh": "ตามความเห็นของนีตเชอ เหตุใดทฤษฎีที่ถูกหักล้างได้ง่ายอย่าง 'เจตจำนงเสรี' จึงยังดึงดูดนักคิดที่เฉียบแหลมอยู่เสมอ?",
+        "options": [
+          "Because it has already been proven mathematically beyond doubt",
+          "Because its very refutability challenges thinkers who feel strong enough to disprove it",
+          "Because philosophers are forbidden from questioning it",
+          "Because older atomists forced everyone to accept it"
+        ],
+        "answer": "Because its very refutability challenges thinkers who feel strong enough to disprove it",
+        "explanationTh": "ประโยค s2-s3 ระบุว่าความน่าดึงดูดอยู่ที่การถูกหักล้างได้ ('it is precisely thereby that it attracts the more subtle minds') และจะมีผู้ที่รู้สึกว่าตนแกร่งพอจะหักล้างมันปรากฏตัวขึ้นเสมอ"
+      },
+      {
+        "id": "b2-006-c2",
+        "type": "comprehension",
+        "prompt": "Beyond sensation and thinking, what does Nietzsche claim the 'will' fundamentally is?",
+        "promptTh": "นอกเหนือจากผัสสะและความคิด นีตเชออ้างว่า 'เจตจำนง' (the will) โดยแก่นแท้แล้วคืออะไร?",
+        "options": [
+          "A purely passive reflection of natural law",
+          "An atomic particle inside the brain",
+          "Above all an emotion—specifically the emotion of command",
+          "A harmless habit of everyday language"
+        ],
+        "answer": "Above all an emotion—specifically the emotion of command",
+        "explanationTh": "ประโยค s5 ระบุว่า 'the will is not only a complex of sensation and thinking, but it is above all an EMOTION, and in fact the emotion of the command.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-006-p1",
+        "type": "fill_blank",
+        "prompt": "It is precisely through rigorous debate ___ weak assumptions are exposed.",
+        "promptTh": "เติมคำเชื่อมในโครงสร้าง It-cleft ที่เน้นกลุ่มคำบุพบท (through rigorous debate)",
+        "options": ["that", "what", "whom", "whereby"],
+        "answer": "that",
+        "explanationTh": "ในโครงสร้าง It is + [Prepositional Phrase] + that + [Clause] ต้องใช้ 'that' เสมอ (ห้ามใช้ what หรือ whereby)"
+      },
+      {
+        "id": "b2-006-p2",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยค It-cleft ที่เน้นความสม่ำเสมอ",
+        "promptTh": "โครงสร้าง It is + [Focus] + that + [Verb + Object]",
+        "options": ["true fluency.", "that builds", "It is", "consistent practice"],
+        "answer": "It is consistent practice that builds true fluency.",
+        "explanationTh": "ประโยค Cleft ที่ถูกต้องคือ 'It is consistent practice that builds true fluency.'"
+      },
+      {
+        "id": "b2-006-p3",
+        "type": "translation",
+        "prompt": "Rewrite this sentence as an It-cleft emphasizing 'poor urban planning': \"Poor urban planning causes severe traffic congestion.\"",
+        "promptTh": "เขียนประโยคใหม่เป็น It-cleft เพื่อเน้นคำว่า poor urban planning",
+        "hint": "ขึ้นต้นด้วย It is poor urban planning that...",
+        "answer": "It is poor urban planning that causes severe traffic congestion.",
+        "acceptedAnswers": [
+          "It is poor urban planning that causes severe traffic congestion.",
+          "It is poor urban planning that causes severe traffic congestion",
+          "It is poor urban planning which causes severe traffic congestion.",
+          "It is poor urban planning which causes severe traffic congestion"
+        ],
+        "explanationTh": "ย้ายจุดเน้น 'poor urban planning' มาหลัง 'It is' แล้วเชื่อมด้วย 'that': It is poor urban planning that causes severe traffic congestion."
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ It-cleft และ Wh-cleft เพื่อควบคุมจุดเน้นและสร้างน้ำหนักให้ข้อโต้แย้งระดับ Band 7.0–7.5"
+  },
+  {
+    "id": "b2-007",
+    "level": "B2",
+    "number": 7,
+    "title": "Hedging & Academic Caution (tend to / appears to / arguably)",
+    "titleTh": "การใช้ Hedging เพื่อความระมัดระวังทางวิชาการ (IELTS Band 7.0–7.5 Precision)",
+    "subtitle": "Avoid sweeping overgeneralizations with cautious verbs, modals, and epistemic adverbs.",
+    "durationMin": 24,
+    "category": "Discourse",
+    "difficulty": {
+      "sentenceLength": "Long",
+      "structureComplexity": 4,
+      "vocabDiversity": 5,
+      "inferenceLevel": 4
+    },
+    "learn": {
+      "titleTh": "ศิลปะการถ่วงน้ำหนักคำกล่าวด้วย Hedging Language",
+      "explanationTh": "ข้อผิดพลาดใหญ่ที่ฉุดคะแนนการเขียนให้ติดอยู่แถว Band 6.0 คือการสรุปแบบเหมารวมสุดโต่ง (เช่น always, never, proves, everyone) ในระดับ B2–C1 ผู้เขียนต้องใช้ Hedging หรือ 'ภาษาแสดงความระมัดระวัง' เพื่อสะท้อนความซับซ้อนของความจริง เช่นเดียวกับที่มาเคียเวลลีเขียนว่า 'a democracy tends to degenerate into anarchy'",
+      "keyPoints": [
+        "Verbs of tendency & appearance: tend to (มีแนวโน้มจะ), appear to / seem to (ดูเหมือนว่า)",
+        "Epistemic adverbs: arguably (อาจกล่าวได้ว่า/มีเหตุผลรองรับ), largely (โดยส่วนใหญ่), predominantly (เป็นหลัก)",
+        "Frequency & scope qualifiers: in many cases, to a certain extent, is liable to, may well + V.inf"
+      ],
+      "patterns": [
+        {
+          "pattern": "X tends to + V.inf rather than + V.inf.",
+          "meaningTh": "X มีแนวโน้มที่จะ... มากกว่าที่จะ..."
+        },
+        {
+          "pattern": "X appears to + V.inf, particularly when...",
+          "meaningTh": "ดูเหมือนว่า X จะ... โดยเฉพาะอย่างยิ่งเมื่อ..."
+        },
+        {
+          "pattern": "Arguably, [Claim] holds true primarily in...",
+          "meaningTh": "อาจโต้แย้ง/กล่าวอย่างมีเหตุผลได้ว่า [ข้อเสนอ] เป็นจริงหลักๆ ในบริบทของ..."
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "Without institutional checks, unchecked democracy tends to degenerate into disorder.",
+        "th": "หากปราศจากกลไกถ่วงดุลทางสถาบัน ประชาธิปไตยที่ไร้การควบคุมมีแนวโน้มจะเสื่อมถอยลงสู่ความไร้ระเบียบ",
+        "context": "การใช้ tends to เพื่อแสดงแนวโน้มโดยไม่เหมารวมตายตัว (จาก Machiavelli)"
+      },
+      {
+        "en": "Early exposure to critical reading appears to strengthen analytical reasoning in later life.",
+        "th": "การได้สัมผัสการอ่านเชิงวิพากษ์ตั้งแต่วัยเยาว์ดูเหมือนจะช่วยเสริมสร้างเหตุผลเชิงวิเคราะห์ในภายหลัง",
+        "context": "การใช้ appears to เพื่อรายงานผลอย่างระมัดระวังระดับ Band 7+"
+      },
+      {
+        "en": "Public investment in libraries is arguably one of the most equitable educational reforms.",
+        "th": "การลงทุนภาครัฐในห้องสมุดนับได้ว่าอาจเป็นหนึ่งในการปฏิรูปการศึกษาที่เท่าเทียมที่สุด",
+        "context": "การใช้ arguably เพื่อวางจุดยืนเชิงวิเคราะห์อย่างมีน้ำหนักและสุภาพทางวิชาการ"
+      }
+    ],
+    "articleId": "b2-lib-034",
+    "comprehension": [
+      {
+        "id": "b2-007-c1",
+        "type": "comprehension",
+        "prompt": "Why is it easy to slip imperceptibly from a good form of government to a bad one, according to Machiavelli?",
+        "promptTh": "ตามบทความของมาเคียเวลลี เหตุใดการปกครองที่ดีจึงแปรเปลี่ยนไปสู่รูปแบบที่เลวร้ายได้อย่างแทบไม่รู้ตัว?",
+        "options": [
+          "Because citizens actively vote for tyranny every decade",
+          "Because each bad form closely resembles the good form it depends upon",
+          "Because all laws are written in secret by aristocrats",
+          "Because geography makes stable government impossible"
+        ],
+        "answer": "Because each bad form closely resembles the good form it depends upon",
+        "explanationTh": "ประโยค s2 ระบุว่า 'each so like that to which it is related, that it is easy to pass imperceptibly from the one to the other.'"
+      },
+      {
+        "id": "b2-007-c2",
+        "type": "comprehension",
+        "prompt": "How did the criteria for choosing rulers change once people developed a sense of what was honorable and just?",
+        "promptTh": "เกณฑ์ในการเลือกผู้ปกครองเปลี่ยนไปอย่างไรเมื่อผู้คนเริ่มตระหนักถึงสิ่งที่ทรงเกียรติและยุติธรรม?",
+        "options": [
+          "They chose whoever inherited the largest fortune.",
+          "They abandoned rulers altogether and lived in anarchy.",
+          "They looked for the most prudent and just person rather than the strongest.",
+          "They selected rulers purely by physical combat."
+        ],
+        "answer": "They looked for the most prudent and just person rather than the strongest.",
+        "explanationTh": "ประโยค s6 ระบุว่า 'men no longer looked about for the strongest, but for him who was the most prudent and the most just.'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-007-p1",
+        "type": "multiple_choice",
+        "prompt": "Which sentence demonstrates appropriate IELTS Band 7.5 academic hedging?",
+        "promptTh": "ประโยคใดใช้ภาษาถ่วงน้ำหนัก (Hedging) ได้เหมาะสมกับงานเขียนวิชาการมากที่สุด?",
+        "options": [
+          "Social media always destroys every teenager's attention span completely.",
+          "Excessive social media use appears to erode sustained attention among adolescents.",
+          "Social media definitely proves that young people never read books anymore.",
+          "Everyone agrees that smartphones are 100% harmful in all classrooms."
+        ],
+        "answer": "Excessive social media use appears to erode sustained attention among adolescents.",
+        "explanationTh": "ตัวเลือกนี้ใช้ 'appears to' และระบุขอบเขต 'Excessive... among adolescents' แทนคำสุดโต่งอย่าง always / never / 100%"
+      },
+      {
+        "id": "b2-007-p2",
+        "type": "fill_blank",
+        "prompt": "Rapid urban growth without affordable housing ___ widen socioeconomic disparities.",
+        "promptTh": "เลือกสำนวน Hedging ที่แสดงแนวโน้มเชิงวิชาการได้อย่างเหมาะสม",
+        "options": ["never fails to", "tends to", "must always", "proves to"],
+        "answer": "tends to",
+        "explanationTh": "'tends to + V.inf' แสดงแนวโน้มโดยทั่วไปอย่างระมัดระวัง ส่วน never fails to และ must always เป็นการเหมารวมเกินจริง"
+      },
+      {
+        "id": "b2-007-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคที่ใช้ adverb เชิงวิชาการ (arguably) อย่างถูกต้อง",
+        "promptTh": "วาง arguably หน้าคำกริยาหลัก",
+        "options": ["for many employees.", "arguably", "Remote work", "improves focus"],
+        "answer": "Remote work arguably improves focus for many employees.",
+        "explanationTh": "ตำแหน่งธรรมชาติของ adverb 'arguably' คือหน้ากริยาแท้: 'Remote work arguably improves focus for many employees.'"
+      }
+    ],
+    "reviewSummaryTh": "คุณได้ฝึกใช้ Hedging (tend to / appears to / arguably) เพื่อหลีกเลี่ยงการสรุปสุดโต่งและยกระดับความน่าเชื่อถือทางวิชาการ"
+  },
+  {
+    "id": "b2-008",
+    "level": "B2",
+    "number": 8,
+    "title": "Counter-Arguments & Balanced Synthesis (IELTS Band 7+ Structure)",
+    "titleTh": "การโต้แย้งและสังเคราะห์มุมมองอย่างสมดุล (โครงสร้าง IELTS Band 7+)",
+    "subtitle": "Concede opposing views gracefully and synthesize nuanced conclusions.",
+    "durationMin": 25,
+    "category": "Literature",
+    "difficulty": {
+      "sentenceLength": "Complex",
+      "structureComplexity": 5,
+      "vocabDiversity": 5,
+      "inferenceLevel": 5
+    },
+    "learn": {
+      "titleTh": "สถาปัตยกรรม 3 ขั้นของข้อโต้แย้งที่สมดุล (Concession → Pivot → Synthesis)",
+      "explanationTh": "การได้ Band 7.0–7.5+ ใน IELTS Writing และ Critical Reading ต้องแสดงให้เห็นว่าคุณเข้าใจทั้งสองด้านของเหรียญ ไม่ใช่เห็นด้วยหรือคัดค้านแบบด้านเดียว เทคนิคสำคัญคือการยอมรับน้ำหนักของอีกฝ่าย (Concession) แล้วหักมุมหรือถ่วงดุลด้วยหลักฐาน (Pivot) ก่อนสรุปสังเคราะห์ความหมายที่ลึกซึ้งกว่าเดิม (Synthesis) ดังที่บทวิเคราะห์ Crime and Punishment ใช้ 'On the one hand... On the other...' เชื่อมความหมายคู่ตรงข้าม",
+      "keyPoints": [
+        "1. Concession (ยอมรับอย่างมีเหตุผล): Admittedly, ... / While it is undeniable that ..., / Granted, ...",
+        "2. Counter-weight / Pivot (หักล้างหรือถ่วงดุล): Nevertheless, ... / Yet this perspective overlooks ... / On the one hand..., on the other...",
+        "3. Synthesis (สรุปสังเคราะห์ระดับสูง): Ultimately, rather than treating X and Y as mutually exclusive, ..."
+      ],
+      "patterns": [
+        {
+          "pattern": "While [Opposing Point] holds merit, [Main Claim] remains more compelling because...",
+          "meaningTh": "แม้ว่า [ประเด็นอีกฝ่าย] จะมีส่วนถูก แต่ [ข้อเสนอหลัก] ยังคงมีน้ำหนักมากกว่าเพราะ..."
+        },
+        {
+          "pattern": "Admittedly, [Concession]. Nevertheless, [Counter-argument].",
+          "meaningTh": "จริงอยู่ที่ [ข้อเท็จจริงอีกด้าน] ถึงกระนั้น [ข้อโต้แย้งหลัก]..."
+        },
+        {
+          "pattern": "On the one hand, [Aspect A]; on the other, [Aspect B].",
+          "meaningTh": "ในแง่หนึ่ง [มิติ A] แต่อีกแง่หนึ่ง [มิติ B]"
+        }
+      ]
+    },
+    "examples": [
+      {
+        "en": "On the one hand, the syllable 'kol' evokes violent splitting; on the other, it recalls the redemptive sound of church bells.",
+        "th": "ในแง่หนึ่ง พยางค์ 'kol' สื่อถึงการสับและแยกตัวอันรุนแรง แต่อีกแง่หนึ่งก็ชวนให้นึกถึงเสียงระฆังโบสถ์อันเป็นพลังแห่งการไถ่บาป",
+        "context": "การวางสองขั้วความหมายคู่กันอย่างสมดุล (จาก Crime and Punishment)"
+      },
+      {
+        "en": "Admittedly, automation displaces routine clerical work; nevertheless, it frequently creates higher-skilled analytical roles.",
+        "th": "จริงอยู่ที่ระบบอัตโนมัติเข้ามาแทนที่งานเอกสารซ้ำซาก ถึงกระนั้น มันก็มักสร้างบทบาทเชิงวิเคราะห์ที่ใช้ทักษะสูงขึ้นตามมา",
+        "context": "โครงสร้าง Concession + Pivot ด้วย Nevertheless สำหรับ IELTS Task 2"
+      },
+      {
+        "en": "While strict environmental mandates may raise short-term costs, they ultimately safeguard long-term economic resilience.",
+        "th": "แม้ว่าข้อบังคับด้านสิ่งแวดล้อมที่เข้มงวดอาจเพิ่มต้นทุนระยะสั้น แต่ท้ายที่สุดแล้วมันช่วยคุ้มครองความยืดหยุ่นทางเศรษฐกิจในระยะยาว",
+        "context": "การสังเคราะห์ข้อดี-ข้อเสียระหว่างระยะสั้นกับระยะยาว"
+      }
+    ],
+    "articleId": "b2-lib-024",
+    "comprehension": [
+      {
+        "id": "b2-008-c1",
+        "type": "comprehension",
+        "prompt": "What opposed meanings does the syllable 'kol' carry in the passage?",
+        "promptTh": "พยางค์ 'kol' มีความหมายคู่ตรงข้ามใดบ้างในบทความ?",
+        "options": [
+          "Economic wealth versus physical poverty",
+          "Axe murders and schism (kolot') versus church bells and potential redemption (kolokol)",
+          "Academic philosophy versus political law",
+          "Childhood innocence versus old age"
+        ],
+        "answer": "Axe murders and schism (kolot') versus church bells and potential redemption (kolokol)",
+        "explanationTh": "ประโยค s4-s6 อธิบายว่า kolot' (สับ/แยก) เชื่อมโยงกับการฆาตกรรมและการแยกตัว ส่วน kolokol (ระฆัง) เชื่อมโยงทั้งการฆาตกรรมและพลังแห่งการไถ่บาปของศาสนจักร"
+      },
+      {
+        "id": "b2-008-c2",
+        "type": "comprehension",
+        "prompt": "Why does the painter Nikolai confess to a crime he did not commit?",
+        "promptTh": "เหตุใดช่างทาสีชื่อนิโคไลจึงสารภาพผิดในอาชญากรรมที่ตนเองไม่ได้ก่อ?",
+        "options": [
+          "To protect Raskolnikov for a financial reward",
+          "Out of fear of Porfiry's threats",
+          "Out of an excess of religious fervor and a search for redemption",
+          "Because he genuinely forgot where he had been"
+        ],
+        "answer": "Out of an excess of religious fervor and a search for redemption",
+        "explanationTh": "ประโยค s3 ระบุชัดเจนว่า 'confesses to a crime he didn't commit out of an excess of religious fervor, seeking redemption'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-008-p1",
+        "type": "fill_blank",
+        "prompt": "___ strict regulations may slow short-term expansion, they remain vital for long-term stability.",
+        "promptTh": "เลือกคำเชื่อมเพื่อยอมรับประเด็นอีกฝ่ายหน้าประโยคที่มี Subject + Verb ครบถ้วน",
+        "options": ["Despite", "While", "Nevertheless", "On the other hand"],
+        "answer": "While",
+        "explanationTh": "ด้านหลังช่องว่างเป็นประโยคสมบูรณ์ (strict regulations may slow...) จึงต้องใช้ Conjunction 'While' (ในขณะที่/แม้ว่า) ส่วน Despite ต้องตามด้วยนามวลี"
+      },
+      {
+        "id": "b2-008-p2",
+        "type": "multiple_choice",
+        "prompt": "Admittedly, universal subsidies ease immediate living costs. ___, poorly targeted aid can strain public budgets over time.",
+        "promptTh": "เลือกตัวเชื่อมหักล้าง/ถ่วงดุล (Pivot) ที่สอดคล้องกับ 'Admittedly' มากที่สุด",
+        "options": [
+          "Consequently",
+          "Nevertheless",
+          "Furthermore",
+          "Similarly"
+        ],
+        "answer": "Nevertheless",
+        "explanationTh": "เมื่อขึ้นต้นประโยคแรกด้วย 'Admittedly' เพื่อยอมรับข้อดีของอีกฝ่าย ประโยคถัดมาต้องใช้ 'Nevertheless' หรือ 'However' เพื่อหักมุมกลับสู่ประเด็นถ่วงดุล"
+      },
+      {
+        "id": "b2-008-p3",
+        "type": "sentence_order",
+        "prompt": "เรียงคำให้เป็นประโยคสังเคราะห์มุมมองที่สมดุล",
+        "promptTh": "ใช้โครงสร้าง While [Clause 1], [Clause 2]",
+        "options": ["continuous adaptation.", "While technology", "it also demands", "increases efficiency,"],
+        "answer": "While technology increases efficiency, it also demands continuous adaptation.",
+        "explanationTh": "ประโยคสังเคราะห์ที่สมบูรณ์คือ 'While technology increases efficiency, it also demands continuous adaptation.'"
+      }
+    ],
+    "reviewSummaryTh": "คุณจบหลักสูตร B2 ครบทั้ง 8 บทเรียนแล้ว! พร้อมนำโครงสร้างระดับ IELTS Band 7.0–7.5 ทั้ง Participle Clauses, Modals of Deduction, Cleft Sentences, Hedging และ Balanced Synthesis ไปใช้จริง"
   }
 ]
