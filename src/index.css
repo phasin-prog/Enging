@@ -29,10 +29,20 @@
 
   body {
     font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
     background-color: var(--bg-canvas);
     color: var(--ink-primary);
     -webkit-tap-highlight-color: transparent;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   ::selection {
@@ -61,6 +71,42 @@
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+/* Typographic Role Scale (Thai + English mixed-script tuned) */
+.type-display {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.type-heading {
+  font-size: 1.3125rem;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+
+.type-body-th {
+  font-size: 0.9375rem;
+  line-height: 1.78;
+}
+
+.dark .type-body-th {
+  line-height: 1.84;
+  letter-spacing: 0.006em;
+}
+
+.type-reading-en {
+  font-family: var(--font-serif);
+  max-width: 68ch;
+  line-height: 1.78;
+}
+
+.dark .type-reading-en {
+  line-height: 1.85;
+  letter-spacing: 0.008em;
 }
 
 /* Subtle themed scrollbar */

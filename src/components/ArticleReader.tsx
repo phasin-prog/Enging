@@ -302,12 +302,12 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
 
   const fontSizeClass =
     settings.fontSize === 'sm'
-      ? 'text-base leading-relaxed'
+      ? 'text-[16px] leading-[1.75] dark:leading-[1.82]'
       : settings.fontSize === 'lg'
-        ? 'text-xl leading-relaxed'
+        ? 'text-[20px] leading-[1.8] dark:leading-[1.86]'
         : settings.fontSize === 'xl'
-          ? 'text-2xl leading-relaxed'
-          : 'text-lg leading-relaxed';
+          ? 'text-[22px] leading-[1.82] dark:leading-[1.88]'
+          : 'text-[18px] leading-[1.78] dark:leading-[1.85]';
 
   const existingBookmark = bookmarks[article.id];
 
@@ -556,7 +556,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
               )}
             </div>
 
-            <div className={`reading-serif space-y-2.5 ${fontSizeClass}`}>
+            <div className={`type-reading-en space-y-3 ${fontSizeClass}`}>
               {p.sentences.map((s, sIndex) => {
                 const sid = `${p.id}-${s.id}`;
                 const isActive = activeSentenceId === sid;
@@ -569,23 +569,23 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
                         startPlaybackFrom(flatIdx);
                       }
                     }}
-                    className={`rounded-xl px-2.5 py-1.5 -mx-2.5 cursor-pointer transition-colors ${
+                    className={`rounded-xl px-3 py-2 -mx-3 cursor-pointer transition-colors ${
                       isActive
-                        ? 'bg-amber-100/90 dark:bg-amber-500/20 text-slate-950 dark:text-amber-50 ring-1 ring-amber-400/50'
-                        : 'hover:bg-slate-50 dark:hover:bg-slate-800/50'
+                        ? 'bg-amber-100/90 dark:bg-amber-500/20 text-stone-950 dark:text-amber-50 ring-1 ring-amber-500/50'
+                        : 'hover:bg-[#FAF8F4] dark:hover:bg-[#222630]'
                     }`}
                   >
-                    <p className="text-slate-800 dark:text-slate-100">
+                    <p className="text-stone-900 dark:text-stone-100">
                       {renderSentenceText(s.text)}
                     </p>
                     {showTranslation && (
-                      <p className="mt-1 text-sm font-sans text-slate-500 dark:text-slate-400 leading-normal">
+                      <p className="mt-1.5 font-sans type-body-th text-stone-600 dark:text-stone-400">
                         {s.textTh}
                       </p>
                     )}
                     {existingBookmark?.paragraphIndex === pIndex &&
                       existingBookmark?.sentenceIndex === sIndex && (
-                        <span className="inline-block mt-1 text-[10px] font-sans uppercase tracking-wider text-amber-600 dark:text-amber-400 font-semibold">
+                        <span className="inline-block mt-1.5 text-[11px] font-sans uppercase tracking-wider text-amber-700 dark:text-amber-400 font-semibold">
                           ● Bookmarked
                         </span>
                       )}

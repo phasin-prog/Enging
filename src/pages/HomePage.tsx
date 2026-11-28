@@ -99,10 +99,10 @@ export const HomePage: React.FC<HomePageProps> = ({
     <div className="space-y-6 pb-8">
       {/* Editorial Header */}
       <div className="pt-1 space-y-1">
-        <h1 className="text-3xl font-bold tracking-tight text-stone-900 dark:text-stone-100 leading-tight">
+        <h1 className="type-display text-stone-900 dark:text-stone-100">
           Keep learning.
         </h1>
-        <p className="text-sm text-stone-600 dark:text-stone-400">
+        <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
           {dayName} · A little progress every day.
         </p>
       </div>

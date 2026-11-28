@@ -60,10 +60,10 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({
     <div className="space-y-4 pb-8">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-stone-900 dark:text-stone-100">
+          <h1 className="type-display text-stone-900 dark:text-stone-100">
             Reading Library
           </h1>
-          <p className="text-xs text-stone-600 dark:text-stone-400 mt-0.5 tabular-nums">
+          <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400 mt-1 tabular-nums">
             คลังบทความ {articles.length.toLocaleString()} เรื่อง · แตะคำศัพท์ได้ทุกคำ · Karaoke Audio
           </p>
         </div>

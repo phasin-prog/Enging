@@ -57,10 +57,10 @@ export const LearnPage: React.FC<LearnPageProps> = ({ onOpenLesson }) => {
   return (
     <div className="space-y-5 pb-8">
       <div>
-        <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
+        <h1 className="type-display text-stone-900 dark:text-stone-100">
           Curriculum A1–C2
         </h1>
-        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+        <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400 mt-1">
           เลือกพัฒนาตามระดับความสามารถ พร้อมระบบ Difficulty Progression
         </p>
       </div>

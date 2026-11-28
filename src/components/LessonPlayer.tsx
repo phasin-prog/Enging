@@ -113,24 +113,24 @@ export const LessonPlayer: React.FC<LessonPlayerProps> = ({ lesson, onExit }) =>
       </div>
 
       {/* Lesson Title & Difficulty Progression */}
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
+      <div className="pt-1">
+        <h1 className="type-display text-stone-900 dark:text-stone-100">
           Lesson {String(lesson.number).padStart(2, '0')} — {lesson.title}
         </h1>
-        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+        <p className="type-body-th text-stone-600 dark:text-stone-400 mt-1.5">
           {lesson.titleTh} · {lesson.subtitle}
         </p>
-        <div className="flex flex-wrap gap-2 mt-3 text-[11px] text-slate-600 dark:text-slate-300">
-          <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
+        <div className="flex flex-wrap gap-2 mt-3 text-xs text-stone-600 dark:text-stone-300 tabular-nums">
+          <span className="px-2.5 py-1 rounded-lg bg-[#EFEAE0] dark:bg-[#222630]">
             Sentences: {lesson.difficulty.sentenceLength}
           </span>
-          <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
+          <span className="px-2.5 py-1 rounded-lg bg-[#EFEAE0] dark:bg-[#222630]">
             Structure: {lesson.difficulty.structureComplexity}/5
           </span>
-          <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
+          <span className="px-2.5 py-1 rounded-lg bg-[#EFEAE0] dark:bg-[#222630]">
             Vocab: {lesson.difficulty.vocabDiversity}/5
           </span>
-          <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
+          <span className="px-2.5 py-1 rounded-lg bg-[#EFEAE0] dark:bg-[#222630]">
             Inference: {lesson.difficulty.inferenceLevel}/5
           </span>
         </div>
@@ -158,31 +158,31 @@ export const LessonPlayer: React.FC<LessonPlayerProps> = ({ lesson, onExit }) =>
 
       {/* Step Content */}
       {step === 0 && (
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-5">
+        <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-5 sm:p-6 space-y-5">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+            <span className="text-xs font-semibold uppercase tracking-wider text-amber-800 dark:text-amber-400">
               01. Learn — เรียนรู้หลักการ
             </span>
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white mt-1">
+            <h2 className="type-heading text-stone-900 dark:text-stone-100 mt-1.5">
               {lesson.learn.titleTh}
             </h2>
           </div>
 
-          <p className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          <p className="type-body-th text-stone-700 dark:text-stone-300">
             {lesson.learn.explanationTh}
           </p>
 
-          <div className="space-y-2">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <div className="space-y-2.5 pt-1">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
               ประเด็นสำคัญ
             </h3>
-            <ul className="space-y-2">
+            <ul className="space-y-2.5">
               {lesson.learn.keyPoints.map((kp, i) => (
                 <li
                   key={i}
-                  className="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-200"
+                  className="flex items-start gap-2.5 type-body-th text-stone-700 dark:text-stone-200"
                 >
-                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
                   <span>{kp}</span>
                 </li>
               ))}
