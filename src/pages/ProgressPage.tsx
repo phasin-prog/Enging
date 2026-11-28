@@ -9,6 +9,7 @@ import {
   Trash2,
   Volume2,
 } from 'lucide-react';
+import { LessonReviewModal } from '../components/LessonReviewModal';
 import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
 import { isVocabDue } from '../services/srs';
@@ -47,6 +48,8 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
   const [vocabFilter, setVocabFilter] = useState<'all' | 'fav' | 'due'>('all');
   const [srsSessionActive, setSrsSessionActive] = useState(false);
   const [srsShowBack, setSrsShowBack] = useState(false);
+  const [reviewLesson, setReviewLesson] = useState<Lesson | null>(null);
+  const [nowMs] = useState(() => Date.now());
 
   // Notebook form state
   const [noteTitle, setNoteTitle] = useState('');
@@ -73,10 +76,17 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
   const reviewQueue = useMemo(
     () =>
       lessons.filter((l) => {
-        const st = progressMap[l.id]?.status;
-        return st === 'completed' || st === 'in_progress';
+        const prog = progressMap[l.id];
+        if (!prog) return false;
+        if (prog.status === 'completed' || prog.status === 'in_progress') {
+          return true;
+        }
+        if (prog.status === 'mastered' && prog.nextReviewAt) {
+          return new Date(prog.nextReviewAt).getTime() <= nowMs;
+        }
+        return false;
       }),
-    [lessons, progressMap]
+    [lessons, progressMap, nowMs]
   );
 
   const dueVocab = useMemo(
@@ -223,30 +233,49 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
             </div>
             {reviewQueue.length === 0 ? (
               <p className="text-xs text-slate-500">
-                ยังไม่มีบทเรียนที่ค้างทบทวนในขณะนี้
+                ยังไม่มีบทเรียนที่ถึงกำหนดทบทวนในขณะนี้ (เมื่อเรียนจบบทเรียน ระบบจะจัดตารางทบทวนให้อัตโนมัติ)
               </p>
             ) : (
               <div className="space-y-2">
-                {reviewQueue.map((lesson) => (
-                  <button
-                    key={lesson.id}
-                    type="button"
-                    onClick={() => onOpenLesson(lesson)}
-                    className="w-full text-left p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 flex items-center justify-between"
-                  >
-                    <div>
-                      <div className="text-xs font-semibold text-amber-600 dark:text-amber-400">
-                        {lesson.level} · Lesson {lesson.number}
-                      </div>
-                      <div className="text-sm font-medium text-slate-900 dark:text-white">
-                        {lesson.title}
-                      </div>
+                {reviewQueue.map((lesson) => {
+                  const prog = progressMap[lesson.id];
+                  const isDue =
+                    prog?.nextReviewAt &&
+                    new Date(prog.nextReviewAt).getTime() <= nowMs;
+                  return (
+                    <div
+                      key={lesson.id}
+                      className="p-3 rounded-xl bg-[#FAF8F4] dark:bg-[#222630] flex items-center justify-between gap-2"
+                    >
+                      <button
+                        type="button"
+                        onClick={() => onOpenLesson(lesson)}
+                        className="text-left flex-1 min-w-0"
+                      >
+                        <div className="flex items-center gap-2 text-xs font-semibold text-amber-700 dark:text-amber-400">
+                          <span>
+                            {lesson.level} · Lesson {lesson.number}
+                          </span>
+                          {isDue && (
+                            <span className="px-1.5 py-0.5 rounded bg-amber-700/12 dark:bg-amber-500/20 text-[10px]">
+                              Due Review
+                            </span>
+                          )}
+                        </div>
+                        <div className="text-sm font-medium text-stone-900 dark:text-stone-100 truncate">
+                          {lesson.title}
+                        </div>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setReviewLesson(lesson)}
+                        className="px-3 py-1.5 rounded-lg bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 text-xs font-semibold shrink-0"
+                      >
+                        ทบทวน
+                      </button>
                     </div>
-                    <span className="text-xs text-slate-500 capitalize">
-                      {progressMap[lesson.id]?.status.replace('_', ' ')}
-                    </span>
-                  </button>
-                ))}
+                  );
+                })}
               </div>
             )}
           </div>
@@ -613,6 +642,12 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
             </div>
           ))}
         </div>
+      )}
+      {reviewLesson && (
+        <LessonReviewModal
+          lesson={reviewLesson}
+          onClose={() => setReviewLesson(null)}
+        />
       )}
     </div>
   );

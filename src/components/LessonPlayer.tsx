@@ -73,6 +73,10 @@ export const LessonPlayer: React.FC<LessonPlayerProps> = ({ lesson, onExit }) =>
       existing?.status === 'completed' || existing?.status === 'mastered';
     const nextStatus = accuracy >= 0.8 ? 'mastered' : 'completed';
 
+    const intervalDays = nextStatus === 'mastered' ? 6 : 1;
+    const nextReview = new Date();
+    nextReview.setDate(nextReview.getDate() + intervalDays);
+
     await updateLessonProgress(
       {
         lessonId: lesson.id,
@@ -86,6 +90,9 @@ export const LessonPlayer: React.FC<LessonPlayerProps> = ({ lesson, onExit }) =>
           nextStatus === 'mastered'
             ? new Date().toISOString()
             : existing?.masteredAt,
+        nextReviewAt: nextReview.toISOString(),
+        reviewInterval: intervalDays,
+        reviewCount: existing?.reviewCount ?? 0,
       },
       wasCompleted ? 0 : 1,
       totalQuestions,

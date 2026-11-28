@@ -122,6 +122,9 @@ export interface LessonProgress {
   attempts: number;
   lastStudiedAt: string;
   masteredAt?: string;
+  nextReviewAt?: string;
+  reviewInterval?: number;
+  reviewCount?: number;
 }
 
 export interface SavedVocab extends VocabItem {
