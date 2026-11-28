@@ -8,6 +8,7 @@ import type {
   LessonProgress,
   MistakeEntry,
   NotebookEntry,
+  PlacementAttemptRecord,
   ReadingBookmark,
   SavedVocab,
   VocabItem,
@@ -52,6 +53,7 @@ export interface AppContextValue {
   logStudyTime: (readingSec: number, listeningSec: number) => Promise<void>;
   refreshAllData: () => Promise<void>;
   setEstimatedLevel: (level: CEFRLevel) => void;
+  savePlacementAttempt: (record: PlacementAttemptRecord) => void;
   markLevelPassed: (level: CEFRLevel) => void;
 }
 

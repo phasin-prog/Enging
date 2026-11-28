@@ -31,6 +31,7 @@ import type {
   LessonProgress,
   MistakeEntry,
   NotebookEntry,
+  PlacementAttemptRecord,
   ReadingBookmark,
   SavedVocab,
   VocabItem,
@@ -124,6 +125,24 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       updateSettings({ estimatedLevel: level, currentLevel: level });
     },
     [updateSettings]
+  );
+
+  const savePlacementAttempt = useCallback(
+    (record: PlacementAttemptRecord) => {
+      setSettings((prev) => {
+        const prevHistory = prev.placementHistory ?? [];
+        const nextHistory = [record, ...prevHistory].slice(0, 20);
+        const next: AppSettings = {
+          ...prev,
+          estimatedLevel: record.estimatedLevel,
+          currentLevel: record.estimatedLevel,
+          placementHistory: nextHistory,
+        };
+        saveSettings(next);
+        return next;
+      });
+    },
+    []
   );
 
   const markLevelPassed = useCallback(
@@ -312,6 +331,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         logStudyTime,
         refreshAllData,
         setEstimatedLevel,
+        savePlacementAttempt,
         markLevelPassed,
       }}
     >

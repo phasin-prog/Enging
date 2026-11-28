@@ -12,6 +12,7 @@ import {
 import { LessonReviewModal } from '../components/LessonReviewModal';
 import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
+import { PLACEMENT_MODE_META } from '../data/placementTest';
 import { isVocabDue } from '../services/srs';
 import { speechService } from '../services/tts';
 import type { CEFRLevel, Lesson } from '../types';
@@ -210,6 +211,58 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
               </div>
             </div>
           </div>
+
+          {/* Placement Test History */}
+          {(settings.placementHistory?.length ?? 0) > 0 && (
+            <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-3">
+              <div className="flex items-center justify-between">
+                <h2 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
+                  <Award className="w-4 h-4 text-sky-600 dark:text-sky-400" />
+                  <span>
+                    บันทึกผลการประเมินระดับ ({settings.placementHistory?.length ?? 0})
+                  </span>
+                </h2>
+                {settings.estimatedLevel && (
+                  <span className="px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 text-xs font-bold">
+                    ล่าสุด: {settings.estimatedLevel}
+                  </span>
+                )}
+              </div>
+              <div className="space-y-2">
+                {(settings.placementHistory ?? []).slice(0, 5).map((rec) => (
+                  <div
+                    key={rec.id}
+                    className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 space-y-1.5 text-xs"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2">
+                        <span className="px-2 py-0.5 rounded-md bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 font-bold">
+                          {rec.estimatedLevel}
+                        </span>
+                        <span className="font-semibold text-slate-800 dark:text-slate-200">
+                          {rec.ieltsEstimate}
+                        </span>
+                        <span className="text-slate-500">
+                          · {PLACEMENT_MODE_META[rec.mode].title}
+                        </span>
+                      </div>
+                      <span className="text-[11px] text-slate-500">
+                        {new Date(rec.completedAt).toLocaleDateString('th-TH')}
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap gap-x-3 gap-y-1 text-slate-600 dark:text-slate-300">
+                      <span>
+                        คะแนน: {rec.correctCount}/{rec.totalQuestions} (
+                        {rec.accuracyPercent}%)
+                      </span>
+                      <span>Streak: {rec.maxStreak}</span>
+                      <span>หลงมั่นใจผิด: {rec.highConfidenceErrors}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Review Queue */}
           <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-3">

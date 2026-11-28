@@ -180,6 +180,32 @@ export interface ActivityStats {
   dailyHistory: Record<string, { seconds: number; lessons: number }>;
 }
 
+export type PlacementMode = 'standard' | 'timed' | 'hardcore';
+
+export type PlacementCategory =
+  | 'grammar_trap'
+  | 'vocab_nuance'
+  | 'error_spot'
+  | 'collocation'
+  | 'context_cloze';
+
+export interface PlacementAttemptRecord {
+  id: string;
+  completedAt: string;
+  mode: PlacementMode;
+  estimatedLevel: CEFRLevel;
+  ieltsEstimate: string;
+  totalQuestions: number;
+  correctCount: number;
+  accuracyPercent: number;
+  durationSeconds: number;
+  maxStreak: number;
+  highConfidenceErrors: number;
+  lifelinesUsed: number;
+  levelBreakdown: Record<CEFRLevel, { correct: number; total: number }>;
+  categoryBreakdown: Record<PlacementCategory, { correct: number; total: number }>;
+}
+
 export interface AppSettings {
   theme: 'light' | 'dark';
   ttsRate: number;
@@ -189,6 +215,7 @@ export interface AppSettings {
   showThaiTranslationDefault: boolean;
   estimatedLevel?: CEFRLevel;
   passedLevels?: CEFRLevel[];
+  placementHistory?: PlacementAttemptRecord[];
 }
 
 export interface BackupPayload {

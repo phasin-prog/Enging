@@ -335,7 +335,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   Placement Test
                 </div>
                 <div className="text-xs text-stone-500 dark:text-stone-400">
-                  ประเมินระดับเริ่มต้น (Estimated Level A1–C2)
+                  ประเมินระดับ 48 ข้อสุดโหด (สุ่มไม่บอก Target + บันทึกผล)
                 </div>
               </div>
             </div>
