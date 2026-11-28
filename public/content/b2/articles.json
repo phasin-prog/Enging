@@ -186,9 +186,9 @@
   {
     "id": "b2-lib-004",
     "level": "B2",
-    "title": "Individual-Psychology-Alfred-Adler — Passage 2",
-    "titleTh": "บทคัดย่อจาก Individual-Psychology-Alfred-Adler (Psychology)",
-    "topic": "Psychology",
+    "title": "The Myth of Sisyphus (Albert Camus) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก The Myth of Sisyphus (Albert Camus)",
+    "topic": "Philosophy",
     "readingTimeMin": 4,
     "difficulty": {
       "sentenceLength": "Long",
@@ -202,18 +202,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "PREFACE It is our thesis that Adler may be regarded as the original field theorist in a dynamic or depth psychology which has a social-science and “subjectivistic” orientation.",
-            "textTh": "คำนำ: ข้อเสนอหลักของเราคือ แอดเลอร์อาจถือได้ว่าเป็นนักทฤษฎีสนามคนแรกในจิตวิทยาเชิงพลวัตหรือจิตวิทยาเชิงลึก ซึ่งมีแนวทางแบบสังคมศาสตร์และเน้น \"อัตวิสัย\""
+            "text": "For an absurd mind that is incomprehensible.",
+            "textTh": "สำหรับจิตใจที่ตระหนักถึงความไร้แก่นสาร สิ่งนั้นย่อมไม่อาจเข้าใจได้เลย"
           },
           {
             "id": "s2",
-            "text": "By starting with Adler, the student would obtain a good foundation for better appreciating subse­ quent developments.",
-            "textTh": "การเริ่มต้นศึกษาจากแอดเลอร์จะช่วยให้นักศึกษามีพื้นฐานที่ดีในการทำความเข้าใจและเห็นคุณค่าของพัฒนาการทางจิตวิทยาในยุคต่อมาได้ดียิ่งขึ้น"
+            "text": "For Husserl speaks likewise of “extra-temporal essences” brought to light by the intention, and he sounds like Plato.",
+            "textTh": "เพราะฮุสเซิร์ลเองก็กล่าวถึง “แก่นแท้เหนือกาลเวลา” ที่ถูกเผยออกมาผ่านความมุ่งหมายของจิตเช่นกัน ซึ่งฟังดูคล้ายเพลโต"
           },
           {
             "id": "s3",
-            "text": "To provide this introduction for the student was a second reason for our work.",
-            "textTh": "การมอบบทนำนี้ให้แก่นักศึกษาจึงเป็นเหตุผลประการที่สองในการจัดทำงานของเรา"
+            "text": "All things are not explained by one thing but by all things.",
+            "textTh": "สรรพสิ่งไม่ได้ถูกอธิบายด้วยสิ่งหนึ่งสิ่งใดเพียงอย่างเดียว แต่ด้วยสรรพสิ่งทั้งปวง"
           }
         ]
       },
@@ -222,18 +222,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "After an initial close association with Freud, Adler, in the course of his development, not only separated from him, but provided what one might call the antithesis to Freud’s theory all along the line.",
-            "textTh": "หลังจากมีความสัมพันธ์ใกล้ชิดกับฟรอยด์ในช่วงแรก ในระหว่างพัฒนาการทางความคิดของเขา แอดเลอร์ไม่เพียงแต่แยกตัวออกมาเท่านั้น แต่ยังได้นำเสนอสิ่งที่อาจเรียกได้ว่าเป็นขั้วตรงข้ามกับทฤษฎีของฟรอยด์ในทุกแง่มุม"
+            "text": "To be sure, those ideas or those essences that consciousness “effectuates” at the end of every description are not yet to be considered perfect models.",
+            "textTh": "แน่นอนว่า มโนคติหรือแก่นแท้เหล่านั้นที่จิตสำนึก “ทำให้เป็นจริงขึ้น” ณ ปลายทางของการพรรณนาแต่ละครั้ง ยังไม่อาจถือได้ว่าเป็นแบบฉบับอันสมบูรณ์แบบ"
           },
           {
             "id": "s5",
-            "text": "To afford this better understanding was then a third reason for the present work.",
-            "textTh": "การช่วยให้เกิดความเข้าใจที่ดียิ่งขึ้นนี้จึงเป็นเหตุผลประการที่สามสำหรับผลงานชิ้นนี้"
+            "text": "But it is asserted that they are directly present in each datum of perception.",
+            "textTh": "แต่มีการยืนยันว่าสิ่งเหล่านั้นปรากฏอยู่โดยตรงในข้อมูลการรับรู้แต่ละอย่าง"
           },
           {
             "id": "s6",
-            "text": "In making the selections we were guided by the following criteria: (1) Adler’s mature theory of the normal and abnormal personality should be presented completely.",
-            "textTh": "ในการคัดเลือกเนื้อหา เรายึดถือหลักเกณฑ์ดังต่อไปนี้: (1) ควรนำเสนอทฤษฎีฉบับสมบูรณ์ของแอดเลอร์ว่าด้วยบุคลิกภาพปกติและผิดปกติอย่างครบถ้วน"
+            "text": "There is no longer a single idea explaining everything, but an infinite number of essences giving a meaning to an infinite number of objects.",
+            "textTh": "ไม่มีมโนคติเพียงหนึ่งเดียวที่อธิบายทุกสิ่งอีกต่อไป หากแต่มีแก่นแท้อันเป็นอนันต์ที่มอบความหมายให้แก่วัตถุอันเป็นอนันต์"
           }
         ]
       }
@@ -268,9 +268,9 @@
   {
     "id": "b2-lib-005",
     "level": "B2",
-    "title": "Individual-Psychology-Alfred-Adler — Passage 5",
-    "titleTh": "บทคัดย่อจาก Individual-Psychology-Alfred-Adler (Psychology)",
-    "topic": "Psychology",
+    "title": "Beyond Good and Evil (Nietzsche) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก Beyond Good and Evil (Nietzsche)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 4,
     "difficulty": {
       "sentenceLength": "Long",
@@ -284,18 +284,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "Much of this material has not appeared in English heretofore, while for the rest the existing translations were considered inadequate.",
-            "textTh": "เนื้อหาส่วนใหญ่ในส่วนนี้ไม่เคยปรากฏเป็นภาษาอังกฤษมาก่อน ขณะที่ส่วนที่เหลือซึ่งมีฉบับแปลอยู่แล้วนั้นยังถูกมองว่าไม่สมบูรณ์พอ"
+            "text": "How could even Plato have endured life —a Greek life which he repudiated—without an Aristophanes!",
+            "textTh": "แม้แต่เพลโตเองจะทนใช้ชีวิต —ชีวิตแบบกรีกที่เขาปฏิเสธ— ได้อย่างไร หากปราศจากคนอย่างอริสโตฟาเนส!"
           },
           {
             "id": "s2",
-            "text": "When existing transla­ tions were used, occasional changes were made where checking with the original indicated this to be necessary, or where the English version could be improved.",
-            "textTh": "เมื่อมีการใช้ฉบับแปลที่มีอยู่เดิม ก็ได้มีการปรับแก้เป็นครั้งคราวในจุดที่การตรวจสอบกับต้นฉบับชี้ว่าจำเป็น หรือในจุดที่สามารถปรับปรุงสำนวนภาษาอังกฤษให้ดียิ่งขึ้นได้"
+            "text": "It is the business of the very few to be independent; it is a privilege of the strong.",
+            "textTh": "การเป็นอิสระเป็นเรื่องของคนส่วนน้อยยิ่งนัก มันคืออภิสิทธิ์ของผู้เข้มแข็ง"
           },
           {
             "id": "s3",
-            "text": "They are essentially historical and include a detailed account of his fun­ damental diEerences from Freud, which led to the separation from Freud.",
-            "textTh": "เนื้อหาเหล่านี้มีลักษณะเชิงประวัติศาสตร์เป็นหลัก และรวมถึงคำอธิบายอย่างละเอียดเกี่ยวกับความแตกต่างพื้นฐานระหว่างเขากับฟรอยด์ อันนำไปสู่การแยกทางจากฟรอยด์"
+            "text": "And whoever attempts it, even with the best right, but without being OBLIGED to do so, proves that he is probably not only strong, but also daring beyond measure.",
+            "textTh": "และผู้ใดก็ตามที่ลองทำเช่นนั้น แม้จะมีสิทธิ์อันชอบธรรมที่สุด แต่โดยไม่ได้ถูกบังคับให้ต้องทำ ย่อมพิสูจน์ว่าเขาอาจไม่เพียงเข้มแข็งเท่านั้น หากยังกล้าหาญเกินประมาณอีกด้วย"
           }
         ]
       },
@@ -304,18 +304,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Here the historical approach has been abandoned.",
-            "textTh": "ในส่วนนี้ แนวทางเชิงประวัติศาสตร์ได้ถูกละทิ้งไป"
+            "text": "Supposing such a one comes to grief, it is so far from the comprehension of men that they neither feel it, nor sympathize with it.",
+            "textTh": "หากคนเช่นนั้นต้องประสบความพินาศ สิ่งนั้นก็อยู่ห่างไกลจากความเข้าใจของมนุษย์ทั่วไปเสียจนพวกเขาไม่รู้สึกถึงมัน และไม่อาจเห็นอกเห็นใจได้"
           },
           {
             "id": "s5",
-            "text": "Instead, it was often found best to start with Adler’s latest writings which present his theory most compre­ hensively, and to fit the earlier writings into the framework provided by the later views.",
-            "textTh": "แต่กลับพบว่าบ่อยครั้งการเริ่มต้นจากงานเขียนยุคหลังของแอดเลอร์ซึ่งนำเสนอทฤษฎีของเขาได้อย่างครอบคลุมที่สุด แล้วจึงนำงานเขียนยุคแรกมาจัดวางในกรอบความคิดของแนวคิดยุคหลังนั้นให้ผลดีที่สุด"
+            "text": "He cannot even go back again to the sympathy of men!",
+            "textTh": "เขาไม่อาจแม้แต่จะหวนกลับไปหาความเห็นอกเห็นใจของเพื่อนมนุษย์ได้อีก!"
           },
           {
             "id": "s6",
-            "text": "In addition to the selections from Adler and the comments by the editors the book contains three readings by other authors.",
-            "textTh": "นอกจากบทคัดเลือกจากงานของแอดเลอร์และความเห็นของบรรณาธิการแล้ว หนังสือเล่มนี้ยังประกอบด้วยบทอ่านจากผู้เขียนท่านอื่นอีกสามเรื่อง"
+            "text": "Our deepest insights must—and should—appear as follies, and under certain circumstances as crimes, when they come unauthorizedly to the ears of those who are not disposed and predestined for them.",
+            "textTh": "ความหยั่งรู้อันลึกซึ้งที่สุดของเราจำต้อง —และสมควร— ปรากฏเสมือนความโง่เขลา และในบางสถานการณ์ก็เสมือนอาชญากรรม เมื่อมันล่วงเข้าสู่หูของผู้ที่ไม่ได้รับอนุญาตและไม่ได้มีอุปนิสัยหรือชะตากำหนดมาเพื่อรับสิ่งเหล่านั้น"
           }
         ]
       }
@@ -325,9 +325,9 @@
   {
     "id": "b2-lib-006",
     "level": "B2",
-    "title": "Individual-Psychology-Alfred-Adler — Passage 6",
-    "titleTh": "บทคัดย่อจาก Individual-Psychology-Alfred-Adler (Psychology)",
-    "topic": "Psychology",
+    "title": "The Republic (Plato) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก The Republic (Plato)",
+    "topic": "Philosophy",
     "readingTimeMin": 4,
     "difficulty": {
       "sentenceLength": "Long",
@@ -341,18 +341,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "This book could not have been conceived nor completed if we had not had extensive personal contact with Adler.",
-            "textTh": "หนังสือเล่มนี้คงไม่อาจริเริ่มหรือสำเร็จลุล่วงลงได้ หากเราไม่ได้มีการติดต่อใกล้ชิดกับแอดเลอร์เป็นการส่วนตัวเป็นเวลานาน"
+            "text": "They spend their days in houses which they have built for themselves; they make their own clothes and produce their own corn and wine.",
+            "textTh": "พวกเขาใช้ชีวิตอยู่ในบ้านเรือนที่สร้างขึ้นเอง ตัดเย็บเสื้อผ้าใช้เอง และปลูกธัญพืชกับผลิตไวน์ขึ้นเอง"
           },
           {
             "id": "s2",
-            "text": "We must add, however, that in this search we also found a considerable amount of material, especially among the earlier writings, which was altogether new to us.",
-            "textTh": "อย่างไรก็ตาม เราต้องเสริมว่าในการสืบค้นครั้งนี้ เรายังได้พบเนื้อหาอีกเป็นจำนวนมาก โดยเฉพาะในบรรดางานเขียนยุคแรก ๆ ซึ่งเป็นเรื่องใหม่สำหรับเราโดยสิ้นเชิง"
+            "text": "Their principal food is meal and flour, and they drink in moderation.",
+            "textTh": "อาหารหลักของพวกเขาคือข้าวบดและแป้ง และพวกเขาดื่มอย่างพอประมาณ"
           },
           {
             "id": "s3",
-            "text": "From that time on he was challenged by Adler’s system and the problem of its place in and relationship to the larger body of psychology.",
-            "textTh": "นับตั้งแต่นั้นมา เขาก็เกิดความสนใจใคร่รู้ต่อระบบความคิดของแอดเลอร์ รวมถึงปัญหาเกี่ยวกับตำแหน่งและความสัมพันธ์ของระบบนี้ต่อองค์ความรู้ทางจิตวิทยาในวงกว้าง"
+            "text": "They live on the best of terms with each other, and take care not to have too many children.",
+            "textTh": "พวกเขาอยู่ร่วมกันอย่างปรองดองยิ่ง และระมัดระวังไม่ให้มีบุตรมากจนเกินไป"
           }
         ]
       },
@@ -361,18 +361,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "As he took up the formal study of psychology, Individual Psychology furnished him a serviceable point of departure for approaching and evaluating results and theories in many areas of psy­ chology.",
-            "textTh": "เมื่อเขาเข้าสู่การศึกษาจิตวิทยาอย่างเป็นทางการ จิตวิทยาปัจเจกบุคคลได้มอบจุดเริ่มต้นที่เป็นประโยชน์ในการเข้าถึงและประเมินผลลัพธ์กับทฤษฎีในหลายสาขาของจิตวิทยา"
+            "text": "‘But,’ said Glaucon, interposing, ‘are they not to have a relish?’ Certainly; they will have salt and olives and cheese, vegetables and fruits, and chestnuts to roast at the fire.",
+            "textTh": "‘แต่ว่า’ กลาวคอนกล่าวแทรกขึ้น ‘พวกเขาจะไม่มีเครื่องเคียงรสอร่อยบ้างเลยหรือ?’ แน่นอน พวกเขาจะมีเกลือ มะกอก ชีส ผัก ผลไม้ และเกาลัดไว้คั่วบนกองไฟ"
           },
           {
             "id": "s5",
-            "text": "Close contact by both editors with Adler continued throughout the rest of his life.",
-            "textTh": "การติดต่อใกล้ชิดระหว่างบรรณาธิการทั้งสองกับแอดเลอร์ยังคงดำเนินต่อไปตลอดช่วงชีวิตที่เหลือของเขา"
+            "text": "‘Only the comforts of life,— sofas and tables, also sauces and sweets.’ I see; you want not only a State, but a luxurious State; and possibly in the more complex frame we may sooner find justice and injustice.",
+            "textTh": "‘ก็แค่ความสะดวกสบายของชีวิต อย่างตั่งนอน โต๊ะ รวมถึงซอสและขนมหวานน่ะ’ ข้าเข้าใจแล้ว เจ้าไม่ได้ต้องการเพียงรัฐธรรมดา แต่ต้องการรัฐอันหรูหราฟุ่มเฟือย และบางทีในโครงสร้างที่ซับซ้อนกว่านี้ เราอาจพบความยุติธรรมและความอยุติธรรมได้เร็วขึ้นก็เป็นได้"
           },
           {
             "id": "s6",
-            "text": "PREFACE ix Despite our positive attitude toward Individual Psychology we are not unaware of certain limitations.",
-            "textTh": "แม้จะมีทัศนคติเชิงบวกต่อจิตวิทยาปัจเจกบุคคล แต่เราก็มิได้มองข้ามข้อจำกัดบางประการของแนวคิดนี้"
+            "text": "Then the fine arts must go to work —every conceivable instrument and ornament of luxury will be wanted.",
+            "textTh": "ถ้าเช่นนั้นวิจิตรศิลป์ทั้งหลายก็ต้องออกโรงทำงาน —เครื่องใช้และเครื่องประดับแห่งความหรูหราทุกชนิดเท่าที่จะนึกออกย่อมเป็นที่ต้องการ"
           }
         ]
       }
@@ -3454,8 +3454,8 @@
   {
     "id": "b2-lib-044",
     "level": "B2",
-    "title": "hermetica-the-greek-corpus-hermeticum-and-the-la — Passage 1",
-    "titleTh": "บทคัดย่อจาก hermetica-the-greek-corpus-hermeticum-and-the-la (Philosophy)",
+    "title": "The Myth of Sisyphus (Albert Camus) — Core Passage 2",
+    "titleTh": "สาระสำคัญจาก The Myth of Sisyphus (Albert Camus)",
     "topic": "Philosophy",
     "readingTimeMin": 4,
     "difficulty": {
@@ -3470,18 +3470,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "Subject to statutory exception and to the provisions of relevant collective licensing agreements, no reproduction of any part may take place without the written permission of Cambridge University Press.",
-            "textTh": "ภายใต้ข้อยกเว้นตามกฎหมายและข้อกำหนดของสัญญาอนุญาตใช้สิทธิแบบรวมกลุ่มที่เกี่ยวข้อง ห้ามมิให้ทำซ้ำส่วนใดส่วนหนึ่งของงานนี้โดยไม่ได้รับอนุญาตเป็นลายลักษณ์อักษรจากสำนักพิมพ์มหาวิทยาลัยเคมบริดจ์"
+            "text": "The world comes to a stop, but also lights up.",
+            "textTh": "โลกหยุดนิ่งลง ทว่าก็พลันสว่างไสวขึ้นด้วย"
           },
           {
             "id": "s2",
-            "text": "Includes bibliographical references and index.",
-            "textTh": "ประกอบด้วยบรรณานุกรมอ้างอิงและดัชนีค้นคำ"
+            "text": "Platonic realism becomes intuitive, but it is still realism.",
+            "textTh": "สัจนิยมแบบเพลโตกลายเป็นสิ่งที่หยั่งรู้ได้โดยตรง ทว่ามันก็ยังคงเป็นสัจนิยมอยู่นั่นเอง"
           },
           {
             "id": "s3",
-            "text": "My first debt is to the late Charles Schmitt, who saw parts of the work in its earliest form and first put me in touch with Cambridge University Press.",
-            "textTh": "หนี้บุญคุณประการแรกของข้าพเจ้าขอมอบแด่ชาร์ลส์ ชมิตต์ ผู้ล่วงลับ ผู้ซึ่งได้เห็นส่วนหนึ่งของผลงานนี้ในรูปแบบแรกเริ่มที่สุดและเป็นผู้เชื่อมโยงข้าพเจ้าเข้ากับสำนักพิมพ์มหาวิทยาลัยเคมบริดจ์เป็นคนแรก"
+            "text": "Kierkegaard was swallowed up in his God; Parmenides plunged thought into the One.",
+            "textTh": "เคียร์เคอกอร์ดถูกกลืนหายไปในพระเจ้าของเขา ส่วนพาร์เมนิเดสก็ทุ่มเทความคิดดิ่งลงสู่ความเป็นหนึ่งเดียว"
           }
         ]
       },
@@ -3490,18 +3490,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Others who have read the typescript in whole or in part – Michael Allen, Tony Grafton, Brian Murphy, Doug Parrott – have given me important advice and criticism for which I am most grateful.",
-            "textTh": "ท่านอื่น ๆ ที่ได้อ่านต้นฉบับพิมพ์ดีดทั้งเล่มหรือบางส่วน—ไมเคิล อัลเลน, โทนี กราฟตัน, ไบรอัน เมอร์ฟี, ดั๊ก แพร์รอตต์—ล้วนได้ให้คำแนะนำและคำวิจารณ์อันสำคัญยิ่ง ซึ่งข้าพเจ้าซาบซึ้งใจเป็นอย่างยิ่ง"
+            "text": "But here thought hurls itself into an abstract polytheism.",
+            "textTh": "แต่ ณ ที่นี้ ความคิดกลับพุ่งตัวเข้าสู่พหุเทวนิยมอันเป็นนามธรรม"
           },
           {
             "id": "s5",
-            "text": "Librarians and other staff at Oakland University and the University of California, Riverside, have also been most helpful.",
-            "textTh": "บรรณารักษ์และเจ้าหน้าที่ท่านอื่น ๆ แห่งมหาวิทยาลัยโอ๊กแลนด์และมหาวิทยาลัยแคลิฟอร์เนีย ริเวอร์ไซด์ ต่างก็ให้ความช่วยเหลืออย่างดียิ่งเช่นกัน"
+            "text": "But this is not all: hallucinations and fictions likewise belong to “extra-temporal essences.” In the new world of ideas, the species of centaurs collaborates with the more modest species of metropolitan man.",
+            "textTh": "แต่ยังไม่หมดเพียงเท่านี้ ภาพหลอนและเรื่องแต่งทั้งหลายก็จัดอยู่ใน “แก่นแท้เหนือกาลเวลา” เช่นเดียวกัน ในโลกแห่งมโนคติใบใหม่ เผ่าพันธุ์ของเซนทอร์ทำงานร่วมกับเผ่าพันธุ์อันเรียบง่ายกว่าของมนุษย์ในมหานคร"
           },
           {
             "id": "s6",
-            "text": "My more public thanks go to Kevin Taylor and Jonathan Sinclair- Wilson, who handled the project for Cambridge with patience and skill.",
-            "textTh": "คำขอบคุณอย่างเปิดเผยยิ่งขึ้นขอมอบแด่เควิน เทย์เลอร์ และโจนาธาน ซินแคลร์-วิลสัน ผู้ดูแลโครงการนี้ให้แก่สำนักพิมพ์เคมบริดจ์ด้วยความอดทนและความเชี่ยวชาญ"
+            "text": "For the absurd man, there was a truth as well as a bitterness in that purely psychological opinion that all aspects of the world are privileged.",
+            "textTh": "สำหรับมนุษย์ผู้ตระหนักในความไร้แก่นสาร มีทั้งความจริงและความขมขื่นอยู่ในความเห็นเชิงจิตวิทยาล้วนๆ ที่ว่าทุกแง่มุมของโลกล้วนมีอภิสิทธิ์เท่าเทียมกัน"
           }
         ]
       }
@@ -3660,9 +3660,9 @@
   {
     "id": "b2-lib-047",
     "level": "B2",
-    "title": "hermetica-the-greek-corpus-hermeticum-and-the-la — Passage 4",
-    "titleTh": "บทคัดย่อจาก hermetica-the-greek-corpus-hermeticum-and-the-la (Philosophy)",
-    "topic": "Philosophy",
+    "title": "Beyond Good and Evil (Nietzsche) — Core Passage 2",
+    "titleTh": "สาระสำคัญจาก Beyond Good and Evil (Nietzsche)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 4,
     "difficulty": {
       "sentenceLength": "Long",
@@ -3676,18 +3676,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "But Greco-Roman authors took little note of Manetho’s annals, which are now preserved in excerpts and epitomes by Josephus and various Christian chronographers.",
-            "textTh": "ทว่านักเขียนยุคกรีก-โรมันกลับแทบไม่สนใจจดหมายเหตุของมาเนโธ ซึ่งปัจจุบันหลงเหลืออยู่ในรูปแบบข้อความคัดย่อและบทสรุปโดยโยเซฟุสและนักบันทึกกาลานุกรมชาวคริสต์หลายท่าน"
+            "text": "That which serves the higher class of men for nourishment or refreshment, must be almost poison to an entirely different and lower order of human beings.",
+            "textTh": "สิ่งที่ทำหน้าที่เป็นอาหารหล่อเลี้ยงหรือสิ่งชูกำลังให้แก่มนุษย์ชนชั้นสูง ย่อมแทบจะกลายเป็นยาพิษสำหรับมนุษย์อีกลำดับชั้นหนึ่งที่แตกต่างออกไปโดยสิ้นเชิงและต่ำต้อยกว่า"
           },
           {
             "id": "s2",
-            "text": "Manetho wrote that his duties as priest and scribe gave him access to archival documents; whatever the truth of his claim, his work became authoritative for ancient and medieval users.",
-            "textTh": "มาเนโธเขียนว่าหน้าที่ในฐานะนักบวชและอาลักษณ์เปิดทางให้เขาเข้าถึงเอกสารจดหมายเหตุได้ ไม่ว่าคำกล่าวอ้างของเขาจะเป็นจริงเพียงใด ผลงานของเขาก็กลายเป็นหลักฐานอ้างอิงอันน่าเชื่อถือสำหรับผู้ใช้ในยุคโบราณและยุคกลาง"
+            "text": "There are books which have an inverse value for the soul and the health according as the inferior soul and the lower vitality, or the higher and more powerful, make use of them.",
+            "textTh": "มีหนังสือบางเล่มที่มีคุณค่ากลับด้านต่อจิตวิญญาณและสุขภาพ ขึ้นอยู่กับว่าผู้ที่นำมันไปใช้นั้นคือจิตวิญญาณอันต่ำต้อยและพลังชีวิตอันอ่อนด้อย หรือจิตวิญญาณที่สูงส่งและทรงพลังมากกว่า"
           },
           {
             "id": "s3",
-            "text": "Introducing the pseudonymous letter to Ptolemy, the monk Syncellus says that Manetho knew stelae in the land of Seiria ...",
-            "textTh": "ในการเกริ่นนำจดหมายที่อ้างนามแฝงถึงทอเลมี บาทหลวงซินเคลลุสกล่าวว่ามาเนโธรู้จักศิลาจารึกในดินแดนเซเรีย ..."
+            "text": "In the former case they are dangerous, disturbing, unsettling books, in the latter case they are herald-calls which summon the bravest to THEIR bravery.",
+            "textTh": "ในกรณีแรก หนังสือเหล่านั้นเป็นหนังสือที่อันตราย กวนใจ และสั่นคลอนจิตใจ แต่ในกรณีหลัง พวกมันคือเสียงแตรประกาศก้องที่ปลุกเร้าผู้กล้าหาญที่สุดให้ก้าวสู่ความกล้าหาญของตนเอง"
           }
         ]
       },
@@ -3696,18 +3696,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "This is what he says about the translation of the books written by the second Hermes.",
-            "textTh": "นี่คือสิ่งที่เขากล่าวถึงการแปลหนังสือที่เขียนขึ้นโดยเฮอร์มีสองค์ที่สอง"
+            "text": "Books for the general reader are always ill-smelling books, the odour of paltry people clings to them.",
+            "textTh": "หนังสือสำหรับผู้อ่านทั่วไปมักเป็นหนังสือที่มีกลิ่นเหม็นเสมอ กลิ่นอายของคนต้อยต่ำติดตรึงอยู่กับมัน"
           },
           {
             "id": "s5",
-            "text": "4 Thus, according to the records of a Byzantine monk, reading what he took to be reports made a thousand years earlier by an Egyptian priest, there were two gods named Hermes.",
-            "textTh": "4 ดังนั้น ตามบันทึกของบาทหลวงชาวไบแซนไทน์ ผู้อ่านสิ่งที่ตนเข้าใจว่าเป็นรายงานซึ่งนักบวชชาวอียิปต์เขียนขึ้นเมื่อหนึ่งพันปีก่อน ระบุว่ามีเทพเจ้าพระนามว่าเฮอร์มีสอยู่สองพระองค์"
+            "text": "Where the populace eat and drink, and even where they reverence, it is accustomed to stink.",
+            "textTh": "ณ ที่ใดที่ฝูงชนกินและดื่ม หรือกระทั่งณ ที่ที่พวกเขากราบไหว้บูชา ที่นั่นย่อมเคยชินกับกลิ่นเหม็นสาบ"
           },
           {
             "id": "s6",
-            "text": "The first was Thoth, who originally carved the sacred writings on stelae in hieroglyphics.",
-            "textTh": "องค์แรกคือเทพธอธ ผู้ทรงจารึกข้อเขียนศักดิ์สิทธิ์ลงบนศิลาด้วยอักษรภาพไฮเออโรกลิฟิกเป็นองค์แรก"
+            "text": "One should not go into churches if one wishes to breathe PURE air.",
+            "textTh": "ผู้ใดปรารถนาจะสูดอากาศอันบริสุทธิ์ ก็ไม่ควรย่างกรายเข้าไปในโบสถ์"
           }
         ]
       }

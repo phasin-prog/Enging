@@ -1661,9 +1661,9 @@
   {
     "id": "c1-lib-022",
     "level": "C1",
-    "title": "Nietzsche and Philosophy - Gilles Deleuze — Passage 2",
-    "titleTh": "บทคัดย่อจาก Nietzsche and Philosophy - Gilles Deleuze (Philosophy)",
-    "topic": "Philosophy",
+    "title": "Rhetoric (Aristotle) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก Rhetoric (Aristotle)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -1677,18 +1677,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "Development of Bad Conscience: The Christian priest 131 11.",
-            "textTh": "พัฒนาการของสำนึกผิดบาป: นักบวชชาวคริสต์ 131 11."
+            "text": "Again, those actions are noble for which the reward is simply honour, or honour more than money.",
+            "textTh": "อนึ่ง การกระทำอันสูงส่งคือการกระทำที่ผลตอบแทนมีเพียงเกียรติยศ หรือได้เกียรติยศมากกว่าเงินตรา"
           },
           {
             "id": "s2",
-            "text": "Culture Considered from the Prehistoric Point of View 133 12.",
-            "textTh": "วัฒนธรรมเมื่อพิจารณาจากมุมมองก่อนประวัติศาสตร์ 133 12."
+            "text": "Noble also are those actions whose advantage may be enjoyed after death, as opposed to those whose advantage is enjoyed during one's lifetime: for the latter are more likely to be for one's own sake only.",
+            "textTh": "นอกจากนี้ การกระทำที่ผลประโยชน์อาจเกิดขึ้นหลังจากเสียชีวิตไปแล้วก็ถือว่าสูงส่งเช่นกัน ตรงข้ามกับสิ่งที่ให้ประโยชน์เฉพาะในยามมีชีวิตอยู่ เพราะอย่างหลังมักเป็นไปเพื่อประโยชน์ส่วนตนเท่านั้น"
           },
           {
             "id": "s3",
-            "text": "Culture Considered from the Post-Historic Point of View 135 13.",
-            "textTh": "วัฒนธรรมเมื่อพิจารณาจากมุมมองหลังประวัติศาสตร์ 135 13."
+            "text": "And the opposites of those things of which men feel ashamed, for men are ashamed of saying, doing, or intending to do shameful things.",
+            "textTh": "และสิ่งที่เป็นขั้วตรงข้ามกับเรื่องที่มนุษย์รู้สึกละอายก็ถือว่าสูงส่งเช่นกัน ด้วยเหตุที่มนุษย์ย่อมละอายต่อการพูด การทำ หรือการคิดจะทำสิ่งที่น่าอัปยศ"
           }
         ]
       },
@@ -1697,18 +1697,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Culture Considered from the Historical Point of View 138 14.",
-            "textTh": "วัฒนธรรมเมื่อพิจารณาจากมุมมองทางประวัติศาสตร์ 138 14."
+            "text": "Those things, also, are noble for which men strive anxiously, without feeling fear; for they feel thus about the good things which lead to fair fame.",
+            "textTh": "สิ่งทั้งหลายที่มนุษย์มุ่งมั่นไขว่คว้าอย่างขะมักเขม้นโดยปราศจากความหวาดกลัวก็ล้วนสูงส่งเช่นกัน เพราะพวกเขารู้สึกเช่นนั้นต่อสิ่งดีงามอันนำไปสู่ชื่อเสียงอันงดงาม"
           },
           {
             "id": "s5",
-            "text": "Nihilism and Transmutation: the focal point 171 10.",
-            "textTh": "สุญนิยมและการแปรเปลี่ยนคุณค่า: จุดศูนย์กลาง 171 10."
+            "text": "Again, one quality or action is nobler than another if it is that of a naturally finer being: thus a man's will be nobler than a woman's.",
+            "textTh": "อีกประการหนึ่ง คุณสมบัติหรือการกระทำอย่างหนึ่งจะสูงส่งกว่าอีกอย่างหนึ่ง หากมันเป็นของสิ่งมีชีวิตที่ประเสริฐกว่าโดยธรรมชาติ ดังนั้นคุณสมบัติของบุรุษย่อมสูงส่งกว่าของสตรี"
           },
           {
             "id": "s6",
-            "text": "Dionysus and Zarathustra 189 Conclusion 195 Notes 199 Preface to the English Translation to Hugh Tomlinson It is always exciting for a French book to be translated into English.",
-            "textTh": "ไดโอนิซุสและซาราธุสตรา 189 บทสรุป 195 เชิงอรรถ 199 คำนำฉบับแปลภาษาอังกฤษ โดย ฮิวจ์ ทอมลินสัน เป็นเรื่องน่าตื่นเต้นเสมอเมื่อหนังสือภาษาฝรั่งเศสได้รับการแปลเป็นภาษาอังกฤษ"
+            "text": "And those qualities are noble which give more pleasure to other people than to their possessors; hence the nobleness of justice and just actions.",
+            "textTh": "และคุณสมบัติที่มอบความพึงพอใจแก่ผู้อื่นมากกว่าแก่ผู้ครอบครองเองก็ล้วนสูงส่ง ด้วยเหตุนี้ความยุติธรรมและการกระทำอันเที่ยงธรรมจึงมีความสูงส่ง"
           }
         ]
       }
@@ -2015,8 +2015,8 @@
   {
     "id": "c1-lib-027",
     "level": "C1",
-    "title": "Nietzsche and Philosophy - Gilles Deleuze — Passage 7",
-    "titleTh": "บทคัดย่อจาก Nietzsche and Philosophy - Gilles Deleuze (Philosophy)",
+    "title": "Metaphysics (Aristotle) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก Metaphysics (Aristotle)",
     "topic": "Philosophy",
     "readingTimeMin": 4,
     "difficulty": {
@@ -2031,18 +2031,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "The mode of existence is the state of forces insofar as it forms a type which can be expressed by signs or symptoms.",
-            "textTh": "วิถีแห่งการดำรงอยู่คือสภาวะของพลังทั้งหลาย ตราบเท่าที่มันก่อตัวเป็นประเภทซึ่งสามารถแสดงออกได้ด้วยเครื่องหมายหรืออาการ"
+            "text": "Therefore it follows that all attributes that are proved must belong to a single class; for all demonstrative sciences use the axioms.",
+            "textTh": "ดังนั้นจึงสรุปได้ว่าคุณลักษณะทั้งปวงที่ได้รับการพิสูจน์ย่อมต้องอยู่ในประเภทเดียวกันทั้งหมด เพราะศาสตร์เชิงพิสูจน์ทุกแขนงต่างก็ใช้สัจพจน์เหล่านั้น"
           },
           {
             "id": "s2",
-            "text": "The two great human reactive concepts, as \"diagnosed\" by Nietzsche, are those of ressentiment and bad conscience.",
-            "textTh": "มโนทัศน์เชิงปฏิกิริยาที่ยิ่งใหญ่สองประการของมนุษย์ ตามที่นีตเชอ \"วินิจฉัย\" ไว้ ได้แก่ ความขุ่นแค้นอาฆาต (ressentiment) และสำนึกผิดบาป (bad conscience)"
+            "text": "But if the science of substance and the science which deals with the axioms are different, which of them is by nature more authoritative and prior?",
+            "textTh": "แต่หากศาสตร์ว่าด้วยสสารัตถะและศาสตร์ที่ว่าด้วยสัจพจน์เป็นคนละศาสตร์กัน ศาสตร์ใดเล่าที่มีอำนาจชี้ขาดและมาก่อนโดยธรรมชาติ?"
           },
           {
             "id": "s3",
-            "text": "Ressentiment and bad conscience are expressions of the triumph of reactive forces in man and even of the constitution of man by reactive forces: the man-slave.",
-            "textTh": "ความขุ่นแค้นอาฆาตและสำนึกผิดบาปเป็นเครื่องแสดงออกถึงชัยชนะของพลังเชิงปฏิกิริยาในตัวมนุษย์ และกระทั่งการประกอบสร้างมนุษย์ขึ้นด้วยพลังเชิงปฏิกิริยา: นั่นคือมนุษย์-ทาส"
+            "text": "The axioms are most universal and are principles of all things.",
+            "textTh": "สัจพจน์เป็นสิ่งที่มีความเป็นสากลที่สุด และเป็นปฐมหลักของสรรพสิ่งทั้งปวง"
           }
         ]
       },
@@ -2051,18 +2051,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Totalitarian regimes are in this sense regimes of slaves, not merely because of the people that they subjugate, but above all because of the type of \"masters\" they set up.",
-            "textTh": "ระบอบเผด็จการเบ็ดเสร็จในแง่นี้จึงเป็นระบอบของทาส มิใช่เพียงเพราะผู้คนที่ระบอบเหล่านั้นกดขี่สยบยอม แต่เหนือสิ่งอื่นใดเป็นเพราะประเภทของ \"เจ้านาย\" ที่ระบอบเหล่านั้นสถาปนาขึ้นมา"
+            "text": "And if it is not the business of the philosopher, to whom else will it belong to inquire what is true and what is untrue about them?",
+            "textTh": "และหากสิ่งนี้ไม่ใช่กิจของนักปรัชญา แล้วจะเป็นหน้าที่ของผู้ใดเล่าในการสืบค้นว่าอะไรเป็นจริงและอะไรเป็นเท็จเกี่ยวกับสัจพจน์เหล่านั้น?"
           },
           {
             "id": "s5",
-            "text": "The second axis is concerned with power and forms an ethics and an Preface to the English Translation xi ontology.",
-            "textTh": "แกนที่สองเกี่ยวข้องกับอำนาจ และก่อรูปเป็นจริยศาสตร์และภววิทยา (คำนำฉบับแปลภาษาอังกฤษ หน้า xi)"
+            "text": "(3) In general, do all substances fall under one science or under more than one?",
+            "textTh": "(3) โดยทั่วไปแล้ว สสารัตถะทั้งปวงอยู่ภายใต้ศาสตร์เพียงแขนงเดียวหรือหลายแขนงกันแน่?"
           },
           {
             "id": "s6",
-            "text": "Nietzsche is most misunderstood in relation to the question of power.",
-            "textTh": "นีตเชอถูกเข้าใจผิดมากที่สุดในเรื่องที่เกี่ยวกับปัญหาเรื่องอำนาจ"
+            "text": "If the latter, to what sort of substance is the present science to be assigned?-On the other hand, it is not reasonable that one science should deal with all.",
+            "textTh": "หากเป็นกรณีหลัง แล้วศาสตร์ที่เรากำลังศึกษาอยู่นี้ควรมอบหมายให้ดูแลสสารัตถะประเภทใด—แต่ในอีกแง่หนึ่ง ก็ไม่สมเหตุสมผลที่ศาสตร์แขนงเดียวจะจัดการกับสสารัตถะทั้งหมดได้"
           }
         ]
       }
@@ -3796,9 +3796,9 @@
   {
     "id": "c1-lib-051",
     "level": "C1",
-    "title": "Vol-6-psychological-types- 569-670 — Passage 1",
-    "titleTh": "บทคัดย่อจาก Vol-6-psychological-types- 569-670 (Psychology)",
-    "topic": "Psychology",
+    "title": "Rhetoric (Aristotle) — Core Passage 2",
+    "titleTh": "สาระสำคัญจาก Rhetoric (Aristotle)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -3812,18 +3812,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "6a.ARCHETYPE, 11v.IMAGE, primordial: alsoIDEA.",
-            "textTh": "6ก. แม่แบบ (ARCHETYPE), 11ดู ภาพลักษณ์, ดั้งเดิม: ดู มโนคติ (IDEA) ด้วย"
+            "text": "It is noble to avenge oneself on one's enemies and not to come to terms with them; for requital is just, and the just is noble; and not to surrender is a sign of courage.",
+            "textTh": "การแก้แค้นศัตรูของตนและไม่ยอมประนีประนอมด้วยถือเป็นสิ่งสูงส่ง เพราะการตอบแทนให้สาสมนั้นยุติธรรม และสิ่งที่ยุติธรรมย่อมสูงส่ง ทั้งการไม่ยอมจำนนก็เป็นเครื่องหมายของความกล้าหาญ"
           },
           {
             "id": "s2",
-            "text": "[687]8.ATTITUDE.Thisconceptisarelativelyrecent additiontopsychology.ItoriginatedwithMüllerand Schumann.",
-            "textTh": "[687] 8. ทัศนคติ (ATTITUDE). มโนทัศน์นี้เป็นส่วนเพิ่มเติมที่ค่อนข้างใหม่ในจิตวิทยา โดยมีจุดกำเนิดจากมึลเลอร์และชูมันน์"
+            "text": "Victory, too, and honour belong to the class of noble things, since they are desirable even when they yield no fruits, and they prove our superiority in good qualities.",
+            "textTh": "ชัยชนะและเกียรติยศก็จัดอยู่ในจำพวกสิ่งสูงส่งเช่นกัน เนื่องจากสิ่งเหล่านี้น่าปรารถนาแม้ในยามที่ไม่ก่อให้เกิดผลประโยชน์ใดๆ และยังพิสูจน์ถึงความเหนือกว่าของเราในด้านคุณความดีอีกด้วย"
           },
           {
             "id": "s3",
-            "text": "[689]Attitudeinthesenseofordinaryattentioncanbea relativelyunimportantsubsidiaryphenomenon,butitcanalso beageneralprinciplegoverningthewholepsyche.",
-            "textTh": "[689] ทัศนคติในความหมายของความใส่ใจทั่วไปอาจเป็นปรากฏการณ์รองที่ค่อนข้างไม่สำคัญ แต่ก็สามารถเป็นหลักการทั่วไปที่ควบคุมจิตใจทั้งหมดได้เช่นกัน"
+            "text": "Things that deserve to be remembered are noble, and the more they deserve this, the nobler they are.",
+            "textTh": "สิ่งที่คู่ควรแก่การจดจำย่อมเป็นสิ่งสูงส่ง และยิ่งคู่ควรแก่การจดจำมากเพียงใด ก็ยิ่งสูงส่งมากขึ้นเพียงนั้น"
           }
         ]
       },
@@ -3832,18 +3832,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Hisunconsciousattitude,therefore,aimsatpowerand superiority.",
-            "textTh": "ดังนั้น ทัศนคติในจิตไร้สำนึกของเขาจึงมุ่งเป้าไปที่อำนาจและความเหนือกว่า"
+            "text": "So again are possessions that bring no profit, since they are more fitting than others for a gentleman.",
+            "textTh": "ทรัพย์สินที่ไม่ก่อให้เกิดผลกำไรก็เช่นเดียวกัน เพราะสิ่งเหล่านี้เหมาะสมกับวิญญูชนยิ่งกว่าสิ่งอื่นใด"
           },
           {
             "id": "s5",
-            "text": "Everyinstinct,everyfunctioncanbesubordinatedtoanother.",
-            "textTh": "ทุกสัญชาตญาณ ทุกหน้าที่สามารถถูกทำให้ตกอยู่ใต้อำนาจของอีกสิ่งหนึ่งได้"
+            "text": "Again, it is noble not to practise any sordid craft, since it is the mark of a free man not to live at another's beck and call.",
+            "textTh": "อนึ่ง การไม่ประกอบอาชีพช่างอันต่ำต้อยใดๆ ถือเป็นความสูงส่ง เพราะเครื่องหมายของเสรีชนคือการไม่ใช้ชีวิตอยู่ใต้บัญชาของผู้อื่น"
           },
           {
             "id": "s6",
-            "text": "Theegoinstinctorpowerinstinctcanmakesexualityits servant,orsexualitycanexploittheego.Thinkingmay overruneverythingelse,orfeelingswallowupthinkingand sensation, all depending on the attitude.",
-            "textTh": "สัญชาตญาณแห่งอัตตาหรือสัญชาตญาณแห่งอำนาจสามารถทำให้เรื่องทางเพศกลายเป็นทาสรับใช้ของมัน หรือเรื่องทางเพศอาจเอาเปรียบอัตตาก็ได้ ความคิดอาจครอบงำทุกสิ่งทุกอย่าง หรือความรู้สึกอาจกลืนกินความคิดและประสาทสัมผัส ทั้งหมดนี้ขึ้นอยู่กับทัศนคติ"
+            "text": "Those who run to extremes will be said to possess the corresponding good qualities; rashness will be called courage, and extravagance generosity.",
+            "textTh": "ผู้ที่ประพฤติสุดโต่งก็จะถูกกล่าวขานว่ามีคุณความดีที่สอดคล้องกัน ความบุ่มบ่ามจะถูกเรียกว่าความกล้าหาญ และความสุรุ่ยสุร่ายจะถูกเรียกว่าความเอื้อเฟื้อเผื่อแผ่"
           }
         ]
       }
@@ -3853,9 +3853,9 @@
   {
     "id": "c1-lib-052",
     "level": "C1",
-    "title": "Vol-6-psychological-types- 569-670 — Passage 2",
-    "titleTh": "บทคัดย่อจาก Vol-6-psychological-types- 569-670 (Psychology)",
-    "topic": "Psychology",
+    "title": "Metaphysics (Aristotle) — Core Passage 2",
+    "titleTh": "สาระสำคัญจาก Metaphysics (Aristotle)",
+    "topic": "Philosophy",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -3869,18 +3869,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "[693]10.COMPENSATIONmeansbalancing,adjusting, supplementing.Theconceptwasintroducedintothe psychology of the neuroses by Adler.",
-            "textTh": "[693] 10. การชดเชย (COMPENSATION) หมายถึงการสร้างสมดุล การปรับตัว การเสริมเติม แนวคิดนี้ถูกนำเข้าสู่จิตวิทยาว่าด้วยโรคประสาทโดยแอดเลอร์"
+            "text": "For then there would be one demonstrative science dealing with all attributes.",
+            "textTh": "เพราะหากเป็นเช่นนั้น ก็จะมีศาสตร์เชิงพิสูจน์เพียงแขนงเดียวที่จัดการกับคุณลักษณะทั้งปวง"
           },
           {
             "id": "s2",
-            "text": "20Heunderstandsbyitthefunctionalbalancingofthe feelingofinferioritybyacompensatorypsychological system,comparabletothecompensatorydevelopmentof organs in organ inferiority.",
-            "textTh": "20 เขาเข้าใจว่ามันคือการสร้างสมดุลเชิงหน้าที่ของความรู้สึกด้อยค่าด้วยระบบจิตวิทยาเชิงชดเชย เทียบเคียงได้กับการพัฒนาเชิงชดเชยของอวัยวะในภาวะความบกพร่องของอวัยวะ"
+            "text": "For ever demonstrative science investigates with regard to some subject its essential attributes, starting from the common beliefs.",
+            "textTh": "ด้วยเหตุที่ศาสตร์เชิงพิสูจน์ทุกแขนงต่างสอบสวนคุณลักษณะอันเป็นสาระสำคัญของหัวข้อใดหัวข้อหนึ่ง โดยเริ่มต้นจากความเชื่อร่วมกันทั่วไป"
           },
           {
             "id": "s3",
-            "text": "[694]WhereasAdlerrestrictshisconceptofcompensation tothebalancingofinferiorityfeelings,Iconceiveitas functionaladjustmentingeneral,aninherentself-regulation of the psychic apparatus.",
-            "textTh": "[694] ในขณะที่แอดเลอร์จำกัดแนวคิดเรื่องการชดเชยของเขาไว้ที่การสร้างสมดุลให้กับความรู้สึกด้อยค่า ข้าพเจ้ามองว่ามันเป็นการปรับตัวเชิงหน้าที่โดยทั่วไป เป็นการควบคุมตนเองโดยธรรมชาติของกลไกทางจิต"
+            "text": "Therefore to investigate the essential attributes of one class of things, starting from one set of beliefs, is the business of one science.",
+            "textTh": "ฉะนั้น การสอบสวนคุณลักษณะอันเป็นสาระสำคัญของสิ่งประเภทหนึ่ง โดยเริ่มจากชุดความเชื่อชุดหนึ่ง จึงเป็นกิจของศาสตร์แขนงหนึ่ง"
           }
         ]
       },
@@ -3889,18 +3889,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "24Inthissense,Iregardtheactivityoftheunconscious(q.v.) asabalancingoftheone-sidednessofthegeneralattitude (q.v.)producedbythefunctionofconsciousness(q.v.).",
-            "textTh": "24 ในแง่นี้ ข้าพเจ้าถือว่าการทำงานของจิตไร้สำนึก (ดูคำนี้) เป็นการสร้างสมดุลให้กับความเอียงข้างเดียวของทัศนคติทั่วไป (ดูคำนี้) ที่ถูกสร้างขึ้นโดยหน้าที่ของจิตสำนึก (ดูคำนี้)"
+            "text": "(5) Further, does our investigation deal with substances alone or also with their attributes?",
+            "textTh": "(5) ยิ่งไปกว่านั้น การสืบค้นของเราเกี่ยวข้องกับสสารัตถะเพียงอย่างเดียว หรือครอบคลุมถึงคุณลักษณะของมันด้วย?"
           },
           {
             "id": "s5",
-            "text": "[697]Primitivethinkingandfeelingareentirely concretistic;theyarealwaysrelatedtosensation.Thethought oftheprimitivehasnodetachedindependencebutclingsto materialphenomena.Itrisesatmosttothelevelofanalogy.",
-            "textTh": "[697] การคิดและความรู้สึกแบบดึกดำบรรพ์เป็นแบบรูปธรรมนิยมโดยสิ้นเชิง พวกมันสัมพันธ์กับประสาทสัมผัสเสมอ ความคิดของคนดึกดำบรรพ์ไม่มีความเป็นอิสระที่แยกตัวออกมา แต่ยึดติดอยู่กับปรากฏการณ์ทางวัตถุ อย่างมากที่สุดมันก็ยกระดับขึ้นได้เพียงระดับของการเปรียบเปรย"
+            "text": "If of the same, the science of substance also must be a demonstrative science, but it is thought that there is no demonstration of the essence of things.",
+            "textTh": "หากเป็นสิ่งเดียวกัน ศาสตร์ว่าด้วยสสารัตถะก็ย่อมต้องเป็นศาสตร์เชิงพิสูจน์ด้วย แต่เป็นที่เชื่อกันว่าไม่มีการพิสูจน์นิรนัยใดสำหรับแก่นแท้ของสิ่งทั้งหลาย"
           },
           {
             "id": "s6",
-            "text": "Primitivefeelingisequallyboundtomaterialphenomena.",
-            "textTh": "ความรู้สึกแบบดึกดำบรรพ์ก็ผูกติดอยู่กับปรากฏการณ์ทางวัตถุไม่แพ้กัน"
+            "text": "And if of another, what will be the science that investigates the attributes of substance?",
+            "textTh": "และหากเป็นคนละศาสตร์กัน แล้วศาสตร์ใดเล่าที่จะทำหน้าที่สอบสวนคุณลักษณะของสสารัตถะ?"
           }
         ]
       }
@@ -3910,9 +3910,9 @@
   {
     "id": "c1-lib-053",
     "level": "C1",
-    "title": "Vol-6-psychological-types- 569-670 — Passage 3",
-    "titleTh": "บทคัดย่อจาก Vol-6-psychological-types- 569-670 (Psychology)",
-    "topic": "Psychology",
+    "title": "Rhetoric (Aristotle) — Core Passage 3",
+    "titleTh": "สาระสำคัญจาก Rhetoric (Aristotle)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -3926,18 +3926,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "Bothofthemdependonsensationandareonlyslightly differentiatedfromit.Concretism,therefore,isanarchaism (q.v.).Themagicalinfluenceofthefetishisnotexperienced asasubjectivestateoffeeling,butsensedasamagicaleffect.",
-            "textTh": "ทั้งสองอย่างต่างพึ่งพาประสาทสัมผัสและแยกตัวออกจากมันได้เพียงเล็กน้อย ดังนั้น รูปธรรมนิยมจึงเป็นภาวะโบราณ (ดูคำนี้) อิทธิพลทางไสยศาสตร์ของเครื่องรางไม่ได้ถูกสัมผัสรับรู้ในฐานะสภาวะความรู้สึกเชิงอัตวิสัย แต่ถูกรับรู้ในฐานะผลลัพธ์ทางเวทมนตร์"
+            "text": "Everything, in fact, that is esteemed we are to represent as noble.",
+            "textTh": "อันที่จริง ทุกสิ่งที่ได้รับการยกย่องนับถือ เราพึงนำเสนอให้เห็นว่าเป็นสิ่งสูงส่ง"
           },
           {
             "id": "s2",
-            "text": "25Relationstotheegothatarenotperceivedassuchare unconscious(q.v.).",
-            "textTh": "25 ความสัมพันธ์ต่ออัตตาที่ไม่ได้ถูกรับรู้ในฐานะเช่นนั้นย่อมเป็นจิตไร้สำนึก (ดูคำนี้)"
+            "text": "After all, people regard the two things as much the same.",
+            "textTh": "ท้ายที่สุดแล้ว ผู้คนต่างมองว่าสิ่งทั้งสองนี้แทบไม่ต่างกัน"
           },
           {
             "id": "s3",
-            "text": "28Theconstructivemethodisconcernedwiththeelaboration oftheproductsoftheunconscious(dreams,fantasies,etc.;v.",
-            "textTh": "28 วิธีการเชิงสร้างสรรค์ (constructive method) เกี่ยวข้องกับการขยายความผลผลิตของจิตไร้สำนึก (ความฝัน จินตนาการ ฯลฯ; ดู"
+            "text": "All actions are noble that are appropriate to the man who does them: if, for instance, they are worthy of his ancestors or of his own past career.",
+            "textTh": "การกระทำทั้งปวงที่เหมาะสมกับผู้กระทำล้วนเป็นสิ่งสูงส่ง เช่น การกระทำที่คู่ควรกับบรรพบุรุษหรือเกียรติประวัติที่ผ่านมาของเขาเอง"
           }
         ]
       },
@@ -3946,18 +3946,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Fantasy).Ittakestheunconsciousproductasasymbolic expression(v.Symbol)whichanticipatesacomingphaseof psychological development.",
-            "textTh": "จินตนาการ). มันถือว่าผลผลิตของจิตไร้สำนึกเป็นการแสดงออกเชิงสัญลักษณ์ (ดู สัญลักษณ์) ซึ่งคาดการณ์ถึงระยะพัฒนาการทางจิตวิทยาที่กำลังจะมาถึง"
+            "text": "For it makes for happiness, and is a noble thing, that he should add to the honour he already has.",
+            "textTh": "เพราะการที่เขาเพิ่มพูนเกียรติยศที่มีอยู่เดิมนั้นนำมาซึ่งความสุข และเป็นสิ่งที่สูงส่งยิ่ง"
           },
           {
             "id": "s5",
-            "text": "29Maederactuallyspeaksofaprospectivefunctionofthe unconscious(q.v.),whichhalfplayfullyanticipatesfuture developments.",
-            "textTh": "29 เมเดอร์ถึงกับพูดถึงหน้าที่เชิงคาดการณ์ล่วงหน้าของจิตไร้สำนึก (ดูคำนี้) ซึ่งคาดการณ์ถึงพัฒนาการในอนาคตอย่างกึ่งหยอกเย้า"
+            "text": "Since we praise a man for what he has actually done, and fine actions are distinguished from others by being intentionally good, we must try to prove that our hero's noble acts are intentional.",
+            "textTh": "เนื่องจากเราสรรเสริญบุคคลจากสิ่งที่เขาได้กระทำจริง และการกระทำอันดีงามก็แตกต่างจากสิ่งอื่นตรงที่เป็นความดีที่กระทำโดยเจตนา เราจึงต้องพยายามพิสูจน์ว่าการกระทำอันสูงส่งของวีรบุรุษของเราเกิดขึ้นโดยเจตนา"
           },
           {
             "id": "s6",
-            "text": "30Adler,too,recognizesananticipatoryfunctionofthe unconscious.",
-            "textTh": "30 แอดเลอร์เองก็ยอมรับหน้าที่เชิงคาดการณ์ล่วงหน้าของจิตไร้สำนึกเช่นกัน"
+            "text": "This is all the easier if we can make out that he has often acted so before, and therefore we must assert coincidences and accidents to have been intended.",
+            "textTh": "เรื่องนี้จะง่ายขึ้นมากหากเราสามารถชี้ให้เห็นว่าเขาเคยปฏิบัติเช่นนั้นมาแล้วบ่อยครั้ง และด้วยเหตุนี้เราจึงต้องยืนยันว่าเหตุบังเอิญและอุบัติเหตุทั้งหลายล้วนเป็นสิ่งที่เขาตั้งใจทำ"
           }
         ]
       }
@@ -3967,9 +3967,9 @@
   {
     "id": "c1-lib-054",
     "level": "C1",
-    "title": "Vol-6-psychological-types- 569-670 — Passage 4",
-    "titleTh": "บทคัดย่อจาก Vol-6-psychological-types- 569-670 (Psychology)",
-    "topic": "Psychology",
+    "title": "Metaphysics (Aristotle) — Core Passage 3",
+    "titleTh": "สาระสำคัญจาก Metaphysics (Aristotle)",
+    "topic": "Philosophy",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -3983,18 +3983,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "[706]16.EGO.ByegoIunderstandacomplexofideas whichconstitutesthecentreofmyfieldofconsciousnessand appearstopossessahighdegreeofcontinuityandidentity.",
-            "textTh": "[706] 16. อัตตา (EGO). โดยคำว่าอัตตา ข้าพเจ้าหมายถึงกลุ่มก้อนของความคิดซึ่งประกอบกันเป็นศูนย์กลางของขอบเขตจิตสำนึกของข้าพเจ้า และดูเหมือนจะครอบครองความต่อเนื่องและอัตลักษณ์ในระดับสูง"
+            "text": "(4) Further, must we say that sensible substances alone exist, or that there are others besides these?",
+            "textTh": "(4) ยิ่งไปกว่านั้น เราจำต้องกล่าวว่ามีเพียงสสารัตถะที่รับรู้ได้ด้วยประสาทสัมผัสเท่านั้นที่ดำรงอยู่ หรือมีสสารัตถะอื่นนอกเหนือจากนี้ด้วย?"
           },
           {
             "id": "s2",
-            "text": "He himself says: It is the opposite which is good for us.",
-            "textTh": "ตัวเขาเองกล่าวว่า: สิ่งที่อยู่ตรงกันข้ามนั่นแหละที่ดีต่อเรา"
+            "text": "For they say there is a man-himself and a horse-itself and health-itself, with no further qualification,-a procedure like that of the people who said there are gods, but in human form.",
+            "textTh": "เพราะพวกเขากล่าวว่ามี “ตัวมนุษย์เอง” “ตัวม้าเอง” และ “ตัวสุขภาพเอง” โดยไม่มีคำขยายอื่นใดเพิ่มเติม—ซึ่งเป็นวิธีการที่เหมือนกับคนที่บอกว่ามีเทพเจ้า แต่มีรูปร่างเป็นมนุษย์"
           },
           {
             "id": "s3",
-            "text": "Mendonotknowhowwhatisatvarianceagreeswithitself.",
-            "textTh": "ผู้คนไม่รู้ว่าสิ่งที่ขัดแย้งกันนั้นสอดคล้องกลมกลืนกับตัวมันเองได้อย่างไร"
+            "text": "For they were positing nothing but eternal men, nor are the Platonists making the Forms anything other than eternal sensible things.",
+            "textTh": "เพราะคนเหล่านั้นไม่ได้ตั้งสมมติฐานถึงสิ่งใดเลยนอกจากมนุษย์อันเป็นนิรันดร์ และฝ่ายเพลโตเองก็ไม่ได้สร้างแบบ (Forms) ให้เป็นสิ่งอื่นใดนอกจากสิ่งที่รับรู้ได้ด้วยประสาทสัมผัสอันเป็นนิรันดร์เช่นกัน"
           }
         ]
       },
@@ -4003,18 +4003,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Itisanattunementofoppositetensions,likethatofthebow and the lyre.",
-            "textTh": "มันคือการปรับจูนแรงตึงที่ตรงกันข้ามกัน ดั่งสายคันธนูและพิณไลร์"
+            "text": "Further, if we are to posit besides the Forms and the sensibles the intermediates between them, we shall have many difficulties.",
+            "textTh": "ยิ่งไปกว่านั้น หากเราตั้งสมมติฐานว่านอกจากแบบ (Forms) และสิ่งที่รับรู้ได้ด้วยประสาทสัมผัสแล้ว ยังมีสิ่งกึ่งกลางระหว่างสิ่งทั้งสองอีก เราก็จะต้องเผชิญความยุ่งยากมากมาย"
           },
           {
             "id": "s5",
-            "text": "The bowis called life, but its work is death.",
-            "textTh": "คันธนูนั้นถูกเรียกว่าชีวิต แต่งานของมันคือความตาย"
+            "text": "Yet how are we to believe in these things?",
+            "textTh": "กระนั้นเราจะเชื่อในสิ่งเหล่านี้ได้อย่างไรกัน?"
           },
           {
             "id": "s6",
-            "text": "Mortalsareimmortalsandimmortalsaremortals,theone living the others’ death and dying the others’ life.",
-            "textTh": "ปุถุชนผู้ต้องตายคืออมตชน และอมตชนคือปุถุชนผู้ต้องตาย ฝ่ายหนึ่งมีชีวิตอยู่ด้วยความตายของอีกฝ่าย และตายไปด้วยชีวิตของอีกฝ่าย"
+            "text": "But on the other hand astronomy cannot be dealing with perceptible magnitudes nor with this heaven above us.",
+            "textTh": "แต่ในอีกด้านหนึ่ง ดาราศาสตร์ก็ไม่อาจเกี่ยวข้องกับขนาดที่รับรู้ได้ด้วยประสาทสัมผัส หรือเกี่ยวข้องกับท้องฟ้าเบื้องบนเหนือศีรษะเรานี้ได้"
           }
         ]
       }
@@ -4033,9 +4033,9 @@
   {
     "id": "c1-lib-055",
     "level": "C1",
-    "title": "Vol-6-psychological-types- 569-670 — Passage 5",
-    "titleTh": "บทคัดย่อจาก Vol-6-psychological-types- 569-670 (Psychology)",
-    "topic": "Psychology",
+    "title": "Rhetoric (Aristotle) — Core Passage 4",
+    "titleTh": "สาระสำคัญจาก Rhetoric (Aristotle)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -4049,18 +4049,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "Forsoulsitisdeathtobecomewater,forwaterdeathto becomeearth.Butfromearthcomeswater,andfromwater, soul.",
-            "textTh": "สำหรับวิญญาณ การกลายเป็นน้ำคือความตาย สำหรับน้ำ การกลายเป็นดินคือความตาย แต่จากดินย่อมเกิดน้ำ และจากน้ำย่อมเกิดวิญญาณ"
+            "text": "Produce a number of good actions, all of the same kind, and people will think that they must have been intended, and that they prove the good qualities of the man who did them.",
+            "textTh": "จงนำเสนอการกระทำที่ดีจำนวนหนึ่งซึ่งเป็นไปในทำนองเดียวกันทั้งหมด แล้วผู้คนจะคิดว่าการกระทำเหล่านั้นย่อมเกิดขึ้นโดยเจตนา และเป็นเครื่องพิสูจน์ถึงคุณสมบัติอันดีงามของผู้ที่กระทำ"
           },
           {
             "id": "s2",
-            "text": "Allthingsareanexchangeforfire,andfireforallthings,like goods for gold and gold for goods.",
-            "textTh": "สรรพสิ่งล้วนเป็นการแลกเปลี่ยนกับไฟ และไฟแลกเปลี่ยนกับสรรพสิ่ง เหมือนสินค้าแลกทองคำและทองคำแลกสินค้า"
+            "text": "Praise is the expression in words of the eminence of a man's good qualities, and therefore we must display his actions as the product of such qualities.",
+            "textTh": "คำสรรเสริญคือการแสดงออกด้วยถ้อยคำถึงความโดดเด่นแห่งคุณความดีของบุคคล ดังนั้นเราจึงต้องแสดงให้เห็นว่าการกระทำของเขาเป็นผลผลิตจากคุณสมบัติดังกล่าว"
           },
           {
             "id": "s3",
-            "text": "Extraversionisactivewhenitisintentional,andpassivewhen theobjectcompelsit,i.e.,whentheobjectattractsthe subject’sinterestofitsownaccord,evenagainsthiswill.",
-            "textTh": "การหันออกสู่ภายนอก (Extraversion) เป็นแบบเชิงรุกเมื่อเกิดจากความตั้งใจ และเป็นแบบเชิงรับเมื่อวัตถุบังคับให้เกิด กล่าวคือ เมื่อวัตถุดึงดูดความสนใจของผู้กระทำได้เอง แม้จะขัดต่อเจตจำนงของเขาก็ตาม"
+            "text": "Hence it is only when a man has already done something that we bestow encomiums upon him.",
+            "textTh": "ฉะนั้น ต่อเมื่อบุคคลนั้นได้กระทำสิ่งใดสิ่งหนึ่งลงไปแล้วเท่านั้น เราจึงจะมอบถ้อยคำสดุดีให้แก่เขา"
           }
         ]
       },
@@ -4069,18 +4069,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Whenextraversionishabitual,wespeakoftheextraverted type(q.v.).",
-            "textTh": "เมื่อการหันออกสู่ภายนอกเป็นไปจนเป็นนิสัย เราจะพูดถึงบุคลิกภาพแบบเปิดเผยหันออกสู่ภายนอก (ดูคำนี้)"
+            "text": "Yet the actual deeds are evidence of the doer's character: even if a man has not actually done a given good thing, we shall bestow praise on him, if we are sure that he is the sort of man who would do it.",
+            "textTh": "กระนั้น การกระทำจริงก็เป็นหลักฐานสะท้อนอุปนิสัยของผู้กระทำ แม้ว่าบุคคลนั้นจะยังไม่ได้ทำความดีอย่างใดอย่างหนึ่งจริงๆ เราก็จะกล่าวสรรเสริญเขา หากเรามั่นใจว่าเขาเป็นคนประเภทที่จะทำสิ่งนั้นได้"
           },
           {
             "id": "s5",
-            "text": "Paul 43presupposesthatunconsciouslyhewasalreadyaChristian, though this fact had escaped his conscious insight.",
-            "textTh": "เปาโล 43 ตั้งสมมติฐานว่าโดยไม่รู้ตัวเขาก็เป็นคริสเตียนอยู่แล้ว แม้ข้อเท็จจริงนี้จะหลุดรอดจากการหยั่งรู้ในจิตสำนึกของเขาไปก็ตาม"
+            "text": "To praise a man is in one respect akin to urging a course of action.",
+            "textTh": "การสรรเสริญบุคคลหนึ่งนั้น ในแง่หนึ่งก็คล้ายคลึงกับการโน้มน้าวให้เลือกแนวทางปฏิบัติ"
           },
           {
             "id": "s6",
-            "text": "[714]Whereaspassivefantasynotinfrequentlybearsa morbidstamporatleastshowssometraceofabnormality, activefantasyisoneofthehighestformsofpsychicactivity.",
-            "textTh": "[714] ในขณะที่จินตนาการเชิงรับมักประทับตราลักษณะอันวิปริตอยู่บ่อยครั้ง หรืออย่างน้อยก็แสดงร่องรอยของความผิดปกติบางประการ จินตนาการเชิงรุกกลับเป็นหนึ่งในรูปแบบสูงสุดของกิจกรรมทางจิต"
+            "text": "The suggestions which would be made in the latter case become encomiums when differently expressed.",
+            "textTh": "ข้อเสนอแนะที่จะกล่าวในกรณีหลังย่อมกลายเป็นคำสดุดีเมื่อนำมาเรียบเรียงด้วยถ้อยคำที่แตกต่างออกไป"
           }
         ]
       }
@@ -4090,9 +4090,9 @@
   {
     "id": "c1-lib-056",
     "level": "C1",
-    "title": "Vol-6-psychological-types- 569-670 — Passage 6",
-    "titleTh": "บทคัดย่อจาก Vol-6-psychological-types- 569-670 (Psychology)",
-    "topic": "Psychology",
+    "title": "Metaphysics (Aristotle) — Core Passage 4",
+    "titleTh": "สาระสำคัญจาก Metaphysics (Aristotle)",
+    "topic": "Philosophy",
     "readingTimeMin": 2,
     "difficulty": {
       "sentenceLength": "Short",
@@ -4106,18 +4106,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "[716]Themanifestmeaningalwayshasthecharacterofa visualandconcreteprocesswhich,becauseofitsobjective unreality,canneversatisfytheconsciousdemandfor understanding.",
-            "textTh": "[716] ความหมายที่ปรากฏชัดย่อมมีลักษณะของกระบวนการทางสายตาและที่เป็นรูปธรรมเสมอ ซึ่งเนื่องจากความไม่เป็นจริงเชิงปรวิสัยของมัน จึงไม่อาจตอบสนองความต้องการความเข้าใจของจิตสำนึกได้"
+            "text": "Further, it follows from this theory that there are two solids in the same place, and that the intermediates are not immovable, since they are in the moving perceptible things.",
+            "textTh": "ยิ่งไปกว่านั้น ผลที่ตามมาจากทฤษฎีนี้คือจะมีวัตถุทรงตันสองชิ้นอยู่ในตำแหน่งเดียวกัน และสิ่งกึ่งกลางเหล่านั้นจะไม่หยุดนิ่ง เพราะพวกมันสถิตอยู่ในสิ่งที่รับรู้ได้ด้วยประสาทสัมผัสซึ่งกำลังเคลื่อนไหว"
           },
           {
             "id": "s2",
-            "text": "Theexplanationistoofacile.Onecannotdiscusshistorical eventsasthoughtheywereproblemsofphysiologyora purely personalchronique scandaleuse.",
-            "textTh": "คำอธิบายนั้นง่ายดายเกินไป เราไม่อาจถกเถียงเหตุการณ์ทางประวัติศาสตร์ราวกับว่ามันเป็นปัญหาทางสรีรวิทยา หรือเป็นเพียงบันทึกเรื่องอื้อฉาวส่วนบุคคล (chronique scandaleuse) ได้"
+            "text": "And in general to what purpose would one suppose them to exist indeed, but to exist in perceptible things?",
+            "textTh": "และโดยทั่วไปแล้ว จะมีจุดมุ่งหมายอันใดในการสมมติให้สิ่งเหล่านั้นมีอยู่จริง แต่กลับดำรงอยู่ในสิ่งที่รับรู้ได้ด้วยประสาทสัมผัส?"
           },
           {
             "id": "s3",
-            "text": "[725]Feeling,therefore,isanentirelysubjectiveprocess, whichmaybeineveryrespectindependentofexternal stimuli, though it allies itself with every sensation.",
-            "textTh": "[725] ดังนั้น ความรู้สึกจึงเป็นกระบวนการเชิงอัตวิสัยโดยสิ้นเชิง ซึ่งในทุกแง่มุมอาจเป็นอิสระจากสิ่งเร้าภายนอกได้ แม้ว่ามันจะเชื่อมโยงตัวเองเข้ากับทุกการรับรู้ทางประสาทสัมผัสก็ตาม"
+            "text": "For the same paradoxical results will follow which we have already mentioned; there will be a heaven besides the heaven, only it will be not apart but in the same place; which is still more impossible.",
+            "textTh": "เพราะผลอันขัดแย้งกันเองแบบเดียวกับที่เราได้กล่าวไว้แล้วจะตามมา นั่นคือจะมีท้องฟ้าอีกแห่งหนึ่งนอกเหนือจากท้องฟ้านี้ เพียงแต่มันไม่ได้แยกต่างหากหากกลับอยู่ในที่เดียวกัน ซึ่งยิ่งเป็นไปไม่ได้หนักขึ้นไปอีก"
           }
         ]
       },
@@ -4126,18 +4126,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "[727]Itisimportanttodistinguishabstractfeelingfrom ordinaryconcretefeeling.Justastheabstractconcept(v.",
-            "textTh": "[727] สิ่งสำคัญคือต้องแยกแยะความรู้สึกเชิงนามธรรมออกจากความรู้สึกเชิงรูปธรรมทั่วไป เช่นเดียวกับมโนทัศน์เชิงนามธรรม (ดู"
+            "text": "Further, both those who say there are several elements of corporeal things and those who say there is one, say the parts of which bodies are compounded and consist are principles; e.g.",
+            "textTh": "ยิ่งไปกว่านั้น ทั้งผู้ที่กล่าวว่าธาตุของสิ่งที่เป็นรูปกายมีหลายอย่างและผู้ที่กล่าวว่ามีเพียงอย่างเดียว ต่างก็กล่าวว่าส่วนประกอบที่ร่างกายถูกหลอมรวมและก่อตั้งขึ้นมานั้นคือปฐมหลัก เช่น"
           },
           {
             "id": "s5",
-            "text": "[730]21a.FEELING,A(orFEELINGS).Afeelingisthe specificcontentormaterialofthefeelingfunction, discriminated byempathy(q.v.).",
-            "textTh": "[730] 21ก. ความรู้สึก (A FEELING หรือ FEELINGS). ความรู้สึกคือเนื้อหาหรือวัตถุดิบเฉพาะของหน้าที่แห่งความรู้สึก ซึ่งถูกจำแนกแยกแยะด้วยความเข้าอกเข้าใจ (ดูคำนี้)"
+            "text": "Empedocles says fire and water and the rest are the constituent elements of things, but does not describe these as genera of existing things.",
+            "textTh": "เอ็มเพโดคลีสกล่าวว่าไฟ น้ำ และธาตุที่เหลือเป็นองค์ประกอบพื้นฐานของสรรพสิ่ง แต่ไม่ได้อธิบายว่าธาตุเหล่านี้เป็นสกุล (genera) ของสิ่งที่มีอยู่"
           },
           {
             "id": "s6",
-            "text": "53 ForSchopenhauertheideaisavisualthing,forheconceives itentirelyinthewayIconceivetheprimordialimage.",
-            "textTh": "53 สำหรับโชเพนฮาวเออร์ มโนคติเป็นสิ่งที่มองเห็นได้ด้วยตา เพราะเขาเข้าใจมันในลักษณะเดียวกับที่ข้าพเจ้าเข้าใจภาพลักษณ์ดั้งเดิม"
+            "text": "Besides this, if we want to examine the nature of anything else, we examine the parts of which, e.g.",
+            "textTh": "นอกจากนี้ หากเราต้องการตรวจสอบธรรมชาติของสิ่งอื่นใด เราก็ย่อมตรวจสอบส่วนประกอบของสิ่งนั้น เช่น"
           }
         ]
       }
@@ -4147,9 +4147,9 @@
   {
     "id": "c1-lib-057",
     "level": "C1",
-    "title": "2015.130806.The-Sane-Society text — Passage 1",
-    "titleTh": "บทคัดย่อจาก 2015.130806.The-Sane-Society text (Psychology)",
-    "topic": "Psychology",
+    "title": "Rhetoric (Aristotle) — Core Passage 5",
+    "titleTh": "สาระสำคัญจาก Rhetoric (Aristotle)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 3,
     "difficulty": {
       "sentenceLength": "Medium",
@@ -4163,18 +4163,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "BLACKLTD.,London,England, for permission to reprint selectionsfrom The Philosophy of Civilization by Albert Schweitzer.",
-            "textTh": "BLACK LTD., ลอนดอน, อังกฤษ สำหรับการอนุญาตให้พิมพ์ซ้ำบทคัดสรรจากหนังสือ The Philosophy of Civilization โดย อัลเบิร์ต ชไวต์เซอร์"
+            "text": "When we know what action or character is required, then, in order to express these facts as suggestions for action, we have to change and reverse our form of words.",
+            "textTh": "เมื่อเรารู้แล้วว่าต้องการการกระทำหรืออุปนิสัยแบบใด เพื่อที่จะแสดงข้อเท็จจริงเหล่านี้ให้เป็นข้อเสนอแนะสำหรับการลงมือทำ เราก็จำเป็นต้องปรับเปลี่ยนและพลิกกลับรูปประโยคของเรา"
           },
           {
             "id": "s2",
-            "text": "FOREWORD I This book is a continuationof The Fear of Freedomy written over fifteen yearsago.",
-            "textTh": "คำนำ I หนังสือเล่มนี้เป็นภาคต่อของ The Fear of Freedom ซึ่งเขียนไว้เมื่อกว่าสิบห้าปีก่อน"
+            "text": "Since suggestion may or may not forbid an action, the praise into which we convert it must have one or other of two opposite forms of expression accordingly.",
+            "textTh": "เนื่องจากข้อเสนอแนะอาจห้ามหรือไม่ห้ามการกระทำก็ได้ คำสรรเสริญที่เราแปรรูปมาจากข้อเสนอแนะนั้นจึงต้องมีรูปแบบการแสดงออกที่ตรงข้ามกันอย่างใดอย่างหนึ่งตามไปด้วย"
           },
           {
             "id": "s3",
-            "text": "In Man for Himself Idevelopedthe idea of variouscharacter orientations,substituting for the Freudianscheme of libidodevelopment oneof the evolutionof character in interpersonalterms.",
-            "textTh": "ใน Man for Himself ข้าพเจ้าได้พัฒนาแนวคิดเรื่องทิศทางอุปนิสัยที่หลากหลาย โดยนำแนวคิดเรื่องวิวัฒนาการของอุปนิสัยในแง่ความสัมพันธ์ระหว่างบุคคลมาแทนที่แผนผังพัฒนาการทางกามารมณ์ของฟรอยด์"
+            "text": "There are, also, many useful ways of heightening the effect of praise.",
+            "textTh": "นอกจากนี้ ยังมีวิธีที่มีประโยชน์อีกมากมายในการเสริมน้ำหนักให้คำสรรเสริญทรงพลังยิ่งขึ้น"
           }
         ]
       },
@@ -4183,18 +4183,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Eventually, The Sane Society proceeds from the purely critical analysis presented in The Fear of Freedom^ toconcrete suggestions for the functioning ofa Sane Society.",
-            "textTh": "ในที่สุด The Sane Society ก็ก้าวต่อจากการวิเคราะห์เชิงวิพากษ์ล้วนๆ ที่นำเสนอไว้ใน The Fear of Freedom ไปสู่ข้อเสนอแนะที่เป็นรูปธรรมสำหรับการทำงานของสังคมที่มีสุขภาพจิตดี"
+            "text": "We must, for instance, point out that a man is the only one, or the first, or almost the only one who has done something, or that he has done it better than any one else; all these distinctions are honourable.",
+            "textTh": "ยกตัวอย่างเช่น เราต้องชี้ให้เห็นว่าบุคคลนั้นเป็นคนเดียว หรือเป็นคนแรก หรือแทบจะเป็นคนเดียวที่ได้กระทำสิ่งใดสิ่งหนึ่ง หรือเขาทำสิ่งนั้นได้ดีกว่าใครอื่น ความโดดเด่นทั้งหมดนี้ล้วนทรงเกียรติ"
           },
           {
             "id": "s5",
-            "text": "Originally wchad planned towrite thebook together, but due to hisprolongedillness,this plan couldnot becarriedout.",
-            "textTh": "แต่เดิมเราได้วางแผนที่จะเขียนหนังสือเล่มนี้ด้วยกัน แต่เนื่องด้วยอาการป่วยอันยาวนานของเขา แผนการนี้จึงไม่อาจลุล่วงได้"
+            "text": "And we must, further, make much of the particular season and occasion of an action, arguing that we could hardly have looked for it just then.",
+            "textTh": "และเรายิ่งต้องให้ความสำคัญเป็นพิเศษกับกาลเวลาและโอกาสจำเพาะของการกระทำนั้น โดยโต้แย้งว่าเราแทบไม่อาจคาดหวังให้มันเกิดขึ้นได้ในจังหวะเวลานั้นพอดี"
           },
           {
             "id": "s6",
-            "text": "We hadlengthy discussions,and he wrote memanyletters and memos, especially with regardtoproblems of socialist theory, whichhelpedto clarifyandsometimes to revise myownideas.",
-            "textTh": "เรามีการสนทนากันอย่างยืดยาว และเขาเขียนจดหมายและบันทึกช่วยจำให้ข้าพเจ้ามากมาย โดยเฉพาะอย่างยิ่งเกี่ยวกับปัญหาของทฤษฎีสังคมนิยม ซึ่งช่วยให้เกิดความกระจ่างและบางครั้งก็ช่วยปรับปรุงแนวคิดของข้าพเจ้าเอง"
+            "text": "If a man has often achieved the same success, we must mention this; that is a strong point; he himself, and not luck, will then be given the credit.",
+            "textTh": "หากบุคคลหนึ่งเคยประสบความสำเร็จแบบเดียวกันมาแล้วหลายครั้ง เราก็ต้องกล่าวถึงข้อนี้ด้วย นั่นเป็นจุดแข็งสำคัญ เพราะเครดิตจะตกเป็นของตัวเขาเอง มิใช่โชคช่วย"
           }
         ]
       }
@@ -4221,9 +4221,9 @@
   {
     "id": "c1-lib-058",
     "level": "C1",
-    "title": "2015.130806.The-Sane-Society text — Passage 2",
-    "titleTh": "บทคัดย่อจาก 2015.130806.The-Sane-Society text (Psychology)",
-    "topic": "Psychology",
+    "title": "Metaphysics (Aristotle) — Core Passage 5",
+    "titleTh": "สาระสำคัญจาก Metaphysics (Aristotle)",
+    "topic": "Philosophy",
     "readingTimeMin": 3,
     "difficulty": {
       "sentenceLength": "Medium",
@@ -4237,18 +4237,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "I havementioned his name inthetext afewtimes, but my obligation to him goesmuchfurther than these specific references mightindicate.",
-            "textTh": "ข้าพเจ้าได้เอ่ยชื่อของเขาไว้ในเนื้อหาสองสามครั้ง แต่หนี้บุญคุณที่ข้าพเจ้ามีต่อเขานั้นลึกซึ้งกว้างไกลกว่าการอ้างอิงเฉพาะเจาะจงเหล่านั้นจะบ่งบอกได้มากนัก"
+            "text": "And if to get the knowledge of the species according to which things are named is to get the knowledge of things, the genera are at least starting-points of the species.",
+            "textTh": "และหากการหยั่งรู้ชนิด (species) ซึ่งเป็นที่มาของการตั้งชื่อสิ่งต่างๆ คือการหยั่งรู้สรรพสิ่งแล้ว อย่างน้อยที่สุดสกุล (genera) ก็ย่อมเป็นจุดเริ่มต้นของชนิดเหล่านั้น"
           },
           {
             "id": "s2",
-            "text": "G.R.Hargreaves, Chief of theMentalHealthSection of the WorldHealth Organization, for hishelp in securingthedata onalcoholism, suicide and homicide.",
-            "textTh": "จี. อาร์. ฮาร์กรีฟส์ หัวหน้าแผนกสุขภาพจิตแห่งองค์การอนามัยโลก สำหรับความช่วยเหลือในการจัดหาข้อมูลเรื่องโรคพิษสุราเรื้อรัง การฆ่าตัวตาย และการฆาตกรรม"
+            "text": "And some also of those who say unity or being, or the great and the small, are elements of things, seem to treat them as genera.",
+            "textTh": "และผู้ที่กล่าวว่าเอกภาพหรือความมีอยู่ หรือความใหญ่และความเล็ก เป็นธาตุพื้นฐานของสรรพสิ่งบางคน ก็ดูเหมือนจะปฏิบัติต่อสิ่งเหล่านั้นในฐานะสกุลด้วยเช่นกัน"
           },
           {
             "id": "s3",
-            "text": "3 2 CANA SOCIETYBESICK?— THE PATHOLOGY OF NORMALCY 12 8 THE HUMAN SITUATION— THE KEYTO HUMANISTICPSYCHOANALYSIS 22 THE HUMANSITUATION 22 MAN’S NEEDS— AS THEY STEM FROMTHE CONDITIONS OF ms EXISTENCE 27 A.",
-            "textTh": "3 2 สังคมจะป่วยไข้ได้หรือไม่?—พยาธิสภาพแห่งความเป็นปกติ 12 8 สถานการณ์ของมนุษย์—กุญแจสู่จิตวิเคราะห์เชิงมนุษยนิยม 22 สถานการณ์ของมนุษย์ 22 ความต้องการของมนุษย์—ดังที่ถือกำเนิดจากเงื่อนไขการดำรงอยู่ของเขา 27 ก."
+            "text": "But, again, it is not possible to describe the principles in both ways.",
+            "textTh": "ทว่า อีกครั้งหนึ่ง ก็ไม่อาจอธิบายปฐมหลักทั้งสองแนวทางควบคู่กันได้"
           }
         ]
       },
@@ -4257,18 +4257,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Transcendence — Creativeness vs.Destructiveness 36 C.Rootedness — ^Brotherlinessvs.Incest 38 D.",
-            "textTh": "การข้ามพ้นขีดจำกัด — ความคิดสร้างสรรค์ ปะทะ ความคิดทำลายล้าง 36 ค. ความหยั่งราก — ภราดรภาพ ปะทะ การร่วมประเวณีในสายเลือด 38 ง."
+            "text": "For the formula of the essence is one; but definition by genera will be different from that which states the constituent parts of a thing.",
+            "textTh": "เพราะสูตรนิยามของแก่นแท้นั้นมีเพียงหนึ่งเดียว แต่นิยามโดยอาศัยสกุลจะแตกต่างจากนิยามที่ระบุถึงส่วนประกอบอันก่อร่างเป็นสิ่งนั้น"
           },
           {
             "id": "s5",
-            "text": "The Need fora Frame of Orientation andDevotion — ^Reason vs.",
-            "textTh": "ความต้องการกรอบแห่งการกำหนดทิศทางและความอุทิศตน — เหตุผล ปะทะ"
+            "text": "(7) Besides this, even if the genera are in the highest degree principles, should one regard the first of the genera as principles, or those which are predicated directly of the individuals?",
+            "textTh": "(7) นอกจากข้อนี้ แม้ว่าสกุลจะเป็นปฐมหลักในระดับสูงสุดก็ตาม เราควรถือว่าสกุลลำดับแรกสุดเป็นปฐมหลัก หรือควรถือสกุลที่บ่งบอกถึงสิ่งปัจเจกโดยตรงเป็นปฐมหลัก?"
           },
           {
             "id": "s6",
-            "text": "Seventeenthand Eighteenth-Century Capitalism 8j B.",
-            "textTh": "ทุนนิยมในศตวรรษที่สิบเจ็ดและสิบแปด 8 ข."
+            "text": "For if the universals are always more of the nature of principles, evidently the uppermost of the genera are the principles; for these are predicated of all things.",
+            "textTh": "เพราะหากสากลนามมีลักษณะเป็นปฐมหลักมากกว่าอยู่เสมอ ย่อมเห็นได้ชัดว่าสกุลระดับสูงสุดต่างหากที่เป็นปฐมหลัก เนื่องจากสิ่งเหล่านี้ใช้บ่งบอกถึงสรรพสิ่งทั้งปวงได้"
           }
         ]
       }
@@ -4369,9 +4369,9 @@
   {
     "id": "c1-lib-060",
     "level": "C1",
-    "title": "2015.130806.The-Sane-Society text — Passage 4",
-    "titleTh": "บทคัดย่อจาก 2015.130806.The-Sane-Society text (Psychology)",
-    "topic": "Psychology",
+    "title": "Rhetoric (Aristotle) — Core Passage 6",
+    "titleTh": "สาระสำคัญจาก Rhetoric (Aristotle)",
+    "topic": "Critical Thinking",
     "readingTimeMin": 3,
     "difficulty": {
       "sentenceLength": "Medium",
@@ -4385,18 +4385,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "For other arts and sciences, numerous teachers are to befoundeverywhere.",
-            "textTh": "สำหรับศิลปะและวิทยาการอื่นๆ นั้น สามารถพบครูผู้สอนได้มากมายในทุกหนทุกแห่ง"
+            "text": "And we may censure bad men for the opposite reason.",
+            "textTh": "และเราอาจตำหนิคนชั่วด้วยเหตุผลในทางตรงกันข้ามได้เช่นกัน"
           },
           {
             "id": "s2",
-            "text": "Seneca This worldand yonderworldareincessantlygiving birth: every cause is a mother, itseffectthe child.",
-            "textTh": "เซเนกา โลกนี้และโลกหน้านั้นต่างให้กำเนิดอยู่ไม่ขาดสาย: ทุกเหตุคือมารดา ผลของมันคือบุตร"
+            "text": "Again, if you cannot find enough to say of a man himself, you may pit him against others, which is what Isocrates used to do owing to his want of familiarity with forensic pleading.",
+            "textTh": "อนึ่ง หากท่านไม่อาจหาถ้อยคำมากพอที่จะกล่าวถึงตัวบุคคลผู้นั้นโดยตรง ท่านก็อาจนำเขาไปเปรียบเทียบประชันกับผู้อื่นได้ ซึ่งนั่นคือวิธีที่ไอโซเครตีสมักใช้เนื่องจากเขาไม่คุ้นเคยกับการว่าความในศาล"
           },
           {
             "id": "s3",
-            "text": "When theeffect is born, ittoo becomes a cause and gives birth to wondrous effects.",
-            "textTh": "เมื่อผลถือกำเนิดขึ้น มันก็กลายเป็นเหตุด้วยเช่นกัน และให้กำเนิดผลอันน่าอัศจรรย์ต่อไป"
+            "text": "The comparison should be with famous men; that will strengthen your case; it is a noble thing to surpass men who are themselves great.",
+            "textTh": "การเปรียบเทียบควรเทียบกับผู้มีชื่อเสียง นั่นจะช่วยเสริมน้ำหนักให้ข้อโต้แย้งของท่าน เพราะการก้าวข้ามผู้ที่ยิ่งใหญ่อยู่แล้วนั้นเป็นสิ่งที่สูงส่ง"
           }
         ]
       },
@@ -4405,18 +4405,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "Thesecauses are generation on generation, but it needs a verywell lightedeye to see thelinks in their chain.",
-            "textTh": "เหตุเหล่านี้สืบทอดกันมาชั่วอายุคนแล้วชั่วอายุคน แต่ต้องอาศัยดวงตาที่สว่างไสวอย่างยิ่งจึงจะมองเห็นห่วงโซ่ที่เชื่อมโยงพวกมันเข้าด้วยกันได้"
+            "text": "It is only natural that methods of 'heightening the effect' should be attached particularly to speeches of praise; they aim at proving superiority over others, and any such superiority is a form of nobleness.",
+            "textTh": "ย่อมเป็นธรรมดาที่กลวิธี ‘เสริมน้ำหนักให้โดดเด่น’ จะผูกติดอยู่กับสุนทรพจน์เชิงสรรเสริญเป็นพิเศษ เพราะกลวิธีเหล่านั้นมุ่งพิสูจน์ความเหนือกว่าผู้อื่น และความเหนือกว่าเช่นนั้นทุกรูปแบบก็ถือเป็นความสูงส่งอย่างหนึ่ง"
           },
           {
             "id": "s5",
-            "text": "Emerson The human race hadthe wisdom to create science and art;why should itnotbecapable to create a world of justice, brotherliness and peace?",
-            "textTh": "เอเมอร์สัน เผ่าพันธุ์มนุษย์มีปัญญาที่จะสร้างสรรค์วิทยาศาสตร์และศิลปะ เหตุใดจึงจะไม่สามารถสร้างสรรค์โลกแห่งความยุติธรรม ภราดรภาพ และสันติภาพได้เล่า?"
+            "text": "Hence if you cannot compare your hero with famous men, you should at least compare him with other people generally, since any superiority is held to reveal excellence.",
+            "textTh": "ฉะนั้น หากท่านไม่อาจเปรียบเทียบวีรบุรุษของท่านกับผู้มีชื่อเสียงได้ อย่างน้อยท่านก็ควรเปรียบเทียบเขากับคนทั่วไป เพราะความเหนือกว่าใดๆ ย่อมถือเป็นการเผยให้เห็นความเป็นเลิศ"
           },
           {
             "id": "s6",
-            "text": "Why then should the same racenotproduce those leaders capable ofleading it to thoseforms ofcommimallife which are closest to the lives and the harmony of the universe?",
-            "textTh": "เหตุใดเผ่าพันธุ์เดียวกันนั้นจึงไม่อาจให้กำเนิดผู้นำที่สามารถนำพามันไปสู่รูปแบบของชีวิตชุมชนที่ใกล้ชิดกับชีวิตและความกลมกลืนแห่งจักรวาลมากที่สุดได้?"
+            "text": "'Examples' are most suitable to deliberative speeches; for we judge of future events by divination from past events.",
+            "textTh": "‘ตัวอย่างอุทาหรณ์’ เหมาะสมที่สุดกับสุนทรพจน์เชิงปรึกษาหารือนโยบาย เพราะเราประเมินเหตุการณ์ในอนาคตด้วยการคาดการณ์จากเหตุการณ์ในอดีต"
           }
         ]
       }

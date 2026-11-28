@@ -1173,8 +1173,8 @@
   {
     "id": "c2-lib-015",
     "level": "C2",
-    "title": "Nietzsche and Philosophy - Gilles Deleuze — Passage 13",
-    "titleTh": "บทคัดย่อจาก Nietzsche and Philosophy - Gilles Deleuze (Philosophy)",
+    "title": "Ethics (Spinoza) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก Ethics (Spinoza)",
     "topic": "Philosophy",
     "readingTimeMin": 4,
     "difficulty": {
@@ -1189,18 +1189,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "No one has analysed the concept of nihilism better than he did, he invented the concept.",
-            "textTh": "ไม่มีใครวิเคราะห์มโนทัศน์เรื่องนิฮิลิสม์ (ลัทธิสูญนิยม) ได้ดีไปกว่าเขาอีกแล้ว เขาเป็นผู้คิดค้นมโนทัศน์นี้ขึ้นมา"
+            "text": "I have further, where occasion afforded, taken care to remove the prejudices, which might impede the comprehension of my demonstrations.",
+            "textTh": "ยิ่งไปกว่านั้น ในโอกาสที่เอื้ออำนวย ข้าพเจ้าได้ใส่ใจขจัดอคติทั้งหลายที่อาจขัดขวางความเข้าใจในบทพิสูจน์ของข้าพเจ้า"
           },
           {
             "id": "s2",
-            "text": "But it is important to see that he defined it in terms of the triumph of reactive Preface to the English Translation xm forces or the negative in the will to power.",
-            "textTh": "แต่สิ่งสำคัญคือต้องมองเห็นว่าเขานิยามมันในแง่ของชัยชนะแห่งพลังปฏิกิริยา (reactive forces) หรือด้านลบภายในเจตจำนงสู่อำนาจ"
+            "text": "Yet there still remain misconceptions not a few, which might and may prove very grave hindrances to the understanding of the concatenation of things, as I have explained it above.",
+            "textTh": "ทว่ายังคงมีความเข้าใจผิดหลงเหลืออยู่มิใช่น้อย ซึ่งอาจและย่อมกลายเป็นอุปสรรคร้ายแรงยิ่งต่อการทำความเข้าใจความเชื่อมโยงต่อเนื่องของสรรพสิ่ง ดังที่ข้าพเจ้าได้อธิบายไว้ข้างต้น"
           },
           {
             "id": "s3",
-            "text": "To nihilism he opposed transmutation, that is the becoming which is simultaneously the only action of force and the only affirmation of power, the transhistoric element of man, the Overman (and not the superman).",
-            "textTh": "เขาวางการแปรธาตุ (transmutation) ไว้ตรงข้ามกับนิฮิลิสม์ ซึ่งนั่นคือการแปรเปลี่ยน (becoming) ที่เป็นทั้งการกระทำหนึ่งเดียวของพลังและการยืนยันหนึ่งเดียวของอำนาจ อันเป็นองค์ประกอบเหนือประวัติศาสตร์ของมนุษย์ นั่นคือ \"อภิมนุษย์\" (Overman และไม่ใช่ซูเปอร์แมน)"
+            "text": "I have therefore thought it worth while to bring these misconceptions before the bar of reason.",
+            "textTh": "ข้าพเจ้าจึงเห็นสมควรที่จะนำความเข้าใจผิดเหล่านี้มาไต่สวนต่อหน้าศาลแห่งเหตุผล"
           }
         ]
       },
@@ -1209,18 +1209,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "The Overman is the focal point, where the reactive (ressentiment and bad conscience) is conquered, and where the negative gives way to affirmation.",
-            "textTh": "อภิมนุษย์คือจุดรวมศูนย์ที่พลังปฏิกิริยา (ความแค้นเคืองและมโนธรรมสำนึกผิด) ถูกพิชิตลง และเป็นที่ซึ่งด้านลบหลีกทางให้แก่การยืนยันเชิงบวก"
+            "text": "All such opinions spring from the notion commonly entertained, that all things in nature act as men themselves act, namely, with an end in view.",
+            "textTh": "ความคิดเห็นทั้งมวลเช่นนี้ล้วนงอกเงยมาจากความเชื่อที่ผู้คนยึดถือกันโดยทั่วไปว่า สรรพสิ่งในธรรมชาติล้วนกระทำการเหมือนที่มนุษย์กระทำ กล่าวคือ มีจุดมุ่งหมายปลายทางเป็นที่ตั้ง"
           },
           {
             "id": "s5",
-            "text": "Nietzsche remains inseparable, at every moment, from the forces of the future, from the forces yet to come that his prayers invoke, that his thought outlines, that his art prefigures.",
-            "textTh": "นีทเชอยังคงแยกไม่ออกในทุกขณะจากพลังแห่งอนาคต จากพลังที่ยังไม่มาถึงซึ่งคำอธิษฐานของเขาเพรียกหา ความคิดของเขาร่างโครงไว้ และศิลปะของเขาฉายภาพล่วงหน้า"
+            "text": "It is accepted as certain, that God himself directs all things to a definite goal (for it is said that God made all things for man, and man that he might worship him).",
+            "textTh": "เป็นที่ยอมรับกันอย่างแน่นอนว่าพระเจ้าเองทรงนำพาสรรพสิ่งไปสู่เป้าหมายอันแน่ชัด (ด้วยมีคำกล่าวว่าพระเจ้าทรงสร้างสรรพสิ่งเพื่อมนุษย์ และทรงสร้างมนุษย์เพื่อที่จะได้เคารพบูชาพระองค์)"
           },
           {
             "id": "s6",
-            "text": "And without doubt this is the most important point of Nietzsche's philosophy: the radical transformation of the image of thought that we create for ourselves.",
-            "textTh": "และไม่ต้องสงสัยเลยว่านี่คือประเด็นที่สำคัญที่สุดในปรัชญาของนีทเชอ นั่นคือการพลิกโฉมภาพลักษณ์ของความคิดที่เราสร้างขึ้นเพื่อตัวเองอย่างถอนรากถอนโคน"
+            "text": "I will, therefore, consider this opinion, asking first, why it obtains general credence, and why all men are naturally so prone to adopt it?",
+            "textTh": "ดังนั้น ข้าพเจ้าจะพิจารณาความคิดเห็นนี้ โดยตั้งคำถามก่อนเป็นอันดับแรกว่า เหตุใดมันจึงได้รับความน่าเชื่อถือโดยทั่วไป และเหตุใดมนุษย์ทุกคนจึงมีแนวโน้มโดยธรรมชาติที่จะน้อมรับมันอย่างยิ่ง?"
           }
         ]
       }
@@ -2671,9 +2671,9 @@
   {
     "id": "c2-lib-032",
     "level": "C2",
-    "title": "analectsofconfuc00confrich — Passage 1",
-    "titleTh": "บทคัดย่อจาก analectsofconfuc00confrich (Psychology)",
-    "topic": "Psychology",
+    "title": "Nietzsche and Philosophy (Deleuze) — Core Passage 1",
+    "titleTh": "สาระสำคัญจาก Nietzsche and Philosophy (Deleuze)",
+    "topic": "Philosophy",
     "readingTimeMin": 5,
     "difficulty": {
       "sentenceLength": "Long",
@@ -2687,18 +2687,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "In this brief treatise is revealed to us, more or less fully, the mind of China's most illustrious son, and consequently the mind of his race at its best.",
-            "textTh": "ในบทนิพนธ์อันสั้นกระชับนี้ จิตวิญญาณของบุตรผู้เลื่องชื่อที่สุดแห่งแผ่นดินจีน—และด้วยเหตุนี้จึงรวมถึงจิตวิญญาณของชนชาติของท่านในด้านที่ดีที่สุด—ได้ถูกเปิดเผยแก่เราอย่างค่อนข้างสมบูรณ์"
+            "text": "At the time of the Birth of Tragedy Nietzsche opposes the Titan and Promethean crime to original sin.",
+            "textTh": "ในช่วงเวลาแห่งผลงาน กำเนิดโศกนาฏกรรม นีทเชอได้วางอาชญากรรมของไททันและโพรมีธีอัสไว้ตรงข้ามกับบาปกำเนิด"
           },
           {
             "id": "s2",
-            "text": "Here is the model on which for two thousand years this people has blocked the plastic mass of its mind and character.",
-            "textTh": "นี่คือแม่แบบที่ตลอดสองพันปีที่ผ่านมา ชนชาตินี้ใช้หล่อหลอมมวลสารอันอ่อนตัวได้แห่งจิตใจและอุปนิสัยของตน"
+            "text": "But he does it in dark and symbolic terms, because this opposition is his negative secret like the mystery of Ariadne is his positive one.",
+            "textTh": "ทว่าเขากระทำเช่นนั้นด้วยถ้อยคำอันลึกลับและเชิงสัญลักษณ์ เพราะความตรงข้ามนี้คือความลับด้านลบของเขา เฉกเช่นเดียวกับปริศนาแห่งอาริแอดเนคือความลับด้านบวกของเขา"
           },
           {
             "id": "s3",
-            "text": "To understand the matrix is to understand at least the form if not the material of the impression, and in this book we have the die from which millions have been minted, sometimes of fine, moro oft of baser metal.",
-            "textTh": "การเข้าใจแม่พิมพ์ย่อมเป็นการเข้าใจรูปทรงอย่างน้อยที่สุด แม้จะมิใช่เนื้อวัสดุของรอยประทับ และในหนังสือเล่มนี้เรามีเบ้าหลอมที่คนนับล้านถูกหล่อหลอมออกมา บางครั้งเป็นโลหะเนื้อดี แต่บ่อยครั้งกว่าที่เป็นโลหะเนื้อด้อย"
+            "text": "He writes that, \"in original sin, curiosity, mendacious deception, susceptibility to seduction, lust — in short a series of pre-eminently feminine affects was considered the origin of evil .",
+            "textTh": "เขาเขียนไว้ว่า “ในบาปกำเนิด ความอยากรู้อยากเห็น การล่อลวงอันเป็นเท็จ ความอ่อนไหวต่อการยั่วยวน และตัณหา — กล่าวโดยสรุปคือชุดของอารมณ์ความรู้สึกแบบสตรีเป็นสำคัญ ถูกถือเป็นต้นกำเนิดของความชั่วร้าย”"
           }
         ]
       },
@@ -2707,18 +2707,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "He will, too, by this means come into so close a mental touch with its aspirations as to see distinction and dignity where before a swamp of mental and moral stagnation may have seemed to be his sole environment.",
-            "textTh": "ด้วยวิธีการนี้ เขายังจะได้สัมผัสใกล้ชิดทางความคิดกับความใฝ่ฝันของชนชาตินี้ จนสามารถมองเห็นความโดดเด่นและศักดิ์ศรีในจุดที่แต่เดิมอาจดูราวกับเป็นปลักตมแห่งความซบเซาทางปัญญาและศีลธรรมเพียงอย่างเดียวที่รายล้อมเขาอยู่"
+            "text": "Thus the Aryans understand sacrilege as something masculine; while the Semites understand sin as feminine\" (BT 9 p.",
+            "textTh": "ดังนั้น ชาวอารยันจึงเข้าใจการลบหลู่สิ่งศักดิ์สิทธิ์ว่าเป็นสิ่งที่มีลักษณะของบุรุษ ขณะที่ชาวเซไมต์เข้าใจบาปว่ามีลักษณะของสตรี” (BT 9 น."
           },
           {
             "id": "s5",
-            "text": "Should a further explanation be demanded let it be that, except in an emasculated form, Dr.",
-            "textTh": "หากยังต้องการคำอธิบายเพิ่มเติม ก็ขอชี้แจงว่า ยกเว้นในรูปแบบที่ถูกตัดทอนจนด้อยพลังลง ดร..."
+            "text": "This is not Nietzschean misogyny; Ariadne is Nietzsche's first secret, the first feminine power, the anima, the inseparable fiancee of Dionysian affirmation.",
+            "textTh": "นี่มิใช่ความเกลียดชังสตรีแบบนีทเชอ อาริแอดเนคือความลับแรกของนีทเชอ คือพลังแห่งสตรีประการแรก คือแอนิมา คู่หมั้นผู้ไม่อาจแยกจากกันได้ของการยืนยันรับชีวิตแบบไดโอนีเซียน"
           },
           {
             "id": "s6",
-            "text": "My plan of work has been to make, in the first instance, an entirely new translation, without any reference to the interpretations of my predecessors.",
-            "textTh": "แผนการทำงานของข้าพเจ้าในขั้นแรกคือการแปลขึ้นใหม่ทั้งหมด โดยไม่อ้างอิงถึงการตีความของนักแปลรุ่นก่อนๆ เลย"
+            "text": "\"There is no longer any other way of restoring honour to philosophy; we must begin by stringing up the moralists.",
+            "textTh": "“ไม่มีหนทางอื่นใดอีกแล้วที่จะกอบกู้เกียรติให้แก่ปรัชญาได้ เราต้องเริ่มต้นด้วยการจับพวกนักศีลธรรมนิยมไปแขวนคอเสีย"
           }
         ]
       }
@@ -3451,9 +3451,9 @@
   {
     "id": "c2-lib-042",
     "level": "C2",
-    "title": "DU120 M4 E55 1977 — Passage 13",
-    "titleTh": "บทคัดย่อจาก DU120 M4 E55 1977 (Psychology)",
-    "topic": "Psychology",
+    "title": "Ethics (Spinoza) — Core Passage 2",
+    "titleTh": "สาระสำคัญจาก Ethics (Spinoza)",
+    "topic": "Philosophy",
     "readingTimeMin": 4,
     "difficulty": {
       "sentenceLength": "Long",
@@ -3467,18 +3467,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "If not, will t hey remain in an Order which is charact erized by symbolical and mystic aspects and/or will they become trained nursing aides and medical assistants in Aboriginal clinics and hospitals?",
-            "textTh": "หากไม่เป็นเช่นนั้น พวกเขาจะยังคงดำรงอยู่ในคณะภราดรภาพที่มีลักษณะเชิงสัญลักษณ์และเร้นลับต่อไป และ/หรือจะกลายมาเป็นผู้ช่วยพยาบาลและผู้ช่วยแพทย์ที่ผ่านการฝึกอบรมในคลินิกและโรงพยาบาลสำหรับชาวอะบอริจินหรือไม่"
+            "text": "Secondly, that men do all things for an end, namely, for that which is useful to them, and which they seek.",
+            "textTh": "ประการที่สอง มนุษย์กระทำทุกสิ่งเพื่อจุดมุ่งหมายหนึ่ง กล่าวคือ เพื่อสิ่งที่เป็นประโยชน์ต่อตนเองและเป็นสิ่งที่ตนแสวงหา"
           },
           {
             "id": "s2",
-            "text": "The answers will be given by the Aborigi nes themselves .",
-            "textTh": "คำตอบนั้นจะมาจากตัวชาวอะบอริจินเอง"
+            "text": "Thus it comes to pass that they only look for a knowledge of the final causes of events, and when these are learned, they are content, as having no cause for further doubt.",
+            "textTh": "ดังนั้นจึงปรากฏว่าพวกเขามุ่งแสวงหาเพียงความรู้เกี่ยวกับสาเหตุอันเป็นจุดหมายปลายทางของเหตุการณ์ทั้งหลาย และเมื่อได้ล่วงรู้สิ่งเหล่านี้แล้ว พวกเขาก็พึงพอใจเสมือนไม่มีเหตุอันใดให้ต้องสงสัยอีกต่อไป"
           },
           {
             "id": "s3",
-            "text": "To discuss these questions, I suggest at the end of the hook that a conference be arranged of medicine-men and some elders drawn from a wide-spread inter-tribal range of communities.",
-            "textTh": "เพื่ออภิปรายคำถามเหล่านี้ ข้าพเจ้าเสนอในตอนท้ายของหนังสือว่าควรจัดการประชุมร่วมกันระหว่างเหล่าหมอผีกับผู้อาวุโสบางส่วนที่คัดเลือกมาจากชุมชนหลากหลายชนเผ่าในวงกว้าง"
+            "text": "Now as they are aware, that they found these conveniences and did not make them, they think they have cause for believing, that some other being has made them for their use.",
+            "textTh": "บัดนี้ เมื่อพวกเขาตระหนักว่าตนเป็นผู้ค้นพบสิ่งอำนวยความสะดวกเหล่านี้มิใช่ผู้สร้างมันขึ้นมา พวกเขาจึงคิดว่าตนมีเหตุผลที่จะเชื่อว่า มีตัวตนอื่นใดเป็นผู้สร้างสิ่งเหล่านั้นขึ้นไว้ให้พวกตนได้ใช้สอย"
           }
         ]
       },
@@ -3487,18 +3487,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "It would be he l d preferably in a Settle­ ment away from townships, be run by the me dicine-men and be subject to adjournments.",
-            "textTh": "การประชุมนี้ควรจัดขึ้นในนิคมที่ห่างไกลจากตัวเมือง โดยมีเหล่าหมอผีเป็นผู้ดำเนินการ และเปิดโอกาสให้พักการประชุมเป็นระยะได้"
+            "text": "They therefore laid down as an axiom, that God's judgments far transcend human understanding.",
+            "textTh": "ด้วยเหตุนี้ พวกเขาจึงบัญญัติเป็นสัจพจน์ว่า พระวินิจฉัยของพระเจ้านั้นอยู่เหนือความเข้าใจของมนุษย์ไปไกลลิบ"
           },
           {
             "id": "s5",
-            "text": "This third suggestion is to ensure that the various co mmunities and \"tribes\" can feel and think their way through the implications of any deci­ sion the conference might propose.",
-            "textTh": "ข้อเสนอประการที่สามนี้มีไว้เพื่อให้แน่ใจว่าชุมชนและ \"ชนเผ่า\" ต่างๆ สามารถซึมซับความรู้สึกและใคร่ครวญถึงนัยสำคัญของมติใดๆ ที่ที่ประชุมอาจเสนอขึ้นมาได้อย่างถ่องแท้"
+            "text": "There are other reasons (which I need not mention here) besides mathematics, which might have caused men's minds to be directed to these general prejudices, and have led them to the knowledge of the truth.",
+            "textTh": "ยังมีเหตุผลอื่นอีก (ซึ่งข้าพเจ้าไม่จำเป็นต้องกล่าวถึง ณ ที่นี้) นอกเหนือจากคณิตศาสตร์ ที่อาจทำให้จิตใจของมนุษย์หันมามองเห็นอคติทั่วไปเหล่านี้ และนำพาพวกเขาสู่ความรู้แห่งความจริงได้"
           },
           {
             "id": "s6",
-            "text": "The original was well received, but its seiJing price, as a first edition, has long since gone beyond the pockets of students and most general readers.",
-            "textTh": "ฉบับดั้งเดิมได้รับการตอบรับเป็นอย่างดี แต่ราคาจำหน่ายในฐานะหนังสือพิมพ์ครั้งแรกนั้นพุ่งสูงเกินกำลังทรัพย์ของนักศึกษาและผู้อ่านทั่วไปส่วนใหญ่ไปนานแล้ว"
+            "text": "I have now sufficiently explained my first point.",
+            "textTh": "บัดนี้ ข้าพเจ้าได้อธิบายประเด็นแรกของข้าพเจ้าอย่างเพียงพอแล้ว"
           }
         ]
       }
@@ -4435,9 +4435,9 @@
   {
     "id": "c2-lib-054",
     "level": "C2",
-    "title": "Goffman Erving The Presentation of Self in Every — Passage 13",
-    "titleTh": "บทคัดย่อจาก Goffman Erving The Presentation of Self in Every (Psychology)",
-    "topic": "Psychology",
+    "title": "Nietzsche and Philosophy (Deleuze) — Core Passage 2",
+    "titleTh": "สาระสำคัญจาก Nietzsche and Philosophy (Deleuze)",
+    "topic": "Philosophy",
     "readingTimeMin": 5,
     "difficulty": {
       "sentenceLength": "Long",
@@ -4451,18 +4451,18 @@
         "sentences": [
           {
             "id": "s1",
-            "text": "3 To summarize, then, I assume that when an individual appears before others he will have many motives for trying to control the impression they receive of the situation.",
-            "textTh": "โดยสรุปแล้ว ข้าพเจ้าสันนิษฐานว่าเมื่อปัจเจกบุคคลปรากฏตัวต่อหน้าผู้อื่น เขาย่อมมีแรงจูงใจมากมายที่จะพยายามควบคุมความประทับใจที่ผู้อื่นได้รับจากสถานการณ์นั้น"
+            "text": "However much they speak of happiness The Tragic 21 and virtue they will only convert old women to philosophy.",
+            "textTh": "ไม่ว่าพวกเขาจะเอ่ยถึงความสุข (The Tragic 21) และคุณธรรมมากเพียงใด พวกเขาก็จะชักจูงได้เพียงหญิงชราให้หันมาหาปรัชญาเท่านั้น"
           },
           {
             "id": "s2",
-            "text": "This report is concerned with some of the common techniques that interactants employ to sustain such impressions and with some of the common contingencies associated with the employment of these techniques.",
-            "textTh": "รายงานฉบับนี้เกี่ยวข้องกับเทคนิคทั่วไปบางประการที่ผู้มีปฏิสัมพันธ์ใช้เพื่อรักษาระดับความประทับใจดังกล่าว และเกี่ยวข้องกับเงื่อนไขเหตุการณ์ทั่วไปบางประการที่สัมพันธ์กับการใช้เทคนิคเหล่านี้"
+            "text": "Let us face up to all these sages, illustrious for millenia; all of them old women or mature women, to speak like Faust, mothers.",
+            "textTh": "จงเผชิญหน้ากับปราชญ์เหล่านี้ทั้งปวงผู้เลื่องลือมาหลายพันปีเถิด พวกเขาทั้งหมดล้วนเป็นหญิงชราหรือหญิงวัยวุฒิ หากจะกล่าวตามสำนวนของเฟาสต์ก็คือ เหล่ามารดา"
           },
           {
             "id": "s3",
-            "text": "The issues dealt with by stage-craft and stage-management are sometimes trivial but they are quite general; they seem to occur everywhere in social life, providing a clear-cut dimension for formal sociological analysis.",
-            "textTh": "ประเด็นที่ศิลปะการจัดฉากและการกำกับเวทีจัดการนั้นบางครั้งก็เป็นเรื่องเล็กน้อย ทว่าเป็นเรื่องทั่วไปอย่างยิ่ง พวกมันดูเหมือนจะเกิดขึ้นทุกหนทุกแห่งในชีวิตทางสังคม ซึ่งช่วยมอบมิติที่ชัดเจนสำหรับการวิเคราะห์ทางสังคมวิทยาเชิงรูปแบบ"
+            "text": "Mothers and sisters; this second feminine power has the function of accusing us, of making us responsible.",
+            "textTh": "เหล่ามารดาและพี่สาวน้องสาว พลังแห่งสตรีประการที่สองนี้มีหน้าที่กล่าวโทษเรา ทำให้เราต้องรับผิดชอบ"
           }
         ]
       },
@@ -4471,18 +4471,18 @@
         "sentences": [
           {
             "id": "s4",
-            "text": "It will be convenient to end this introduction with some definitions that are implied in whac has gone before an.) re­ quired for what is to follow.",
-            "textTh": "จะเป็นการสะดวกที่จะปิดท้ายบทนำนี้ด้วยคำนิยามบางประการที่มีนัยแฝงอยู่ในสิ่งที่กล่าวมาแล้ว และจำเป็นสำหรับเนื้อหาที่จะตามมา"
+            "text": "\"Everywhere where responsibilities have been sought it is the instinct of revenge that has sought them.",
+            "textTh": "“ทุกหนแห่งที่มีการเสาะหาความรับผิดชอบ สัญชาตญาณแห่งการแก้แค้นต่างหากที่เป็นผู้เสาะหามัน"
           },
           {
             "id": "s5",
-            "text": "An interaction may be defined as all the interaction which occurs throughout any one occasion when a given set of individuals are in one another’s continuous presence; the term 'a n encounter’ would do as well.",
-            "textTh": "\"ปฏิสัมพันธ์\" (interaction) อาจนิยามได้ว่าคือปฏิสัมพันธ์ทั้งหมดที่เกิดขึ้นตลอดโอกาสหนึ่งๆ เมื่อกลุ่มบุคคลจำนวนหนึ่งอยู่ในระยะประชิดต่อกันอย่างต่อเนื่อง คำว่า \"การเผชิญหน้า\" (encounter) ก็อาจใช้แทนกันได้เช่นเดียวกัน"
+            "text": "This instinct of revenge has gained such a hold on humanity through the centuries that all of metaphysics, psychology, history and above all morality bear its imprint.",
+            "textTh": "สัญชาตญาณแห่งการแก้แค้นนี้ได้เข้าครอบงำมนุษยชาติตลอดหลายศตวรรษที่ผ่านมาอย่างแน่นหนาเสียจนอภิปรัชญา จิตวิทยา ประวัติศาสตร์ และเหนือสิ่งอื่นใดคือศีลธรรม ต่างก็ประทับรอยตราของมันไว้ทั้งหมด"
           },
           {
             "id": "s6",
-            "text": "A ‘performance’ may be defined as all the activity of a given participant on a given occasion which serves to influence in any way any of the other participants.",
-            "textTh": "\"การแสดง\" (performance) อาจนิยามได้ว่าคือกิจกรรมทั้งหมดของผู้เข้าร่วมคนหนึ่งๆ ในโอกาสหนึ่งๆ ซึ่งทำหน้าที่ส่งอิทธิพลต่อผู้เข้าร่วมคนอื่นๆ ในทางใดทางหนึ่ง"
+            "text": "Nietzsche takes on the tasks of providing a new ideal, a new interpretation and another way of thinking (GM II23).",
+            "textTh": "นีทเชอรับเอาภารกิจในการมอบอุดมคติใหม่ การตีความใหม่ และวิถีแห่งการคิดแบบใหม่ (GM II23)"
           }
         ]
       }
