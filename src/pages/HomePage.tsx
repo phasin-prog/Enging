@@ -4,6 +4,7 @@ import {
   BookOpen,
   Compass,
   Flame,
+  Languages,
   Layers,
   NotebookPen,
   Sparkles,
@@ -18,6 +19,7 @@ interface HomePageProps {
   onOpenArticle: (article: Article) => void;
   onOpenPlacement: () => void;
   onOpenLexicon: () => void;
+  onOpenIpaLab: () => void;
   onNavigateTab: (tab: 'home' | 'learn' | 'reading' | 'progress', subTab?: string) => void;
 }
 
@@ -26,6 +28,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenArticle,
   onOpenPlacement,
   onOpenLexicon,
+  onOpenIpaLab,
   onNavigateTab,
 }) => {
   const { settings, lessons, articles, progressMap, stats, mistakes } = useApp();
@@ -271,6 +274,23 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="text-[11px] text-slate-500 dark:text-slate-400">
             4,300+ words · A1→C2 Cline
           </div>
+        </button>
+
+        <button
+          type="button"
+          onClick={onOpenIpaLab}
+          className="col-span-2 p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left flex items-center justify-between hover:border-amber-400"
+        >
+          <div className="space-y-0.5">
+            <div className="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
+              <Languages className="w-4 h-4 text-amber-500" />
+              <span>IPA & Pronunciation Lab (44 เสียง)</span>
+            </div>
+            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+              สระ 20 เสียง · พยัญชนะ 24 เสียง · Minimal Pairs & Ear Quiz
+            </div>
+          </div>
+          <ArrowRight className="w-4 h-4 text-slate-400" />
         </button>
 
         <button

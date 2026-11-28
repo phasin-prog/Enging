@@ -224,6 +224,7 @@ export interface EtymologyRoot {
 export interface LexicalClineNode {
   level: CEFRLevel;
   word: string;
+  ipa?: string;
   register: string;
   nuance_th: string;
   usage_pattern?: string;

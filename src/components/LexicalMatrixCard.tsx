@@ -106,9 +106,16 @@ export const LexicalMatrixCard: React.FC<LexicalMatrixCardProps> = ({
                   {active.register}
                 </span>
               </div>
-              <h4 className="text-2xl font-bold text-slate-900 dark:text-white mt-1">
-                {active.word}
-              </h4>
+              <div className="flex items-baseline gap-2.5 mt-1 flex-wrap">
+                <h4 className="text-2xl font-bold text-slate-900 dark:text-white">
+                  {active.word}
+                </h4>
+                {active.ipa && (
+                  <span className="text-sm font-mono text-slate-500 dark:text-slate-400">
+                    {active.ipa}
+                  </span>
+                )}
+              </div>
             </div>
 
             <div className="flex items-center gap-1.5">

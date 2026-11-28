@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Bookmark, BookOpen, Sparkles } from 'lucide-react';
+import { Bookmark, BookOpen, Languages, Sparkles } from 'lucide-react';
 import { useApp } from '../context/useApp';
 import { CEFR_LEVELS } from '../data/curriculumMeta';
 import type { Article, CEFRLevel, TopicCategory } from '../types';
@@ -18,9 +18,13 @@ const TOPICS: ('All' | TopicCategory)[] = [
 
 interface ReadingPageProps {
   onOpenArticle: (article: Article) => void;
+  onOpenIpaLab: () => void;
 }
 
-export const ReadingPage: React.FC<ReadingPageProps> = ({ onOpenArticle }) => {
+export const ReadingPage: React.FC<ReadingPageProps> = ({
+  onOpenArticle,
+  onOpenIpaLab,
+}) => {
   const { articles, bookmarks } = useApp();
   const [levelFilter, setLevelFilter] = useState<'All' | CEFRLevel>('All');
   const [topicFilter, setTopicFilter] = useState<'All' | TopicCategory>('All');
@@ -35,13 +39,23 @@ export const ReadingPage: React.FC<ReadingPageProps> = ({ onOpenArticle }) => {
 
   return (
     <div className="space-y-5 pb-8">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
-          Reading Library
-        </h1>
-        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-          คลังบทความพร้อมระบบอ่านออกเสียง Karaoke Highlight และฝึก Shadowing
-        </p>
+      <div className="flex items-start justify-between gap-2">
+        <div>
+          <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
+            Reading Library
+          </h1>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+            คลังบทความพร้อมระบบอ่านออกเสียง Karaoke Highlight และฝึก Shadowing
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onOpenIpaLab}
+          className="px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-amber-600 dark:text-amber-400 flex items-center gap-1.5 shrink-0 hover:border-amber-400"
+        >
+          <Languages className="w-3.5 h-3.5" />
+          <span>IPA 44</span>
+        </button>
       </div>
 
       {/* Level Filter */}

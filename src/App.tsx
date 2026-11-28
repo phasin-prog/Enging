@@ -7,6 +7,7 @@ import {
   Settings,
 } from 'lucide-react';
 import { ArticleReader } from './components/ArticleReader';
+import { IpaLabModal } from './components/IpaLabModal';
 import { LessonPlayer } from './components/LessonPlayer';
 import { LexiconExplorerModal } from './components/LexiconExplorerModal';
 import { PlacementTestModal } from './components/PlacementTestModal';
@@ -32,6 +33,7 @@ const AppShell: React.FC = () => {
   const [showPlacement, setShowPlacement] = useState(false);
   const [showLexicon, setShowLexicon] = useState(false);
   const [lexiconQuery, setLexiconQuery] = useState('');
+  const [showIpaLab, setShowIpaLab] = useState(false);
 
   const openLexicon = (q = '') => {
     setLexiconQuery(q);
@@ -105,6 +107,7 @@ const AppShell: React.FC = () => {
                 onOpenArticle={setActiveArticle}
                 onOpenPlacement={() => setShowPlacement(true)}
                 onOpenLexicon={() => openLexicon('')}
+                onOpenIpaLab={() => setShowIpaLab(true)}
                 onNavigateTab={handleNavigateTab}
               />
             )}
@@ -112,7 +115,10 @@ const AppShell: React.FC = () => {
               <LearnPage onOpenLesson={setActiveLesson} />
             )}
             {activeTab === 'reading' && (
-              <ReadingPage onOpenArticle={setActiveArticle} />
+              <ReadingPage
+                onOpenArticle={setActiveArticle}
+                onOpenIpaLab={() => setShowIpaLab(true)}
+              />
             )}
             {activeTab === 'progress' && (
               <ProgressPage
@@ -170,6 +176,7 @@ const AppShell: React.FC = () => {
           onClose={() => setShowLexicon(false)}
         />
       )}
+      {showIpaLab && <IpaLabModal onClose={() => setShowIpaLab(false)} />}
     </div>
   );
 };
