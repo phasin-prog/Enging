@@ -100,6 +100,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [dayName] = useState(() =>
     new Date().toLocaleDateString('en-US', { weekday: 'long' })
   );
+  const [today] = useState(() => new Date().toISOString().slice(0, 10));
 
   return (
     <div className="space-y-6 pb-8">
@@ -265,7 +266,6 @@ export const HomePage: React.FC<HomePageProps> = ({
 
       {/* Band 9 Readiness Meter & Daily Quest */}
       {(() => {
-        const today = new Date().toISOString().slice(0, 10);
         const quest =
           settings.dailyQuest && settings.dailyQuest.date === today
             ? settings.dailyQuest
