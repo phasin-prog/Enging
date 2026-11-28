@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import {
   ArrowRight,
   BookOpen,
+  Brain,
   Compass,
   Flame,
   Languages,
@@ -20,6 +21,7 @@ interface HomePageProps {
   onOpenPlacement: () => void;
   onOpenLexicon: () => void;
   onOpenIpaLab: () => void;
+  onOpenWarmup: () => void;
   onNavigateTab: (tab: 'home' | 'learn' | 'reading' | 'progress', subTab?: string) => void;
 }
 
@@ -29,6 +31,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenPlacement,
   onOpenLexicon,
   onOpenIpaLab,
+  onOpenWarmup,
   onNavigateTab,
 }) => {
   const { settings, lessons, articles, progressMap, stats, mistakes } = useApp();
@@ -263,6 +266,25 @@ export const HomePage: React.FC<HomePageProps> = ({
           Study Labs & Tools
         </h2>
         <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl divide-y divide-[#E4DDD0] dark:divide-[#2B303C] overflow-hidden">
+          <button
+            type="button"
+            onClick={onOpenWarmup}
+            className="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-[#FAF8F4] dark:hover:bg-[#1F232C] transition-colors"
+          >
+            <div className="flex items-center gap-3">
+              <Brain className="w-4 h-4 text-amber-700 dark:text-amber-400 shrink-0" />
+              <div>
+                <div className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+                  Daily Brain Warm-up (5 ข้อ)
+                </div>
+                <div className="text-xs text-stone-500 dark:text-stone-400">
+                  Interleaved Retrieval · ทบทวนสลับหัวข้อ + ข้อผิดพลาดเก่า
+                </div>
+              </div>
+            </div>
+            <ArrowRight className="w-4 h-4 text-stone-400 shrink-0" />
+          </button>
+
           <button
             type="button"
             onClick={onOpenLexicon}

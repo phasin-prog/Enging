@@ -143,6 +143,7 @@ export interface MistakeEntry {
   userAnswer: string;
   correctAnswer: string;
   explanationTh: string;
+  confidence?: 'guess' | 'familiar' | 'confident';
   createdAt: string;
   resolved: boolean;
 }

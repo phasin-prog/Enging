@@ -20,6 +20,8 @@ class SpeechService {
   private rate = 0.95;
   private voiceURI = '';
   private repeatMode: 'none' | 'one' | 'all' = 'none';
+  private repeatPauseEnabled = false;
+  private gapTimer: ReturnType<typeof setTimeout> | null = null;
   private callbacks: TTSCallbacks = {};
 
   public isSupported(): boolean {
@@ -48,6 +50,30 @@ class SpeechService {
 
   public setRepeatMode(mode: 'none' | 'one' | 'all'): void {
     this.repeatMode = mode;
+  }
+
+  public setRepeatPause(enabled: boolean): void {
+    this.repeatPauseEnabled = enabled;
+  }
+
+  private scheduleNext(textLength: number, advance: boolean): void {
+    if (this.gapTimer) {
+      clearTimeout(this.gapTimer);
+      this.gapTimer = null;
+    }
+    if (advance) {
+      this.currentIndex += 1;
+    }
+    if (this.repeatPauseEnabled) {
+      // Give learner ~1.5x sentence time to speak aloud (1.8s - 6s)
+      const delay = Math.min(6000, Math.max(1800, textLength * 65));
+      this.gapTimer = setTimeout(() => {
+        this.gapTimer = null;
+        this.playCurrent();
+      }, delay);
+    } else {
+      this.playCurrent();
+    }
   }
 
   public playSingle(item: PlayItem, callbacks: TTSCallbacks = {}): void {
@@ -92,10 +118,7 @@ class SpeechService {
       audio.onended = () => {
         if (this.isStopped) return;
         this.callbacks.onEnd?.(item.id, this.currentIndex);
-        if (this.repeatMode !== 'one') {
-          this.currentIndex += 1;
-        }
-        this.playCurrent();
+        this.scheduleNext(item.text.length, this.repeatMode !== 'one');
       };
       audio.onerror = () => {
         // Fallback to browser TTS if MP3 fails to load
@@ -135,10 +158,7 @@ class SpeechService {
     utterance.onend = () => {
       if (this.isStopped) return;
       this.callbacks.onEnd?.(item.id, this.currentIndex);
-      if (this.repeatMode !== 'one') {
-        this.currentIndex += 1;
-      }
-      this.playCurrent();
+      this.scheduleNext(item.text.length, this.repeatMode !== 'one');
     };
 
     utterance.onerror = (e) => {
@@ -175,6 +195,10 @@ class SpeechService {
   public stop(): void {
     this.isStopped = true;
     this.isPaused = false;
+    if (this.gapTimer) {
+      clearTimeout(this.gapTimer);
+      this.gapTimer = null;
+    }
     if (this.currentAudio) {
       this.currentAudio.pause();
       this.currentAudio = null;

@@ -33,6 +33,7 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
   const [textInput, setTextInput] = useState('');
   const [checked, setChecked] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
+  const [confidence, setConfidence] = useState<'guess' | 'familiar' | 'confident'>('familiar');
   const [correctCount, setCorrectCount] = useState(0);
   const [finished, setFinished] = useState(false);
 
@@ -90,6 +91,7 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
         userAnswer: userAns,
         correctAnswer: current.answer,
         explanationTh: current.explanationTh,
+        confidence,
       });
     }
   };
@@ -105,6 +107,7 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
       setTextInput('');
       setChecked(false);
       setIsCorrect(false);
+      setConfidence('familiar');
     }
   };
 
@@ -284,11 +287,45 @@ export const ExerciseRunner: React.FC<ExerciseRunnerProps> = ({
           <p className="text-xs leading-relaxed opacity-90">
             {current.explanationTh}
           </p>
+          {!isCorrect && confidence === 'confident' && (
+            <p className="text-[11px] font-medium text-amber-800 dark:text-amber-300 pt-1">
+              Hypercorrection Effect: สมองจะจดจำจุดที่เคยมั่นใจผิดได้ดีเป็นพิเศษ — บันทึกไว้บนสุดของ Mistake Notebook แล้ว
+            </p>
+          )}
         </div>
       )}
 
-      {/* Action */}
-      <div>
+      {/* Confidence Rating + Action */}
+      <div className="space-y-3">
+        {!checked && (
+          <div className="flex items-center justify-between gap-2 text-xs">
+            <span className="text-stone-500 dark:text-stone-400">
+              ความมั่นใจก่อนตรวจ:
+            </span>
+            <div className="flex gap-1.5">
+              {(
+                [
+                  { id: 'guess', label: 'เดา' },
+                  { id: 'familiar', label: 'พอคุ้น' },
+                  { id: 'confident', label: 'มั่นใจ' },
+                ] as const
+              ).map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  onClick={() => setConfidence(c.id)}
+                  className={`px-2.5 py-1 rounded-lg font-medium transition-colors ${
+                    confidence === c.id
+                      ? 'bg-stone-900 text-white dark:bg-amber-500 dark:text-amber-950'
+                      : 'bg-[#EFEAE0] dark:bg-[#222630] text-stone-600 dark:text-stone-300'
+                  }`}
+                >
+                  {c.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
         {!checked ? (
           <button
             type="button"

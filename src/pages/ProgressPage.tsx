@@ -439,17 +439,33 @@ export const ProgressPage: React.FC<ProgressPageProps> = ({
               ยังไม่มีประวัติข้อผิดพลาด — เมื่อตอบแบบฝึกหัดผิด ระบบจะบันทึกมาให้ทบทวนที่นี่อัตโนมัติ
             </div>
           ) : (
-            mistakes.map((m) => (
+            [...mistakes]
+              .sort((a, b) => {
+                if (a.resolved !== b.resolved) return a.resolved ? 1 : -1;
+                const aConf = a.confidence === 'confident' ? 0 : 1;
+                const bConf = b.confidence === 'confident' ? 0 : 1;
+                return aConf - bConf;
+              })
+              .map((m) => (
               <div
                 key={m.id}
                 className={`bg-white dark:bg-slate-900 border rounded-2xl p-4 space-y-2 ${
                   m.resolved
                     ? 'border-slate-200 dark:border-slate-800 opacity-60'
-                    : 'border-rose-200 dark:border-rose-900/50'
+                    : m.confidence === 'confident'
+                      ? 'border-amber-400 dark:border-amber-600'
+                      : 'border-rose-200 dark:border-rose-900/50'
                 }`}
               >
-                <div className="flex items-center justify-between text-xs text-slate-500">
-                  <span>{m.lessonTitle}</span>
+                <div className="flex items-center justify-between text-xs text-slate-500 gap-2 flex-wrap">
+                  <div className="flex items-center gap-2">
+                    <span>{m.lessonTitle}</span>
+                    {m.confidence === 'confident' && !m.resolved && (
+                      <span className="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 text-[10px] font-bold">
+                        High-Confidence Error
+                      </span>
+                    )}
+                  </div>
                   <div className="flex items-center gap-1">
                     <button
                       type="button"

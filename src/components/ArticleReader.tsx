@@ -3,8 +3,12 @@ import {
   Bookmark,
   BookOpen,
   Check,
+  Eye,
+  EyeOff,
+  Focus,
   Languages,
   Layers,
+  NotebookPen,
   Pause,
   Play,
   Repeat,
@@ -46,6 +50,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
     toggleSaveVocab,
     bookmarks,
     saveReadingBookmark,
+    upsertNotebook,
     logStudyTime,
   } = useApp();
 
@@ -55,6 +60,13 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
   const [showTranslation, setShowTranslation] = useState(settings.showThaiTranslationDefault);
   const [repeatMode, setRepeatMode] = useState<'none' | 'one' | 'all'>('none');
   const [mode, setMode] = useState<PronunciationMode>('listen');
+  const [blindMode, setBlindMode] = useState(false);
+  const [clozeMode, setClozeMode] = useState(false);
+  const [revealedCloze, setRevealedCloze] = useState<Record<string, boolean>>({});
+  const [focusMode, setFocusMode] = useState(false);
+  const [focusedParagraphIdx, setFocusedParagraphIdx] = useState(0);
+  const [feynmanText, setFeynmanText] = useState('');
+  const [feynmanSaved, setFeynmanSaved] = useState(false);
   const [selectedVocab, setSelectedVocab] = useState<VocabItem | null>(null);
   const [matrices, setMatrices] = useState<LexicalMatrix[]>([]);
   const [corpusMap, setCorpusMap] = useState<Map<string, CorpusVocabEntry>>(
@@ -199,6 +211,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
 
   const handleModeChange = (nextMode: PronunciationMode) => {
     setMode(nextMode);
+    speechService.setRepeatPause(nextMode === 'repeat');
     if (nextMode === 'repeat') {
       setRepeatMode('one');
     } else if (nextMode === 'independent') {
@@ -318,13 +331,37 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
     vocabMap.set(v.word.toLowerCase(), v);
   }
 
-  const renderSentenceText = (text: string) => {
+  const renderSentenceText = (text: string, sentenceKey: string) => {
     const tokens = text.split(/(\b[a-zA-Z]+\b)/g);
+    let clozePickDone = false;
     return tokens.map((tok, i) => {
       if (!/^[a-zA-Z]{3,}$/.test(tok)) {
         return <React.Fragment key={i}>{tok}</React.Fragment>;
       }
       const isTagged = vocabMap.has(tok.toLowerCase());
+      const shouldCloze =
+        clozeMode && (isTagged || (!clozePickDone && tok.length >= 6));
+      if (shouldCloze) {
+        clozePickDone = true;
+        const cKey = `${sentenceKey}-${i}`;
+        const revealed = Boolean(revealedCloze[cKey]);
+        if (!revealed) {
+          return (
+            <button
+              key={i}
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setRevealedCloze((prev) => ({ ...prev, [cKey]: true }));
+              }}
+              className="inline-block min-w-[4.5ch] border-b-2 border-amber-600 dark:border-amber-400 bg-amber-100/70 dark:bg-amber-500/20 text-transparent rounded px-1 mx-0.5 select-none"
+              title="Tap to reveal word"
+            >
+              {tok}
+            </button>
+          );
+        }
+      }
       return (
         <button
           key={i}
@@ -476,6 +513,52 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
             <option value={1.25} className="dark:bg-slate-900">1.25x</option>
           </select>
 
+          {/* Blind Listening Toggle */}
+          <button
+            type="button"
+            onClick={() => setBlindMode((prev) => !prev)}
+            className={`h-10 px-2.5 rounded-xl border text-xs font-medium flex items-center gap-1 ${
+              blindMode
+                ? 'border-amber-600 bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300'
+                : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+            }`}
+            title="Blind Listening (ซ่อนข้อความเพื่อฝึกฟัง)"
+          >
+            {blindMode ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+            <span>Blind</span>
+          </button>
+
+          {/* Active Cloze Toggle */}
+          <button
+            type="button"
+            onClick={() => {
+              setClozeMode((prev) => !prev);
+              setRevealedCloze({});
+            }}
+            className={`h-10 px-2.5 rounded-xl border text-xs font-medium ${
+              clozeMode
+                ? 'border-amber-600 bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300'
+                : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+            }`}
+            title="Active Cloze Mode (ซ่อนคำสำคัญเพื่อฝึกนึก)"
+          >
+            Cloze
+          </button>
+
+          {/* Paragraph Focus Toggle */}
+          <button
+            type="button"
+            onClick={() => setFocusMode((prev) => !prev)}
+            className={`h-10 w-10 rounded-xl border flex items-center justify-center ${
+              focusMode
+                ? 'border-amber-600 bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300'
+                : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+            }`}
+            title="Paragraph Focus Mode (โฟกัสทีละย่อหน้า)"
+          >
+            <Focus className="w-4 h-4" />
+          </button>
+
           {/* Translation Toggle */}
           <button
             type="button"
@@ -539,8 +622,18 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
 
       {/* Article Body — Typography First (65-75ch editorial measure) */}
       <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-5 sm:p-8 space-y-6">
-        {article.paragraphs.map((p, pIndex) => (
-          <div key={p.id} className="space-y-3 group max-w-[68ch] mx-auto">
+        {article.paragraphs.map((p, pIndex) => {
+          const dimmed = focusMode && focusedParagraphIdx !== pIndex;
+          return (
+          <div
+            key={p.id}
+            onClick={() => {
+              if (focusMode) setFocusedParagraphIdx(pIndex);
+            }}
+            className={`space-y-3 group max-w-[68ch] mx-auto transition-opacity ${
+              dimmed ? 'opacity-25' : 'opacity-100'
+            }`}
+          >
             <div className="flex items-center justify-between">
               <span className="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">
                 Paragraph {pIndex + 1}
@@ -557,7 +650,11 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
               )}
             </div>
 
-            <div className={`type-reading-en space-y-3 ${fontSizeClass}`}>
+            <div
+              className={`type-reading-en space-y-3 ${fontSizeClass} ${
+                blindMode ? 'blur-sm select-none hover:blur-none transition-all' : ''
+              }`}
+            >
               {p.sentences.map((s, sIndex) => {
                 const sid = `${p.id}-${s.id}`;
                 const isActive = activeSentenceId === sid;
@@ -577,7 +674,7 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
                     }`}
                   >
                     <p className="text-stone-900 dark:text-stone-100">
-                      {renderSentenceText(s.text)}
+                      {renderSentenceText(s.text, sid)}
                     </p>
                     {showTranslation && (
                       <p className="mt-1.5 font-sans type-body-th text-stone-600 dark:text-stone-400">
@@ -595,7 +692,48 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
               })}
             </div>
           </div>
-        ))}
+          );
+        })}
+      </div>
+
+      {/* 1-Sentence Feynman Summary (Generative Learning) */}
+      <div className="bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-4 sm:p-5 space-y-3">
+        <div className="flex items-center gap-2 text-sm font-bold text-stone-900 dark:text-stone-100">
+          <NotebookPen className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+          <span>Feynman 1-Sentence Summary</span>
+        </div>
+        <p className="text-xs text-stone-500 dark:text-stone-400">
+          สรุปแก่นของบทความนี้ด้วยคำของคุณเอง 1 ประโยค (ไทยหรืออังกฤษ) เพื่อย้ายความจำเข้าสู่ Long-term Memory
+        </p>
+        <div className="flex gap-2">
+          <input
+            type="text"
+            value={feynmanText}
+            onChange={(e) => {
+              setFeynmanText(e.target.value);
+              setFeynmanSaved(false);
+            }}
+            placeholder="บทความนี้กำลังบอกว่า..."
+            className="flex-1 h-10 px-3 rounded-xl border border-[#E4DDD0] dark:border-[#2B303C] bg-[#FAF8F4] dark:bg-[#222630] text-sm"
+          />
+          <button
+            type="button"
+            disabled={!feynmanText.trim()}
+            onClick={async () => {
+              await upsertNotebook({
+                title: `Summary: ${article.title}`,
+                sentenceEn: feynmanText.trim(),
+                translationTh: article.titleTh,
+                note: `Feynman summary (${article.level} · ${article.topic})`,
+                level: article.level,
+              });
+              setFeynmanSaved(true);
+            }}
+            className="h-10 px-4 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 text-xs font-semibold disabled:opacity-40 shrink-0"
+          >
+            {feynmanSaved ? 'Saved ✓' : 'Save Note'}
+          </button>
+        </div>
       </div>
 
       {/* Contextual Vocabulary Chips */}

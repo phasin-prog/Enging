@@ -1,12 +1,14 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   BarChart3,
   BookOpen,
+  Coffee,
   GraduationCap,
   Home,
   Settings,
 } from 'lucide-react';
 import { ArticleReader } from './components/ArticleReader';
+import { DailyWarmupModal } from './components/DailyWarmupModal';
 import { IpaLabModal } from './components/IpaLabModal';
 import { LessonPlayer } from './components/LessonPlayer';
 import { LexiconExplorerModal } from './components/LexiconExplorerModal';
@@ -34,6 +36,43 @@ const AppShell: React.FC = () => {
   const [showLexicon, setShowLexicon] = useState(false);
   const [lexiconQuery, setLexiconQuery] = useState('');
   const [showIpaLab, setShowIpaLab] = useState(false);
+  const [showWarmup, setShowWarmup] = useState(false);
+
+  // 20-Min Deep Focus + 2-Min Wakeful Rest Consolidation Timer
+  const [focusSeconds, setFocusSeconds] = useState(0);
+  const [restMode, setRestMode] = useState(false);
+  const [restSecondsLeft, setRestSecondsLeft] = useState(120);
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      if (restMode) {
+        setRestSecondsLeft((s) => {
+          if (s <= 1) {
+            setRestMode(false);
+            setFocusSeconds(0);
+            return 120;
+          }
+          return s - 1;
+        });
+      } else if (activeLesson || activeArticle) {
+        setFocusSeconds((s) => {
+          if (s + 1 >= 1200) {
+            setRestMode(true);
+            setRestSecondsLeft(120);
+            return 0;
+          }
+          return s + 1;
+        });
+      }
+    }, 1000);
+    return () => clearInterval(id);
+  }, [restMode, activeLesson, activeArticle]);
+
+  const formatMMSS = (sec: number) => {
+    const m = String(Math.floor(sec / 60)).padStart(2, '0');
+    const s = String(sec % 60).padStart(2, '0');
+    return `${m}:${s}`;
+  };
 
   const openLexicon = (q = '') => {
     setLexiconQuery(q);
@@ -77,14 +116,30 @@ const AppShell: React.FC = () => {
             <span className="w-2 h-2 rounded-full bg-amber-700 dark:bg-amber-400" />
             <span>PERSONAL ENGLISH</span>
           </button>
-          <button
-            type="button"
-            onClick={() => setShowSettings(true)}
-            className="w-11 h-11 rounded-xl flex items-center justify-center text-stone-600 dark:text-stone-300 hover:bg-[#EFEAE0] dark:hover:bg-[#222630] transition-colors"
-            aria-label="Settings"
-          >
-            <Settings className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-1.5">
+            {(activeLesson || activeArticle || focusSeconds > 0) && (
+              <button
+                type="button"
+                onClick={() => {
+                  setRestMode(true);
+                  setRestSecondsLeft(120);
+                }}
+                className="h-9 px-2.5 rounded-xl bg-[#EFEAE0] dark:bg-[#222630] text-[11px] font-mono font-semibold text-stone-700 dark:text-stone-300 flex items-center gap-1.5"
+                title="20-Min Focus Timer (กดเพื่อพักสมอง 2 นาที)"
+              >
+                <Coffee className="w-3.5 h-3.5 text-amber-700 dark:text-amber-400" />
+                <span>{formatMMSS(focusSeconds)}</span>
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setShowSettings(true)}
+              className="w-11 h-11 rounded-xl flex items-center justify-center text-stone-600 dark:text-stone-300 hover:bg-[#EFEAE0] dark:hover:bg-[#222630] transition-colors"
+              aria-label="Settings"
+            >
+              <Settings className="w-5 h-5" />
+            </button>
+          </div>
         </div>
       </header>
 
@@ -109,6 +164,7 @@ const AppShell: React.FC = () => {
                 onOpenPlacement={() => setShowPlacement(true)}
                 onOpenLexicon={() => openLexicon('')}
                 onOpenIpaLab={() => setShowIpaLab(true)}
+                onOpenWarmup={() => setShowWarmup(true)}
                 onNavigateTab={handleNavigateTab}
               />
             )}
@@ -182,6 +238,37 @@ const AppShell: React.FC = () => {
         />
       )}
       {showIpaLab && <IpaLabModal onClose={() => setShowIpaLab(false)} />}
+      {showWarmup && <DailyWarmupModal onClose={() => setShowWarmup(false)} />}
+      {restMode && (
+        <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="w-full max-w-sm bg-white dark:bg-[#181B22] border border-[#E4DDD0] dark:border-[#2B303C] rounded-2xl p-6 text-center space-y-4 shadow-xl">
+            <div className="w-12 h-12 mx-auto rounded-2xl bg-amber-700/10 dark:bg-amber-500/20 flex items-center justify-center text-amber-700 dark:text-amber-400">
+              <Coffee className="w-6 h-6" />
+            </div>
+            <div>
+              <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
+                2-Minute Wakeful Rest
+              </h2>
+              <p className="type-body-th text-xs text-stone-600 dark:text-stone-400 mt-1">
+                ละสายตาจากหน้าจอสักครู่เพื่อให้ Hippocampus รีเพลย์และบันทึกความจำระยะยาว
+              </p>
+            </div>
+            <div className="text-4xl font-mono font-bold text-amber-700 dark:text-amber-400 tabular-nums">
+              {formatMMSS(restSecondsLeft)}
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                setRestMode(false);
+                setFocusSeconds(0);
+              }}
+              className="w-full h-11 rounded-xl bg-stone-900 dark:bg-amber-500 text-white dark:text-amber-950 font-semibold text-sm"
+            >
+              ข้ามการพัก / เรียนต่อ
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
